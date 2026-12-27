@@ -20,6 +20,6 @@ O computador precisa de pelo menos 8 GB de memória.
 
 ## Créditos
 
-Os mods pertencem aos seus autores e são baixados das páginas oficiais (CurseForge, Modrinth, GitHub, site do Millénaire e pacote oficial do FTB). A base de configurações vem do FTB Infinity Evolved.
+Os mods pertencem aos seus autores e são baixados das páginas oficiais (CurseForge, Modrinth, GitHub, site do Millénaire e pacote oficial do FTB). A base de configurações vem do FTB Infinity Evolved. Texturas: Modernity e Modernity Adjunct, Lively by Alexio e Smooth Entity Shadows, baixadas do Modrinth.
 
 Só dois mods ficam neste repositório: o do próprio pack e o Logistics Pipes, distribuído sob a [MMPL](LICENCA-LogisticsPipes.md), com código-fonte em [RS485/LogisticsPipes](https://github.com/RS485/LogisticsPipes). O atualizador usa o [packwiz](https://github.com/packwiz/packwiz-installer).

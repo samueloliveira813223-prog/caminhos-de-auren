@@ -850,7 +850,7 @@ hash = "0dc7e0ab3f8a6a76bd7a55ebd4bcfbcdc58658947842d427261d6b8f94252bce"
 
 [[files]]
 file = "config/MorePlanets.cfg"
-hash = "db408d7867227e1519c1a5d9c26c159174ef59e1b9fb06da1b68a9422f04822a"
+hash = "1710e9b06da801e62ad69c2deb96ade45063b5d5cb4cbdfbbfb1b7667abc398e"
 
 [[files]]
 file = "config/Morph.cfg"
@@ -1678,7 +1678,7 @@ hash = "981d214ac0910154debfb1c94cfbe87fe377922fbccc7ca31d19df342db8b678"
 
 [[files]]
 file = "config/gtnhlib.cfg"
-hash = "48226d7ea13e7adb99e2c3f8eeb9cb8e2196d9521a44d04888b3d4e30d73cffa"
+hash = "0ea2b6759ee24dd9f330796337a5d9fdd39dbbd6f688b411684b90b52435f042"
 
 [[files]]
 file = "config/harvestcraft.cfg"
@@ -3143,7 +3143,7 @@ metafile = true
 
 [[files]]
 file = "mods/caminhos-de-auren-4.0.jar"
-hash = "74d6b9bb96a516b748568ada1213a7f9a043b0b514752e9927886144b8d18144"
+hash = "7dd631da107272f26fa61d8a7199cd280f6b9017d7449068a296d3f8bc256cc5"
 
 [[files]]
 file = "mods/carpenter-s-blocks-v3-3-8-1-mc-1-7-10.pw.toml"
