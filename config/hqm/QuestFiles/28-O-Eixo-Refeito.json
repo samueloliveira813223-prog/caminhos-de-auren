@@ -1,0 +1,282 @@
+{
+ "name": "O Eixo Refeito",
+ "description": "O fim da hist\u00f3ria. Basta UM Fragmento para come\u00e7ar este cap\u00edtulo; os outros caminhos continuam abertos.",
+ "quests": [
+  {
+   "name": "A Confiss\u00e3o de \u00cdris",
+   "description": "\"Voc\u00ea chegou at\u00e9 aqui, ent\u00e3o merece a verdade. Fui eu. Parei o Eixo para esconder Auren do Sil\u00eancio, e esqueci de quem eu era para que ele n\u00e3o me achasse. Voc\u00ea pode lig\u00e1-lo de novo, do jeito certo?\"",
+   "x": 100,
+   "y": 102,
+   "bigicon": true,
+   "icon": {
+    "id": "minecraft:written_book",
+    "damage": 0
+   },
+   "prerequisites": [
+    "{Forja III: O \u00c1tomo}[Fragmento da Forja]",
+    "{B\u00fassola VI: O Fim do Mapa}[Fragmento da B\u00fassola]",
+    "{Matilha IV: Ovos e Escamas}[Fragmento da Matilha]",
+    "{Astro V: Sistema Solar}[Fragmento do Astro]",
+    "{V\u00e9u III: O Pre\u00e7o}[Fragmento do V\u00e9u]"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:book",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:experience_bottle",
+     "damage": 0,
+     "amount": 32
+    }
+   ],
+   "parentrequirement": 1
+  },
+  {
+   "name": "Um Novo Farol",
+   "description": "O Eixo precisa de uma luz que Auren reconhe\u00e7a.",
+   "x": 138,
+   "y": 64,
+   "bigicon": true,
+   "icon": {
+    "id": "minecraft:beacon",
+    "damage": 0
+   },
+   "prerequisites": [
+    "A Confiss\u00e3o de \u00cdris"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:beacon",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:diamond_block",
+     "damage": 0,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "O N\u00facleo",
+   "description": "Estrelas do Nether, diamantes e obsidiana: o corpo do novo Eixo.",
+   "x": 138,
+   "y": 102,
+   "bigicon": false,
+   "icon": {
+    "id": "minecraft:nether_star",
+    "damage": 0
+   },
+   "prerequisites": [
+    "A Confiss\u00e3o de \u00cdris"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:nether_star",
+        "damage": 0
+       },
+       "required": 2,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:diamond_block",
+        "damage": 0
+       },
+       "required": 2,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:obsidian",
+        "damage": 0
+       },
+       "required": 32,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:gold_block",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "A Nova Can\u00e7\u00e3o",
+   "description": "Uma jukebox, blocos musicais e um pouco de coragem. \"Uma frequ\u00eancia que o Sil\u00eancio n\u00e3o ou\u00e7a. Z\u00eanite tinha raz\u00e3o.\"",
+   "x": 138,
+   "y": 140,
+   "bigicon": false,
+   "icon": {
+    "id": "minecraft:jukebox",
+    "damage": 0
+   },
+   "prerequisites": [
+    "A Confiss\u00e3o de \u00cdris"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:jukebox",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:noteblock",
+        "damage": 0
+       },
+       "required": 4,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:record_wait",
+     "damage": 0,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "O Rosto do Sil\u00eancio",
+   "description": "Ele veio ver a luz. Tem tr\u00eas cabe\u00e7as e muita fome. \u00c9 a \u00faltima vez que ele aparece em Auren.",
+   "x": 176,
+   "y": 102,
+   "bigicon": true,
+   "icon": {
+    "id": "minecraft:skull",
+    "damage": 1
+   },
+   "prerequisites": [
+    "Um Novo Farol",
+    "O N\u00facleo",
+    "A Nova Can\u00e7\u00e3o"
+   ],
+   "tasks": [
+    {
+     "type": "KILL",
+     "description": "Derrotar",
+     "longDescription": "Derrote estas criaturas.",
+     "mobs": [
+      {
+       "name": "O Sil\u00eancio",
+       "mob": "WitherBoss",
+       "kills": 1,
+       "exact": false,
+       "icon": {
+        "id": "minecraft:skull",
+        "damage": 1
+       }
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:diamond",
+     "damage": 0,
+     "amount": 32
+    },
+    {
+     "id": "minecraft:golden_apple",
+     "damage": 1,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "O Eixo Gira",
+   "description": "\"Ouviu? \u00c9 ele. O som que eu passei mil anos tentando lembrar. Obrigada, Herdeiro. As Ordens s\u00e3o suas agora. O que vai construir primeiro?\"",
+   "x": 214,
+   "y": 107,
+   "bigicon": true,
+   "icon": {
+    "id": "minecraft:beacon",
+    "damage": 0
+   },
+   "prerequisites": [
+    "O Rosto do Sil\u00eancio"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:nether_star",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:diamond_block",
+     "damage": 0,
+     "amount": 8
+    },
+    {
+     "id": "minecraft:nether_star",
+     "damage": 0,
+     "amount": 2
+    },
+    {
+     "id": "minecraft:experience_bottle",
+     "damage": 0,
+     "amount": 64
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,388 @@
+{
+ "name": "Astro II: A Lua",
+ "description": "Um pequeno passo. Pise com cuidado: h\u00e1 coisas vivendo no subsolo.",
+ "quests": [
+  {
+   "name": "Um Pequeno Passo",
+   "description": "Suba no foguete, aperte espa\u00e7o e escolha a Lua no mapa. Para pousar, segure espa\u00e7o e freie o m\u00f3dulo.",
+   "x": 81,
+   "y": 102,
+   "bigicon": true,
+   "icon": {
+    "id": "GalacticraftCore:tile.moonBlock",
+    "damage": 5
+   },
+   "prerequisites": [
+    "{Astro I: Olhos no C\u00e9u}[Lista da Z\u00eanite]"
+   ],
+   "tasks": [
+    {
+     "type": "LOCATION",
+     "description": "Viajar",
+     "longDescription": "Chegue at\u00e9 l\u00e1. Basta entrar no mundo indicado.",
+     "locations": [
+      {
+       "name": "Pousar na Lua",
+       "x": 0,
+       "y": 64,
+       "z": 0,
+       "dim": -28,
+       "radius": -1,
+       "visible": "NONE",
+       "icon": {
+        "id": "GalacticraftCore:tile.moonBlock",
+        "damage": 5
+       }
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "GalacticraftCore:tile.glowstoneTorch",
+     "damage": 0,
+     "amount": 16
+    },
+    {
+     "id": "minecraft:cooked_beef",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "A Lua \u00e9 de Queijo",
+   "description": "[Opcional] Era verdade o tempo todo.",
+   "x": 119,
+   "y": 45,
+   "bigicon": false,
+   "icon": {
+    "id": "GalacticraftCore:item.cheeseCurd",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Um Pequeno Passo"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "GalacticraftCore:item.cheeseCurd",
+        "damage": 0
+       },
+       "required": 4,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "GalacticraftCore:tile.cheeseBlock",
+     "damage": 0,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "Ar na Lua",
+   "description": "Um Oxygen Bubble Distributor cria uma bolha respir\u00e1vel. O Sealer enche salas fechadas.",
+   "x": 119,
+   "y": 83,
+   "bigicon": false,
+   "icon": {
+    "id": "GalacticraftCore:tile.distributor",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Um Pequeno Passo"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "GalacticraftCore:tile.distributor",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "GalacticraftCore:tile.sealer",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "GalacticraftCore:item.oxygenTankMedFull",
+     "damage": 0,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "Vizinhos",
+   "description": "[Opcional] Os alde\u00f5es da Lua vivem em crateras. N\u00e3o atire neles: eles conheceram a Z\u00eanite.",
+   "x": 119,
+   "y": 121,
+   "bigicon": false,
+   "icon": {
+    "id": "GalacticraftCore:item.oxygenMask",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Um Pequeno Passo"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:emerald",
+        "damage": 0
+       },
+       "required": 4,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:emerald",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "O Guarda da Lua",
+   "description": "Des\u00e7a a masmorra de tijolos at\u00e9 a sala do Evolved Skeleton Boss.",
+   "x": 157,
+   "y": 83,
+   "bigicon": true,
+   "icon": {
+    "id": "minecraft:skull",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Ar na Lua"
+   ],
+   "tasks": [
+    {
+     "type": "KILL",
+     "description": "Derrotar",
+     "longDescription": "Derrote estas criaturas.",
+     "mobs": [
+      {
+       "name": "Evolved Skeleton Boss",
+       "mob": "GalacticraftCore.EvolvedSkeletonBoss",
+       "kills": 1,
+       "exact": false,
+       "icon": {
+        "id": "minecraft:skull",
+        "damage": 0
+       }
+      }
+     ]
+    },
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "GalacticraftCore:item.key",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:diamond",
+     "damage": 0,
+     "amount": 4
+    },
+    {
+     "id": "minecraft:golden_apple",
+     "damage": 0,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "O Projeto Perdido",
+   "description": "O ba\u00fa da masmorra guarda um projeto: o foguete Tier 2 ou o Buggy. Abra-o na NASA Workbench.",
+   "x": 195,
+   "y": 107,
+   "bigicon": false,
+   "icon": {
+    "id": "GalacticraftCore:item.schematic",
+    "damage": 0
+   },
+   "prerequisites": [
+    "O Guarda da Lua"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "GalacticraftCore:item.schematic",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "GalacticraftCore:item.basicItem",
+     "damage": 9,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Buggy Lunar",
+   "description": "[Opcional] Quatro rodas, um banco e muita poeira.",
+   "x": 233,
+   "y": 102,
+   "bigicon": false,
+   "icon": {
+    "id": "GalacticraftCore:item.buggy",
+    "damage": 0
+   },
+   "prerequisites": [
+    "O Projeto Perdido"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "GalacticraftCore:item.buggy",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "GalacticraftCore:tile.landingPad",
+     "damage": 1,
+     "amount": 9
+    }
+   ]
+  },
+  {
+   "name": "Esta\u00e7\u00e3o Espacial",
+   "description": "[Opcional] No mapa, com o foguete em \u00f3rbita da Terra, crie a sua esta\u00e7\u00e3o. Leve os materiais que o mapa pedir. Um Spin Thruster faz a esta\u00e7\u00e3o girar e devolve o peso aos p\u00e9s. \"Quem sabe a Aurora responda, se tiver companhia.\"",
+   "x": 157,
+   "y": 121,
+   "bigicon": false,
+   "icon": {
+    "id": "GalacticraftCore:tile.spinThruster",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Ar na Lua"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "GalacticraftCore:tile.spinThruster",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "GalacticraftCore:tile.solar",
+     "damage": 0,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "Ferro das Estrelas",
+   "description": "Meteoritos caem de verdade. Mantenha dist\u00e2ncia e recolha o que sobrar.",
+   "x": 119,
+   "y": 159,
+   "bigicon": false,
+   "icon": {
+    "id": "GalacticraftCore:item.meteoricIronRaw",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Um Pequeno Passo"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "GalacticraftCore:item.meteoricIronRaw",
+        "damage": 0
+       },
+       "required": 2,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "GalacticraftCore:item.meteoricIronIngot",
+     "damage": 0,
+     "amount": 2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+name = "neodymium-1.7.10-0.2.5+nomixin.jar"
+filename = "neodymium-1.7.10-0.2.5+nomixin.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a078cc0e78a047cb5e41beaff3e2fc5b58497514"
+url = "https://github.com/makamys/Neodymium/releases/download/0.2.5/neodymium-1.7.10-0.2.5%2Bnomixin.jar"

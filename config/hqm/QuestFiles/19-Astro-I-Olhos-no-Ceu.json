@@ -1,0 +1,701 @@
+{
+ "name": "Astro I: Olhos no C\u00e9u",
+ "description": "Do primeiro lingote de alum\u00ednio \u00e0 contagem regressiva.",
+ "quests": [
+  {
+   "name": "A \u00daltima Transmiss\u00e3o",
+   "description": "\"A Navegadora Z\u00eanite falou pela \u00faltima vez da Esta\u00e7\u00e3o Aurora: 'Vejo o Sil\u00eancio. Ele tem forma.' Depois, est\u00e1tica.\" Re\u00fana os metais da Ordem do Astro.",
+   "x": 24,
+   "y": 50,
+   "bigicon": false,
+   "icon": {
+    "id": "GalacticraftCore:item.basicItem",
+    "damage": 5
+   },
+   "prerequisites": [
+    "{O Despertar}[Juramento do Astro]"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "GalacticraftCore:item.basicItem",
+        "damage": 5
+       },
+       "required": 16,
+       "precision": "ORE_DICTIONARY"
+      },
+      {
+       "item": {
+        "id": "GalacticraftCore:item.basicItem",
+        "damage": 4
+       },
+       "required": 16,
+       "precision": "ORE_DICTIONARY"
+      },
+      {
+       "item": {
+        "id": "GalacticraftCore:item.basicItem",
+        "damage": 3
+       },
+       "required": 16,
+       "precision": "ORE_DICTIONARY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "GalacticraftCore:item.basicItem",
+     "damage": 2,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Compressor",
+   "description": "O Compressor do Galacticraft usa carv\u00e3o e uma grade, como uma bancada. Ele lamina e une metais.",
+   "x": 62,
+   "y": 55,
+   "bigicon": false,
+   "icon": {
+    "id": "GalacticraftCore:tile.machine",
+    "damage": 12
+   },
+   "prerequisites": [
+    "A \u00daltima Transmiss\u00e3o"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "GalacticraftCore:tile.machine",
+        "damage": 12
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:coal",
+     "damage": 0,
+     "amount": 32
+    }
+   ]
+  },
+  {
+   "name": "Metal Prensado",
+   "description": "O a\u00e7o prensado sai de ferro prensado e carv\u00e3o, passando de novo no Compressor.",
+   "x": 100,
+   "y": 50,
+   "bigicon": false,
+   "icon": {
+    "id": "GalacticraftCore:item.basicItem",
+    "damage": 9
+   },
+   "prerequisites": [
+    "Compressor"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "GalacticraftCore:item.basicItem",
+        "damage": 9
+       },
+       "required": 4,
+       "precision": "ORE_DICTIONARY"
+      },
+      {
+       "item": {
+        "id": "GalacticraftCore:item.basicItem",
+        "damage": 8
+       },
+       "required": 4,
+       "precision": "ORE_DICTIONARY"
+      },
+      {
+       "item": {
+        "id": "GalacticraftCore:item.basicItem",
+        "damage": 7
+       },
+       "required": 4,
+       "precision": "ORE_DICTIONARY"
+      },
+      {
+       "item": {
+        "id": "GalacticraftCore:item.basicItem",
+        "damage": 10
+       },
+       "required": 4,
+       "precision": "ORE_DICTIONARY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "GalacticraftCore:item.basicItem",
+     "damage": 9,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Circuit Fabricator",
+   "description": "Sil\u00edcio, diamante e redstone viram pastilhas. Precisa de energia: um Coal Generator serve.",
+   "x": 138,
+   "y": 16,
+   "bigicon": false,
+   "icon": {
+    "id": "GalacticraftCore:tile.machine",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Metal Prensado"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "GalacticraftCore:tile.machine",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "GalacticraftCore:tile.machine2",
+        "damage": 4
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "GalacticraftCore:item.basicItem",
+     "damage": 2,
+     "amount": 8
+    },
+    {
+     "id": "minecraft:diamond",
+     "damage": 0,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "Pastilhas",
+   "description": "B\u00e1sica para quase tudo, avan\u00e7ada para o foguete, azul para pain\u00e9is solares.",
+   "x": 176,
+   "y": 50,
+   "bigicon": false,
+   "icon": {
+    "id": "GalacticraftCore:item.basicItem",
+    "damage": 13
+   },
+   "prerequisites": [
+    "Circuit Fabricator"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "GalacticraftCore:item.basicItem",
+        "damage": 13
+       },
+       "required": 3,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "GalacticraftCore:item.basicItem",
+        "damage": 14
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "GalacticraftCore:item.basicItem",
+        "damage": 12
+       },
+       "required": 3,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:redstone",
+     "damage": 0,
+     "amount": 32
+    }
+   ]
+  },
+  {
+   "name": "Heavy-Duty Plate",
+   "description": "A\u00e7o, alum\u00ednio e bronze numa placa s\u00f3. O casco do foguete \u00e9 feito dela.",
+   "x": 138,
+   "y": 50,
+   "bigicon": false,
+   "icon": {
+    "id": "GalacticraftCore:item.heavyPlating",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Metal Prensado"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "GalacticraftCore:item.heavyPlating",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "GalacticraftCore:item.heavyPlating",
+     "damage": 0,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "Respirar L\u00e1 Fora",
+   "description": "M\u00e1scara, engrenagem e dois tanques. Sem os quatro, a Lua mata em segundos. Aperte a tecla da gal\u00e1xia para abrir o invent\u00e1rio espacial.",
+   "x": 138,
+   "y": 84,
+   "bigicon": true,
+   "icon": {
+    "id": "GalacticraftCore:item.oxygenMask",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Metal Prensado"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "GalacticraftCore:item.oxygenMask",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "GalacticraftCore:item.oxygenGear",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "GalacticraftCore:item.oxygenTankLightFull",
+        "damage": 0
+       },
+       "required": 2,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "GalacticraftCore:item.oxygenTankMedFull",
+     "damage": 0,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "Encher os Tanques",
+   "description": "O Collector junta ar perto de folhas e o Compressor de oxig\u00eanio enche o tanque. Ligue os dois com Oxygen Pipe.",
+   "x": 214,
+   "y": 84,
+   "bigicon": false,
+   "icon": {
+    "id": "GalacticraftCore:tile.oxygenCollector",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Respirar L\u00e1 Fora",
+    "Pastilhas"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "GalacticraftCore:tile.oxygenCollector",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "GalacticraftCore:tile.oxygenCompressor",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "GalacticraftCore:tile.oxygenPipe",
+        "damage": 0
+       },
+       "required": 4,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "GalacticraftCore:tile.oxygenPipe",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Combust\u00edvel",
+   "description": "Ache petr\u00f3leo no deserto, leve em canister at\u00e9 a Refinery e transforme em fuel. O Fuel Loader abastece o foguete.",
+   "x": 214,
+   "y": 16,
+   "bigicon": true,
+   "icon": {
+    "id": "GalacticraftCore:tile.refinery",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Pastilhas"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "GalacticraftCore:tile.refinery",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "GalacticraftCore:tile.fuelLoader",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "GalacticraftCore:item.fuelCanisterPartial",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "GalacticraftCore:item.oilCanisterPartial",
+     "damage": 0,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "NASA Workbench",
+   "description": "Uma bancada enorme para ve\u00edculos enormes.",
+   "x": 214,
+   "y": 50,
+   "bigicon": false,
+   "icon": {
+    "id": "GalacticraftCore:tile.rocketWorkbench",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Pastilhas",
+    "Heavy-Duty Plate"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "GalacticraftCore:tile.rocketWorkbench",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "GalacticraftCore:item.heavyPlating",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Pe\u00e7as do Foguete",
+   "description": "Bico, aletas e motor.",
+   "x": 252,
+   "y": 50,
+   "bigicon": false,
+   "icon": {
+    "id": "GalacticraftCore:item.noseCone",
+    "damage": 0
+   },
+   "prerequisites": [
+    "NASA Workbench"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "GalacticraftCore:item.noseCone",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "GalacticraftCore:item.rocketFins",
+        "damage": 0
+       },
+       "required": 4,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "GalacticraftCore:item.engine",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "GalacticraftCore:item.heavyPlating",
+     "damage": 0,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "Tier 1 Rocket",
+   "description": "\"Batize-o. Todo foguete da Ordem tinha nome.\"",
+   "x": 290,
+   "y": 55,
+   "bigicon": true,
+   "icon": {
+    "id": "GalacticraftCore:item.spaceship",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Pe\u00e7as do Foguete"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "GalacticraftCore:item.spaceship",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "GalacticraftCore:item.parachute",
+     "damage": 0,
+     "amount": 1
+    },
+    {
+     "id": "GalacticraftCore:item.basicItem",
+     "damage": 15,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Plataforma",
+   "description": "Nove Launch Pads em 3x3. Encoste o Fuel Loader nela.",
+   "x": 290,
+   "y": 153,
+   "bigicon": false,
+   "icon": {
+    "id": "GalacticraftCore:tile.landingPad",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Combust\u00edvel",
+    "Tier 1 Rocket"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "GalacticraftCore:tile.landingPad",
+        "damage": 0
+       },
+       "required": 9,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "GalacticraftCore:tile.landingPad",
+     "damage": 0,
+     "amount": 9
+    }
+   ]
+  },
+  {
+   "name": "Lista da Z\u00eanite",
+   "description": "Tanques cheios, paraquedas, comida, picareta, tochas do espa\u00e7o, bandeira. Leve outra plataforma, combust\u00edvel para a volta e um Fuel Loader!",
+   "x": 252,
+   "y": 158,
+   "bigicon": true,
+   "icon": {
+    "id": "GalacticraftCore:item.parachute",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Plataforma",
+    "Encher os Tanques"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "GalacticraftCore:item.parachute",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "GalacticraftCore:item.flag",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "GalacticraftCore:item.fuelCanisterPartial",
+        "damage": 0
+       },
+       "required": 2,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "GalacticraftCore:tile.glowstoneTorch",
+     "damage": 0,
+     "amount": 16
+    },
+    {
+     "id": "GalacticraftCore:item.basicItem",
+     "damage": 15,
+     "amount": 8
+    }
+   ]
+  }
+ ]
+}

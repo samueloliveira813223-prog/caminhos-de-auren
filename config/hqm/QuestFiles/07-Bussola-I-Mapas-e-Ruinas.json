@@ -1,0 +1,695 @@
+{
+ "name": "B\u00fassola I: Mapas e Ru\u00ednas",
+ "description": "A superf\u00edcie de Auren est\u00e1 cheia de torres, masmorras e vilas. Prepare-se e aprenda a andar longe de casa.",
+ "quests": [
+  {
+   "name": "O Mapa em Branco",
+   "description": "\"Capit\u00e3o Vento desenhava mapas de lugares que n\u00e3o existiam. Depois ia at\u00e9 l\u00e1, e eles existiam.\" Aperte J para abrir o mapa do JourneyMap e marcar pontos.",
+   "x": 43,
+   "y": 102,
+   "bigicon": false,
+   "icon": {
+    "id": "minecraft:map",
+    "damage": 0
+   },
+   "prerequisites": [
+    "{O Despertar}[Juramento da B\u00fassola]"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:map",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:compass",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:torch",
+     "damage": 0,
+     "amount": 32
+    }
+   ]
+  },
+  {
+   "name": "Kit de Expedi\u00e7\u00e3o",
+   "description": "Comida, luz, blocos e uma cama. Quem carrega cama volta para casa.",
+   "x": 81,
+   "y": 83,
+   "bigicon": false,
+   "icon": {
+    "id": "minecraft:cooked_beef",
+    "damage": 0
+   },
+   "prerequisites": [
+    "O Mapa em Branco"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:cooked_beef",
+        "damage": 0
+       },
+       "required": 16,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:torch",
+        "damage": 0
+       },
+       "required": 32,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:bed",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:cooked_beef",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "Escolha a Sua Arma",
+   "description": "A lan\u00e7a alcan\u00e7a longe, a alabarda bate forte, a besta fala de longe. Fabrique uma das tr\u00eas.",
+   "x": 119,
+   "y": 64,
+   "bigicon": false,
+   "icon": {
+    "id": "weaponmod:spear.iron",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Kit de Expedi\u00e7\u00e3o"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "weaponmod:spear.iron",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "weaponmod:bolt",
+     "damage": 0,
+     "amount": 32
+    },
+    {
+     "id": "minecraft:iron_ingot",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Pele de Ferro",
+   "description": "N\u00e3o entre em masmorra de camiseta.",
+   "x": 119,
+   "y": 102,
+   "bigicon": true,
+   "icon": {
+    "id": "minecraft:iron_helmet",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Kit de Expedi\u00e7\u00e3o"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:iron_helmet",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:iron_chestplate",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:iron_leggings",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:iron_boots",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:golden_apple",
+     "damage": 0,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "Primeira Ca\u00e7ada",
+   "description": "Limpe a noite em volta da base.",
+   "x": 157,
+   "y": 83,
+   "bigicon": false,
+   "icon": {
+    "id": "minecraft:bow",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Escolha a Sua Arma"
+   ],
+   "tasks": [
+    {
+     "type": "KILL",
+     "description": "Derrotar",
+     "longDescription": "Derrote estas criaturas.",
+     "mobs": [
+      {
+       "name": "Zumbis",
+       "mob": "Zombie",
+       "kills": 10,
+       "exact": false,
+       "icon": {
+        "id": "minecraft:bow",
+        "damage": 0
+       }
+      },
+      {
+       "name": "Esqueletos",
+       "mob": "Skeleton",
+       "kills": 5,
+       "exact": false,
+       "icon": {
+        "id": "minecraft:bow",
+        "damage": 0
+       }
+      },
+      {
+       "name": "Aranhas",
+       "mob": "Spider",
+       "kills": 5,
+       "exact": false,
+       "icon": {
+        "id": "minecraft:bow",
+        "damage": 0
+       }
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:arrow",
+     "damage": 0,
+     "amount": 32
+    },
+    {
+     "id": "minecraft:experience_bottle",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Gente de Auren",
+   "description": "Mill\u00e9naire espalhou vilas vivas pelo mundo: normandos, japoneses, indianos, maias e bizantinos. Elas crescem e pagam por mercadoria. Visite o chefe e fa\u00e7a neg\u00f3cio para ganhar um denier.",
+   "x": 81,
+   "y": 121,
+   "bigicon": false,
+   "icon": {
+    "id": "millenaire:item.ml_denier",
+    "damage": 0
+   },
+   "prerequisites": [
+    "O Mapa em Branco"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "millenaire:item.ml_denier",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:emerald",
+     "damage": 0,
+     "amount": 3
+    },
+    {
+     "id": "minecraft:log",
+     "damage": 0,
+     "amount": 32
+    }
+   ]
+  },
+  {
+   "name": "Amigo da Vila",
+   "description": "[Opcional] Ajude a vila com madeira, pedra e comida. Sessenta e quatro deniers viram um denier de prata.",
+   "x": 119,
+   "y": 140,
+   "bigicon": false,
+   "icon": {
+    "id": "millenaire:item.ml_denier_argent",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Gente de Auren"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "millenaire:item.ml_denier_argent",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:emerald",
+     "damage": 0,
+     "amount": 6
+    },
+    {
+     "id": "minecraft:golden_apple",
+     "damage": 0,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "Descer Sem Medo",
+   "description": "As Roguelike Dungeons come\u00e7am numa casinha na superf\u00edcie e ficam mais dif\u00edceis a cada andar. Traga a prova: um livro, um disco ou um diamante n\u00e3o bastam. Queremos dez lingotes de ouro.",
+   "x": 195,
+   "y": 64,
+   "bigicon": false,
+   "icon": {
+    "id": "minecraft:gold_ingot",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Primeira Ca\u00e7ada",
+    "Pele de Ferro"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:gold_ingot",
+        "damage": 0
+       },
+       "required": 10,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:golden_apple",
+     "damage": 0,
+     "amount": 2
+    },
+    {
+     "id": "minecraft:experience_bottle",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "A Torre que Observa",
+   "description": "As Battle Towers t\u00eam um golem no topo. Ele dorme at\u00e9 voc\u00ea chegar perto ou mexer no ba\u00fa. Quando cair, SAIA: a torre desmorona.",
+   "x": 157,
+   "y": 121,
+   "bigicon": true,
+   "icon": {
+    "id": "minecraft:stonebrick",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Pele de Ferro"
+   ],
+   "tasks": [
+    {
+     "type": "KILL",
+     "description": "Derrotar",
+     "longDescription": "Derrote estas criaturas.",
+     "mobs": [
+      {
+       "name": "Golem da Torre",
+       "mob": "Battletower Golem",
+       "kills": 1,
+       "exact": false,
+       "icon": {
+        "id": "minecraft:stonebrick",
+        "damage": 0
+       }
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:diamond",
+     "damage": 0,
+     "amount": 3
+    },
+    {
+     "id": "minecraft:experience_bottle",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Portal das Runas",
+   "description": "[Opcional] As Runic Dungeons ficam numa dimens\u00e3o pr\u00f3pria. Entre com amigos, ou com muita comida.",
+   "x": 195,
+   "y": 102,
+   "bigicon": false,
+   "icon": {
+    "id": "minecraft:enchanting_table",
+    "damage": 0
+   },
+   "prerequisites": [
+    "A Torre que Observa"
+   ],
+   "tasks": [
+    {
+     "type": "LOCATION",
+     "description": "Viajar",
+     "longDescription": "Chegue at\u00e9 l\u00e1. Basta entrar no mundo indicado.",
+     "locations": [
+      {
+       "name": "Entrar numa Runic Dungeon",
+       "x": 0,
+       "y": 64,
+       "z": 0,
+       "dim": -34,
+       "radius": -1,
+       "visible": "NONE",
+       "icon": {
+        "id": "minecraft:enchanting_table",
+        "damage": 0
+       }
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:diamond",
+     "damage": 0,
+     "amount": 2
+    },
+    {
+     "id": "minecraft:golden_apple",
+     "damage": 0,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "Palavras Antigas",
+   "description": "Uma mesa de encantamento com quinze estantes em volta.",
+   "x": 233,
+   "y": 83,
+   "bigicon": false,
+   "icon": {
+    "id": "minecraft:enchanting_table",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Descer Sem Medo"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:enchanting_table",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:bookshelf",
+        "damage": 0
+       },
+       "required": 15,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:experience_bottle",
+     "damage": 0,
+     "amount": 16
+    },
+    {
+     "id": "minecraft:dye",
+     "damage": 4,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "A Rede de Pedras",
+   "description": "\"O Vento deixou uma pedra em cada mundo que visitou.\" A Warp Stone leva voc\u00ea a qualquer Waystone que j\u00e1 ativou.",
+   "x": 195,
+   "y": 140,
+   "bigicon": false,
+   "icon": {
+    "id": "waystones:warpStone",
+    "damage": 0
+   },
+   "prerequisites": [
+    "A Torre que Observa"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "waystones:warpStone",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "waystones:waystone",
+        "damage": 0
+       },
+       "required": 2,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:ender_pearl",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "A Porta Vermelha",
+   "description": "Dez blocos de obsidiana e uma fa\u00edsca. Cuidado: o Nether deste mundo tem biomas pr\u00f3prios.",
+   "x": 233,
+   "y": 121,
+   "bigicon": true,
+   "icon": {
+    "id": "minecraft:netherrack",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Descer Sem Medo"
+   ],
+   "tasks": [
+    {
+     "type": "LOCATION",
+     "description": "Viajar",
+     "longDescription": "Chegue at\u00e9 l\u00e1. Basta entrar no mundo indicado.",
+     "locations": [
+      {
+       "name": "Entrar no Nether",
+       "x": 0,
+       "y": 64,
+       "z": 0,
+       "dim": -1,
+       "radius": -1,
+       "visible": "NONE",
+       "icon": {
+        "id": "minecraft:netherrack",
+        "damage": 0
+       }
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:obsidian",
+     "damage": 0,
+     "amount": 4
+    },
+    {
+     "id": "minecraft:cooked_beef",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "A Fortaleza",
+   "description": "Blazes guardam as varas de que voc\u00ea precisa para o Fim, e para po\u00e7\u00f5es.",
+   "x": 271,
+   "y": 102,
+   "bigicon": false,
+   "icon": {
+    "id": "minecraft:blaze_rod",
+    "damage": 0
+   },
+   "prerequisites": [
+    "A Porta Vermelha"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:blaze_rod",
+        "damage": 0
+       },
+       "required": 6,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:nether_wart",
+        "damage": 0
+       },
+       "required": 4,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:brewing_stand",
+     "damage": 0,
+     "amount": 1
+    },
+    {
+     "id": "minecraft:glass_bottle",
+     "damage": 0,
+     "amount": 6
+    }
+   ]
+  }
+ ]
+}

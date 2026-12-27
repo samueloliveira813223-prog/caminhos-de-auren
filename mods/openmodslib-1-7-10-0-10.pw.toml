@@ -1,0 +1,13 @@
+name = "OpenModsLib-1.7.10-0.10.jar"
+filename = "OpenModsLib-1.7.10-0.10.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "90c62f17e52e60c340ecb673748f34aaf7f7de77"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2386726
+project-id = 228815

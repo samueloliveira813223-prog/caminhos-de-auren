@@ -1,0 +1,986 @@
+{
+ "name": "Forja IV: A Rede",
+ "description": "Applied Energistics 2: guarde tudo o que possui dentro de cristais e mande a rede fabricar por voc\u00ea.",
+ "quests": [
+  {
+   "name": "Quartzo Certus",
+   "description": "\"Os cristais lembram. Coloque um objeto neles e eles guardam cada detalhe.\" Procure Certus Quartz nas cavernas.",
+   "x": 24,
+   "y": 50,
+   "bigicon": false,
+   "icon": {
+    "id": "appliedenergistics2:item.ItemMultiMaterial",
+    "damage": 0
+   },
+   "prerequisites": [
+    "{O Despertar}[Juramento da Forja]"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "appliedenergistics2:item.ItemMultiMaterial",
+        "damage": 0
+       },
+       "required": 16,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "appliedenergistics2:item.ItemMultiMaterial",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Pedra do C\u00e9u",
+   "description": "A Meteorite Compass aponta para meteoritos enterrados. Dentro deles h\u00e1 um ba\u00fa com Presses.",
+   "x": 62,
+   "y": 31,
+   "bigicon": false,
+   "icon": {
+    "id": "appliedenergistics2:tile.BlockSkyCompass",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Quartzo Certus"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "appliedenergistics2:tile.BlockSkyCompass",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "appliedenergistics2:tile.BlockSkyStone",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "appliedenergistics2:tile.BlockSkyStone",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "As Quatro Presses",
+   "description": "Procure em v\u00e1rios meteoritos. S\u00e3o quatro: Calculation, Engineering, Logic e Silicon. Elas n\u00e3o gastam.",
+   "x": 100,
+   "y": 31,
+   "bigicon": true,
+   "icon": {
+    "id": "appliedenergistics2:item.ItemMultiMaterial",
+    "damage": 13
+   },
+   "prerequisites": [
+    "Pedra do C\u00e9u"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "appliedenergistics2:item.ItemMultiMaterial",
+        "damage": 13
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "appliedenergistics2:item.ItemMultiMaterial",
+        "damage": 14
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "appliedenergistics2:item.ItemMultiMaterial",
+        "damage": 15
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "appliedenergistics2:item.ItemMultiMaterial",
+        "damage": 19
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "appliedenergistics2:item.ItemMultiMaterial",
+     "damage": 0,
+     "amount": 16
+    },
+    {
+     "id": "minecraft:diamond",
+     "damage": 0,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "Charger",
+   "description": "Energize o Charger e coloque um cristal de Certus para carreg\u00e1-lo.",
+   "x": 62,
+   "y": 69,
+   "bigicon": false,
+   "icon": {
+    "id": "appliedenergistics2:tile.BlockCharger",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Quartzo Certus"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "appliedenergistics2:tile.BlockCharger",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "appliedenergistics2:item.ItemMultiMaterial",
+        "damage": 1
+       },
+       "required": 4,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "appliedenergistics2:item.ItemMultiMaterial",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Fluix",
+   "description": "Jogue na \u00e1gua um Certus carregado, um quartzo do Nether e uma redstone. Espere alguns segundos.",
+   "x": 100,
+   "y": 69,
+   "bigicon": false,
+   "icon": {
+    "id": "appliedenergistics2:item.ItemMultiMaterial",
+    "damage": 7
+   },
+   "prerequisites": [
+    "Charger"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "appliedenergistics2:item.ItemMultiMaterial",
+        "damage": 7
+       },
+       "required": 8,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:quartz",
+     "damage": 0,
+     "amount": 16
+    },
+    {
+     "id": "minecraft:redstone",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "Inscriber",
+   "description": "Prensa ouro, diamante, Certus e sil\u00edcio em circuitos.",
+   "x": 138,
+   "y": 31,
+   "bigicon": false,
+   "icon": {
+    "id": "appliedenergistics2:tile.BlockInscriber",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Fluix"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "appliedenergistics2:tile.BlockInscriber",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "appliedenergistics2:item.ItemMultiMaterial",
+     "damage": 20,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Tr\u00eas Processadores",
+   "description": "Circuito impresso + sil\u00edcio impresso + redstone. L\u00f3gica usa ouro, C\u00e1lculo usa Certus puro e Engenharia usa diamante.",
+   "x": 176,
+   "y": 50,
+   "bigicon": false,
+   "icon": {
+    "id": "appliedenergistics2:item.ItemMultiMaterial",
+    "damage": 22
+   },
+   "prerequisites": [
+    "Inscriber",
+    "As Quatro Presses"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "appliedenergistics2:item.ItemMultiMaterial",
+        "damage": 22
+       },
+       "required": 2,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "appliedenergistics2:item.ItemMultiMaterial",
+        "damage": 23
+       },
+       "required": 2,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "appliedenergistics2:item.ItemMultiMaterial",
+        "damage": 24
+       },
+       "required": 2,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:gold_ingot",
+     "damage": 0,
+     "amount": 8
+    },
+    {
+     "id": "appliedenergistics2:item.ItemMultiMaterial",
+     "damage": 20,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Energia para a Rede",
+   "description": "O Energy Acceptor aceita EU e RF. Ligue-o ao gerador que voc\u00ea j\u00e1 tem.",
+   "x": 138,
+   "y": 69,
+   "bigicon": false,
+   "icon": {
+    "id": "appliedenergistics2:tile.BlockEnergyAcceptor",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Fluix"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "appliedenergistics2:tile.BlockEnergyAcceptor",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "appliedenergistics2:tile.BlockQuartzGlass",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "ME Drive",
+   "description": "A estante dos cristais. Cabem dez c\u00e9lulas em cada uma.",
+   "x": 214,
+   "y": 69,
+   "bigicon": false,
+   "icon": {
+    "id": "appliedenergistics2:tile.BlockDrive",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Tr\u00eas Processadores",
+    "Energia para a Rede"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "appliedenergistics2:tile.BlockDrive",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "appliedenergistics2:item.ItemMultiPart",
+     "damage": 16,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Primeira C\u00e9lula",
+   "description": "Uma 1k ME Storage Cell guarda milhares de itens, de at\u00e9 63 tipos.",
+   "x": 214,
+   "y": 31,
+   "bigicon": false,
+   "icon": {
+    "id": "appliedenergistics2:item.ItemBasicStorageCell.1k",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Tr\u00eas Processadores"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "appliedenergistics2:item.ItemBasicStorageCell.1k",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "appliedenergistics2:item.ItemMultiMaterial",
+     "damage": 39,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "O Terminal",
+   "description": "Junte Drive, c\u00e9lula, cabo, energia e Terminal. Todos os seus ba\u00fas agora cabem numa parede. \"Ent\u00e3o era isto que a Ferrugem chamava de Mem\u00f3ria da Forja.\"",
+   "x": 252,
+   "y": 50,
+   "bigicon": true,
+   "icon": {
+    "id": "appliedenergistics2:item.ItemMultiPart",
+    "damage": 380
+   },
+   "prerequisites": [
+    "ME Drive",
+    "Primeira C\u00e9lula"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "appliedenergistics2:item.ItemMultiPart",
+        "damage": 380
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "appliedenergistics2:item.ItemBasicStorageCell.1k",
+     "damage": 0,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "Terminal de Cria\u00e7\u00e3o",
+   "description": "Uma bancada que enxerga tudo o que voc\u00ea guardou. Funciona muito bem com o bot\u00e3o de receita do NEI.",
+   "x": 290,
+   "y": 31,
+   "bigicon": false,
+   "icon": {
+    "id": "appliedenergistics2:item.ItemMultiPart",
+    "damage": 360
+   },
+   "prerequisites": [
+    "O Terminal"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "appliedenergistics2:item.ItemMultiPart",
+        "damage": 360
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "appliedenergistics2:item.ItemMultiMaterial",
+     "damage": 22,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "ME Controller",
+   "description": "Sem ele, a rede s\u00f3 tem 8 canais. Com ele, 32 por lado.",
+   "x": 290,
+   "y": 69,
+   "bigicon": false,
+   "icon": {
+    "id": "appliedenergistics2:tile.BlockController",
+    "damage": 0
+   },
+   "prerequisites": [
+    "O Terminal"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "appliedenergistics2:tile.BlockController",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "appliedenergistics2:item.ItemMultiPart",
+     "damage": 56,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Entrar e Sair",
+   "description": "Import Bus puxa itens de uma m\u00e1quina. Export Bus empurra. O Storage Bus faz a rede enxergar um ba\u00fa.",
+   "x": 290,
+   "y": 134,
+   "bigicon": false,
+   "icon": {
+    "id": "appliedenergistics2:item.ItemMultiPart",
+    "damage": 240
+   },
+   "prerequisites": [
+    "Terminal de Cria\u00e7\u00e3o"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "appliedenergistics2:item.ItemMultiPart",
+        "damage": 240
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "appliedenergistics2:item.ItemMultiPart",
+        "damage": 260
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "appliedenergistics2:item.ItemMultiPart",
+        "damage": 220
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "appliedenergistics2:item.ItemMultiMaterial",
+     "damage": 30,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "ME Interface",
+   "description": "A porta entre a rede e as suas m\u00e1quinas.",
+   "x": 290,
+   "y": 172,
+   "bigicon": false,
+   "icon": {
+    "id": "appliedenergistics2:tile.BlockInterface",
+    "damage": 0
+   },
+   "prerequisites": [
+    "ME Controller"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "appliedenergistics2:tile.BlockInterface",
+        "damage": 0
+       },
+       "required": 2,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "appliedenergistics2:item.ItemMultiMaterial",
+     "damage": 52,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Molecular Assembler",
+   "description": "Encoste um numa Interface e ele fabrica sozinho o que a rede pedir.",
+   "x": 252,
+   "y": 158,
+   "bigicon": false,
+   "icon": {
+    "id": "appliedenergistics2:tile.BlockMolecularAssembler",
+    "damage": 0
+   },
+   "prerequisites": [
+    "ME Interface"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "appliedenergistics2:tile.BlockMolecularAssembler",
+        "damage": 0
+       },
+       "required": 2,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "appliedenergistics2:item.ItemMultiMaterial",
+     "damage": 30,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "Ensinar a Rede",
+   "description": "Grave receitas no Pattern Terminal e coloque os padr\u00f5es na Interface.",
+   "x": 214,
+   "y": 153,
+   "bigicon": false,
+   "icon": {
+    "id": "appliedenergistics2:item.ItemMultiPart",
+    "damage": 340
+   },
+   "prerequisites": [
+    "Molecular Assembler"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "appliedenergistics2:item.ItemMultiPart",
+        "damage": 340
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "appliedenergistics2:item.ItemMultiMaterial",
+        "damage": 52
+       },
+       "required": 8,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "appliedenergistics2:item.ItemMultiMaterial",
+     "damage": 52,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "CPU de Cria\u00e7\u00e3o",
+   "description": "Um cubo de Crafting Units com pelo menos um Crafting Storage. \u00c9 o c\u00e9rebro dos pedidos.",
+   "x": 176,
+   "y": 158,
+   "bigicon": true,
+   "icon": {
+    "id": "appliedenergistics2:tile.BlockCraftingUnit",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Ensinar a Rede"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "appliedenergistics2:tile.BlockCraftingUnit",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "appliedenergistics2:tile.BlockCraftingStorage",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "appliedenergistics2:tile.BlockCraftingStorage",
+     "damage": 1,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "Mais Mem\u00f3ria",
+   "description": "Tudo cresce. Principalmente o n\u00famero de pedregulhos.",
+   "x": 138,
+   "y": 119,
+   "bigicon": false,
+   "icon": {
+    "id": "appliedenergistics2:item.ItemBasicStorageCell.4k",
+    "damage": 0
+   },
+   "prerequisites": [
+    "CPU de Cria\u00e7\u00e3o"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "appliedenergistics2:item.ItemBasicStorageCell.4k",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "appliedenergistics2:item.ItemBasicStorageCell.16k",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "appliedenergistics2:item.ItemMultiMaterial",
+     "damage": 37,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "Rede na Palma da M\u00e3o",
+   "description": "Coloque um Wireless Access Point e vincule o Wireless Terminal no Security Terminal.",
+   "x": 138,
+   "y": 153,
+   "bigicon": false,
+   "icon": {
+    "id": "appliedenergistics2:tile.BlockWireless",
+    "damage": 0
+   },
+   "prerequisites": [
+    "CPU de Cria\u00e7\u00e3o"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "appliedenergistics2:tile.BlockWireless",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "appliedenergistics2:tile.BlockSecurity",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "appliedenergistics2:item.ToolWirelessTerminal",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "appliedenergistics2:item.ItemMultiMaterial",
+     "damage": 42,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "L\u00edquidos na Rede",
+   "description": "[Opcional] Com o Extra Cells, a rede tamb\u00e9m guarda l\u00edquidos.",
+   "x": 138,
+   "y": 187,
+   "bigicon": false,
+   "icon": {
+    "id": "extracells:part.base",
+    "damage": 3
+   },
+   "prerequisites": [
+    "CPU de Cria\u00e7\u00e3o"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "extracells:part.base",
+        "damage": 3
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "extracells:part.base",
+        "damage": 2
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:bucket",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "A Mem\u00f3ria da Forja",
+   "description": "\"Consegui ler um registro antigo na sua rede. A Forja n\u00e3o caiu por acidente. Algu\u00e9m desligou o Eixo por dentro.\" Uma 64k para guardar os segredos que v\u00eam por a\u00ed.",
+   "x": 100,
+   "y": 158,
+   "bigicon": true,
+   "icon": {
+    "id": "appliedenergistics2:item.ItemBasicStorageCell.64k",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Rede na Palma da M\u00e3o",
+    "Mais Mem\u00f3ria"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "appliedenergistics2:item.ItemBasicStorageCell.64k",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:nether_star",
+     "damage": 0,
+     "amount": 1
+    },
+    {
+     "id": "appliedenergistics2:item.ItemMultiMaterial",
+     "damage": 47,
+     "amount": 1
+    }
+   ]
+  }
+ ]
+}

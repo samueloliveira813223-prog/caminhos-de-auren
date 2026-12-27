@@ -1,0 +1,801 @@
+{
+ "name": "Forja I: A Centelha",
+ "description": "IndustrialCraft 2, do primeiro pingo de resina at\u00e9 uma pequena oficina el\u00e9trica.",
+ "quests": [
+  {
+   "name": "O Sangue da \u00c1rvore",
+   "description": "\"Mestra Ferrugem, \u00faltima l\u00edder da Forja, dizia que toda m\u00e1quina nasce de uma \u00e1rvore.\" Ache uma seringueira (tronco escuro com manchas laranja) e use o Treetap na mancha.",
+   "x": 24,
+   "y": 50,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:itemTreetap",
+    "damage": 0
+   },
+   "prerequisites": [
+    "{O Despertar}[Juramento da Forja]"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:itemTreetap",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "IC2:itemHarz",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:blockRubSapling",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Borracha",
+   "description": "Asse a resina na fornalha. Mais tarde, o Extractor vai render tr\u00eas borrachas de cada resina.",
+   "x": 62,
+   "y": 31,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:itemRubber",
+    "damage": 0
+   },
+   "prerequisites": [
+    "O Sangue da \u00c1rvore"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:itemRubber",
+        "damage": 0
+       },
+       "required": 12,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:itemRubber",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Metais da Oficina",
+   "description": "Cobre e estanho aparecem em cavernas altas. Tr\u00eas de cobre e um de estanho fazem bronze.",
+   "x": 62,
+   "y": 69,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:itemIngot",
+    "damage": 0
+   },
+   "prerequisites": [
+    "O Sangue da \u00c1rvore"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:itemIngot",
+        "damage": 0
+       },
+       "required": 16,
+       "precision": "ORE_DICTIONARY"
+      },
+      {
+       "item": {
+        "id": "IC2:itemIngot",
+        "damage": 1
+       },
+       "required": 8,
+       "precision": "ORE_DICTIONARY"
+      },
+      {
+       "item": {
+        "id": "IC2:itemIngot",
+        "damage": 2
+       },
+       "required": 4,
+       "precision": "ORE_DICTIONARY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:itemIngot",
+     "damage": 2,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Martelo e Tesoura",
+   "description": "O Forge Hammer transforma lingotes em placas. O Cutter corta placas em fios. S\u00e3o manuais e gastam, mas \u00e9 com eles que tudo come\u00e7a.",
+   "x": 100,
+   "y": 50,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:itemToolForgeHammer",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Metais da Oficina"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:itemToolForgeHammer",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "IC2:itemToolCutter",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:itemPlates",
+     "damage": 4,
+     "amount": 6
+    },
+    {
+     "id": "IC2:itemPlates",
+     "damage": 0,
+     "amount": 6
+    }
+   ]
+  },
+  {
+   "name": "Primeiro Fio",
+   "description": "Fio sem isolamento d\u00e1 choque em quem encosta. Use borracha.",
+   "x": 138,
+   "y": 55,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:itemCable",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Martelo e Tesoura",
+    "Borracha"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:itemCable",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:itemCable",
+     "damage": 0,
+     "amount": 12
+    }
+   ]
+  },
+  {
+   "name": "Circuito Eletr\u00f4nico",
+   "description": "\"Aqui mora o pensamento da m\u00e1quina.\" Voc\u00ea vai fazer centenas destes. Guarde redstone.",
+   "x": 176,
+   "y": 31,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:itemPartCircuit",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Primeiro Fio"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:itemPartCircuit",
+        "damage": 0
+       },
+       "required": 2,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:redstone",
+     "damage": 0,
+     "amount": 16
+    },
+    {
+     "id": "IC2:itemPartCircuit",
+     "damage": 0,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "Energia no Bolso",
+   "description": "A RE-Battery guarda energia (EU) para ferramentas e geradores.",
+   "x": 176,
+   "y": 69,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:itemBatREDischarged",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Primeiro Fio"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:itemBatREDischarged",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:redstone",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "A Centelha",
+   "description": "Um Generator queima carv\u00e3o e produz EU. No instante em que o primeiro ligou, algo distante pareceu responder. \"Voc\u00ea ouviu? O Eixo se mexeu.\"",
+   "x": 214,
+   "y": 55,
+   "bigicon": true,
+   "icon": {
+    "id": "IC2:blockGenerator",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Energia no Bolso",
+    "Circuito Eletr\u00f4nico"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:blockGenerator",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:coal",
+     "damage": 0,
+     "amount": 32
+    },
+    {
+     "id": "IC2:itemCable",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Dobrar Min\u00e9rios",
+   "description": "O Macerator transforma um min\u00e9rio em dois p\u00f3s. \u00c9 a melhor compra que voc\u00ea vai fazer hoje.",
+   "x": 252,
+   "y": 16,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:blockMachine",
+    "damage": 3
+   },
+   "prerequisites": [
+    "A Centelha"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:blockMachine",
+        "damage": 3
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:iron_ingot",
+     "damage": 0,
+     "amount": 8
+    },
+    {
+     "id": "minecraft:flint",
+     "damage": 0,
+     "amount": 6
+    }
+   ]
+  },
+  {
+   "name": "Forno El\u00e9trico",
+   "description": "Asse sem carv\u00e3o. Coloque ao lado do Macerator e ligue tudo no mesmo cabo.",
+   "x": 252,
+   "y": 50,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:blockMachine",
+    "damage": 2
+   },
+   "prerequisites": [
+    "A Centelha"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:blockMachine",
+        "damage": 2
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:redstone",
+     "damage": 0,
+     "amount": 8
+    },
+    {
+     "id": "IC2:itemIngot",
+     "damage": 3,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Extractor",
+   "description": "Triplica a borracha de cada resina.",
+   "x": 252,
+   "y": 84,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:blockMachine",
+    "damage": 4
+   },
+   "prerequisites": [
+    "A Centelha"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:blockMachine",
+        "damage": 4
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:itemHarz",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "Compressor",
+   "description": "Comprime p\u00f3s, placas e bolas de neve. \u00c9 necess\u00e1rio para ligas e carbono.",
+   "x": 290,
+   "y": 55,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:blockMachine",
+    "damage": 5
+   },
+   "prerequisites": [
+    "A Centelha"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:blockMachine",
+        "damage": 5
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:itemDust",
+     "damage": 2,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "Reserva da Oficina",
+   "description": "A BatBox guarda energia para todas as m\u00e1quinas. O lado com um ponto \u00e9 a sa\u00edda.",
+   "x": 290,
+   "y": 172,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:blockElectric",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Forno El\u00e9trico",
+    "Dobrar Min\u00e9rios"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:blockElectric",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:itemCable",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "Chave Inglesa",
+   "description": "Nunca quebre uma m\u00e1quina com picareta: ela pode virar s\u00f3 a carca\u00e7a. Use a Wrench.",
+   "x": 290,
+   "y": 134,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:itemToolWrench",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Dobrar Min\u00e9rios"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:itemToolWrench",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:itemIngot",
+     "damage": 2,
+     "amount": 6
+    }
+   ]
+  },
+  {
+   "name": "Mining Drill",
+   "description": "Uma broca que nunca quebra, s\u00f3 descarrega. Recarregue na BatBox.",
+   "x": 252,
+   "y": 119,
+   "bigicon": true,
+   "icon": {
+    "id": "IC2:itemToolDrill",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Reserva da Oficina"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:itemToolDrill",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:itemBatREDischarged",
+     "damage": 0,
+     "amount": 1
+    },
+    {
+     "id": "IC2:itemIngot",
+     "damage": 3,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Chainsaw",
+   "description": "[Opcional] Para quem ainda corta \u00e1rvore no bra\u00e7o.",
+   "x": 252,
+   "y": 153,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:itemToolChainsaw",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Reserva da Oficina"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:itemToolChainsaw",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:blockRubSapling",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Luz de Gra\u00e7a",
+   "description": "O Solar Panel gera pouco, mas gera para sempre. Um dos favoritos da Mestra Ferrugem.",
+   "x": 252,
+   "y": 187,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:blockGenerator",
+    "damage": 3
+   },
+   "prerequisites": [
+    "Reserva da Oficina"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:blockGenerator",
+        "damage": 3
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:itemPartCircuit",
+     "damage": 0,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "Calor da Terra",
+   "description": "O Geothermal Generator bebe lava. Um lago do Nether alimenta a oficina por semanas.",
+   "x": 214,
+   "y": 134,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:blockGenerator",
+    "damage": 1
+   },
+   "prerequisites": [
+    "Reserva da Oficina"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:blockGenerator",
+        "damage": 1
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:itemCellEmpty",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Nada se Perde",
+   "description": "[Opcional] O Recycler transforma lixo em Scrap. Guarde: Scrap acelera a cria\u00e7\u00e3o de UU-Matter no pr\u00f3ximo cap\u00edtulo.",
+   "x": 214,
+   "y": 172,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:blockMachine",
+    "damage": 11
+   },
+   "prerequisites": [
+    "Reserva da Oficina"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:blockMachine",
+        "damage": 11
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "IC2:itemScrap",
+        "damage": 0
+       },
+       "required": 9,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:itemScrapbox",
+     "damage": 0,
+     "amount": 3
+    }
+   ]
+  }
+ ]
+}

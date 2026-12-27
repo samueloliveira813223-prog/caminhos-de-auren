@@ -1,0 +1,8 @@
+name = "commons-codec-1.9.jar"
+filename = "commons-codec-1.9.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9ce04e34240f674bc72680f8b843b1457383161a"
+url = "https://repo1.maven.org/maven2/commons-codec/commons-codec/1.9/commons-codec-1.9.jar"

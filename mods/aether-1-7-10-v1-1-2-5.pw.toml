@@ -1,0 +1,13 @@
+name = "aether-1.7.10-v1.1.2.5.jar"
+filename = "aether-1.7.10-v1.1.2.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1a8423455e0dc93b548b051e18df9011c23c2fe5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5875775
+project-id = 255308

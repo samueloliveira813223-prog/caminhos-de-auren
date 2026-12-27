@@ -1,0 +1,13 @@
+name = "SolarExpansion-Basic-1.6a.jar"
+filename = "SolarExpansion-Basic-1.6a.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "050878d1a997959f691a197143958e315eef21d7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2236243
+project-id = 223583

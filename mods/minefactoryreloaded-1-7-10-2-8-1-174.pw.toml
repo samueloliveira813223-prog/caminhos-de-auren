@@ -1,0 +1,13 @@
+name = "MineFactoryReloaded-[1.7.10]2.8.1-174.jar"
+filename = "MineFactoryReloaded-[1.7.10]2.8.1-174.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5f1b2abdb0a1f1355bcceceec1430f39a50dc9e7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2277485
+project-id = 66672

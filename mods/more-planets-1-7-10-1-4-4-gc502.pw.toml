@@ -1,0 +1,13 @@
+name = "More-Planets-1.7.10-1.4.4-GC502.jar"
+filename = "More-Planets-1.7.10-1.4.4-GC502.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "be581e7cd8c9242e2e1eb5e583dfc11e010c4fd9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2515259
+project-id = 261990

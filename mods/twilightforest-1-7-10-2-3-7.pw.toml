@@ -1,0 +1,13 @@
+name = "twilightforest-1.7.10-2.3.7.jar"
+filename = "twilightforest-1.7.10-2.3.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "80b3f24487fca03f659909adfc235512f6a60d97"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2238492
+project-id = 227639

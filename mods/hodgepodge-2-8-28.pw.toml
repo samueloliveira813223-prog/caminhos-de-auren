@@ -1,0 +1,13 @@
+name = "hodgepodge-2.8.28.jar"
+filename = "hodgepodge-2.8.28.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8c8067f76ecae6ed25628efaae7a905aa71b526a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10392068
+project-id = 688899

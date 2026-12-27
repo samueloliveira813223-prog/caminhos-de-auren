@@ -1,0 +1,508 @@
+{
+ "name": "Matilha IV: Ovos e Escamas",
+ "description": "R\u00e9pteis, grandes felinos, escorpi\u00f5es e o reino dos wyverns.",
+ "quests": [
+  {
+   "name": "Encantador de Serpentes",
+   "description": "Ovos de cobra aparecem quando voc\u00ea derrota cobras adultas. Chocados, nascem mansos.",
+   "x": 81,
+   "y": 64,
+   "bigicon": false,
+   "icon": {
+    "id": "MoCreatures:mocegg",
+    "damage": 21
+   },
+   "prerequisites": [
+    "{Matilha I: Primeiros La\u00e7os}[Como Chocar]"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MoCreatures:mocegg",
+        "damage": 21
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "MoCreatures:medallion",
+     "damage": 0,
+     "amount": 1
+    },
+    {
+     "id": "MoCreatures:ratraw",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Grandes Felinos",
+   "description": "Le\u00f5es, tigres, panteras e leopardos. S\u00f3 filhotes aceitam carne: jogue porco ou peixe cru perto deles e use o Medallion.",
+   "x": 81,
+   "y": 102,
+   "bigicon": false,
+   "icon": {
+    "id": "minecraft:porkchop",
+    "damage": 0
+   },
+   "prerequisites": [
+    "{Matilha I: Primeiros La\u00e7os}[Como Chocar]"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:porkchop",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "MoCreatures:medallion",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "MoCreatures:bigcatclaw",
+     "damage": 0,
+     "amount": 3
+    }
+   ]
+  },
+  {
+   "name": "O Chicote",
+   "description": "Com ele, os seus felinos sentam e levantam. N\u00e3o machuca ningu\u00e9m.",
+   "x": 119,
+   "y": 121,
+   "bigicon": false,
+   "icon": {
+    "id": "MoCreatures:whip",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Grandes Felinos"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MoCreatures:whip",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:saddle",
+     "damage": 0,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "Drag\u00e3o-de-Komodo",
+   "description": "Vive em p\u00e2ntanos e brejos. A mordida \u00e9 venenosa.",
+   "x": 119,
+   "y": 45,
+   "bigicon": true,
+   "icon": {
+    "id": "MoCreatures:mocegg",
+    "damage": 33
+   },
+   "prerequisites": [
+    "Encantador de Serpentes"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MoCreatures:mocegg",
+        "damage": 33
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "MoCreatures:reptilehide",
+        "damage": 0
+       },
+       "required": 5,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:saddle",
+     "damage": 0,
+     "amount": 1
+    },
+    {
+     "id": "MoCreatures:reptilehide",
+     "damage": 0,
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "name": "Pin\u00e7a Amiga",
+   "description": "Escorpi\u00f5es carregam filhotes nas costas. Derrote a m\u00e3e e o filhote pode vir com voc\u00ea.",
+   "x": 119,
+   "y": 83,
+   "bigicon": false,
+   "icon": {
+    "id": "MoCreatures:scorpstingdirt",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Encantador de Serpentes"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MoCreatures:chitin",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "MoCreatures:mocegg",
+     "damage": 41,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "Armadura de Quitina",
+   "description": "[Opcional] Conjunto completo tem um efeito especial.",
+   "x": 157,
+   "y": 83,
+   "bigicon": false,
+   "icon": {
+    "id": "MoCreatures:scorphelmetdirt",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Pin\u00e7a Amiga"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MoCreatures:scorphelmetdirt",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "MoCreatures:scorpplatedirt",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "MoCreatures:scorplegsdirt",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "MoCreatures:scorpbootsdirt",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "MoCreatures:chitinblack",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "O Cajado do Portal",
+   "description": "Essence of Light, vara de blaze e olho de ender.",
+   "x": 81,
+   "y": 140,
+   "bigicon": true,
+   "icon": {
+    "id": "MoCreatures:staffportal",
+    "damage": 0
+   },
+   "prerequisites": [
+    "{Matilha III: Cavalos Lend\u00e1rios}[Ess\u00eancia de Luz]"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MoCreatures:staffportal",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:quartz_block",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "O Covil dos Wyverns",
+   "description": "Use o cajado no ch\u00e3o, em campo aberto. O portal leva a uma ilha de \u00e1rvores estranhas, onde vivem as feras que fugiram na Ruptura.",
+   "x": 119,
+   "y": 159,
+   "bigicon": true,
+   "icon": {
+    "id": "MoCreatures:staffportal",
+    "damage": 0
+   },
+   "prerequisites": [
+    "O Cajado do Portal"
+   ],
+   "tasks": [
+    {
+     "type": "LOCATION",
+     "description": "Viajar",
+     "longDescription": "Chegue at\u00e9 l\u00e1. Basta entrar no mundo indicado.",
+     "locations": [
+      {
+       "name": "Entrar no Covil dos Wyverns",
+       "x": 0,
+       "y": 64,
+       "z": 0,
+       "dim": -17,
+       "radius": -1,
+       "visible": "NONE",
+       "icon": {
+        "id": "MoCreatures:staffportal",
+        "damage": 0
+       }
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:golden_apple",
+     "damage": 0,
+     "amount": 4
+    },
+    {
+     "id": "minecraft:arrow",
+     "damage": 0,
+     "amount": 64
+    }
+   ]
+  },
+  {
+   "name": "Ovo de Wyvern",
+   "description": "Wyverns selvagens \u00e0s vezes deixam ovos. Qualquer cor serve.",
+   "x": 157,
+   "y": 121,
+   "bigicon": false,
+   "icon": {
+    "id": "MoCreatures:mocegg",
+    "damage": 50
+   },
+   "prerequisites": [
+    "O Covil dos Wyverns"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MoCreatures:mocegg",
+        "damage": 50
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:torch",
+     "damage": 0,
+     "amount": 16
+    },
+    {
+     "id": "MoCreatures:ratraw",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Cavaleiro de Wyvern",
+   "description": "Choque o ovo, alimente com rato ou peru cru e coloque a sela quando crescer. Precisa de um Essence of Light por perto para as linhagens raras.",
+   "x": 195,
+   "y": 107,
+   "bigicon": true,
+   "icon": {
+    "id": "MoCreatures:mocegg",
+    "damage": 54
+   },
+   "prerequisites": [
+    "Ovo de Wyvern"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MoCreatures:turkeyraw",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "MoCreatures:horsesaddle",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:diamond",
+     "damage": 0,
+     "amount": 8
+    },
+    {
+     "id": "minecraft:golden_apple",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Fragmento da Matilha",
+   "description": "\"As feras n\u00e3o fugiram dos homens. Fugiram do Sil\u00eancio, e tentaram avisar.\" Um wyvern velho deposita algo brilhante aos seus p\u00e9s. O Fragmento da Matilha \u00e9 seu.",
+   "x": 233,
+   "y": 102,
+   "bigicon": true,
+   "icon": {
+    "id": "MoCreatures:unicornhorn",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Cavaleiro de Wyvern",
+    "{Matilha II: Fazenda Viva}[Banquete da Matilha]"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MoCreatures:unicornhorn",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:nether_star",
+     "damage": 0,
+     "amount": 1
+    },
+    {
+     "id": "minecraft:diamond",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  }
+ ]
+}

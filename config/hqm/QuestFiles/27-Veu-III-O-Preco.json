@@ -1,0 +1,420 @@
+{
+ "name": "V\u00e9u III: O Pre\u00e7o",
+ "description": "Blood Magic: poder r\u00e1pido, pago com a pr\u00f3pria vida. Tenha comida por perto.",
+ "quests": [
+  {
+   "name": "Altar de Sangue",
+   "description": "\"A Tecel\u00e3 odiava este cap\u00edtulo. Escreveu mesmo assim.\"",
+   "x": 43,
+   "y": 102,
+   "bigicon": false,
+   "icon": {
+    "id": "AWWayofTime:Altar",
+    "damage": 0
+   },
+   "prerequisites": [
+    "{O Despertar}[O Quinto S\u00edmbolo]",
+    "{O Despertar}[Brilho nas Profundezas]"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "AWWayofTime:Altar",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "AWWayofTime:sacrificialKnife",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:cooked_beef",
+     "damage": 0,
+     "amount": 32
+    }
+   ]
+  },
+  {
+   "name": "Weak Blood Orb",
+   "description": "Um diamante e 2.000 de vida no altar. Use o Sacrificial Orb aos poucos.",
+   "x": 81,
+   "y": 107,
+   "bigicon": true,
+   "icon": {
+    "id": "AWWayofTime:weakBloodOrb",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Altar de Sangue"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "AWWayofTime:weakBloodOrb",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:golden_apple",
+     "damage": 0,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "Blank Slate",
+   "description": "Pedra lisa e sangue. \u00c9 a base das runas e dos sigilos.",
+   "x": 119,
+   "y": 102,
+   "bigicon": false,
+   "icon": {
+    "id": "AWWayofTime:blankSlate",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Weak Blood Orb"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "AWWayofTime:blankSlate",
+        "damage": 0
+       },
+       "required": 4,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "AWWayofTime:divinationSigil",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:stone",
+     "damage": 0,
+     "amount": 32
+    }
+   ]
+  },
+  {
+   "name": "Altar N\u00edvel 2",
+   "description": "Oito Blood Runes em volta do altar, um bloco abaixo.",
+   "x": 157,
+   "y": 107,
+   "bigicon": false,
+   "icon": {
+    "id": "AWWayofTime:AlchemicalWizardrybloodRune",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Blank Slate"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "AWWayofTime:AlchemicalWizardrybloodRune",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "AWWayofTime:blankSlate",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Apprentice Blood Orb",
+   "description": "Uma esmeralda para o segundo pacto.",
+   "x": 195,
+   "y": 102,
+   "bigicon": false,
+   "icon": {
+    "id": "AWWayofTime:apprenticeBloodOrb",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Altar N\u00edvel 2"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "AWWayofTime:apprenticeBloodOrb",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "AWWayofTime:reinforcedSlate",
+        "damage": 0
+       },
+       "required": 2,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:golden_apple",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Magician Blood Orb",
+   "description": "Altar n\u00edvel 3: pilares com glowstone no topo.",
+   "x": 233,
+   "y": 107,
+   "bigicon": true,
+   "icon": {
+    "id": "AWWayofTime:magicianBloodOrb",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Apprentice Blood Orb"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "AWWayofTime:magicianBloodOrb",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "AWWayofTime:imbuedSlate",
+        "damage": 0
+       },
+       "required": 2,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:diamond",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Rituais",
+   "description": "O Ritual Diviner desenha o c\u00edrculo por voc\u00ea.",
+   "x": 271,
+   "y": 64,
+   "bigicon": false,
+   "icon": {
+    "id": "AWWayofTime:masterStone",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Magician Blood Orb"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "AWWayofTime:masterStone",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "AWWayofTime:ritualStone",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "AWWayofTime:itemRitualDiviner",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "AWWayofTime:ritualStone",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "L\u00e2mina Vinculada",
+   "description": "[Opcional] Uma espada que n\u00e3o quebra. S\u00f3 cobra.",
+   "x": 271,
+   "y": 102,
+   "bigicon": false,
+   "icon": {
+    "id": "AWWayofTime:energySword",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Magician Blood Orb"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "AWWayofTime:energySword",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:golden_apple",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Fragmento do V\u00e9u",
+   "description": "A \u00faltima p\u00e1gina se escreve sozinha: \"Fui eu quem parou o Eixo. O Sil\u00eancio seguia a luz dele. Se voc\u00eas o ligarem de novo, precisam mudar a can\u00e7\u00e3o. Perdoem-me. Assinado: \u00cdris, a Tecel\u00e3.\"",
+   "x": 271,
+   "y": 140,
+   "bigicon": true,
+   "icon": {
+    "id": "Thaumcraft:ItemThaumonomicon",
+    "damage": 0
+   },
+   "prerequisites": [
+    "{V\u00e9u II: O Estudo}[Altar de Infus\u00e3o]",
+    "{V\u00e9u I: O Jardim}[Terrasteel]",
+    "Magician Blood Orb"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Thaumcraft:ItemResource",
+        "damage": 2
+       },
+       "required": 8,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "Botania:manaResource",
+        "damage": 4
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "AWWayofTime:imbuedSlate",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:nether_star",
+     "damage": 0,
+     "amount": 1
+    },
+    {
+     "id": "minecraft:diamond",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  }
+ ]
+}

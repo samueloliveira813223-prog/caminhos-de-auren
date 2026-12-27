@@ -1,0 +1,361 @@
+{
+ "name": "Astro IV: Asteroides",
+ "description": "Gelo, tit\u00e2nio, escurid\u00e3o e nenhuma gravidade para ajudar.",
+ "quests": [
+  {
+   "name": "Tier 3 Rocket",
+   "description": "Precisa de uma Heavy Nose Cone com Beam Core e de motores pesados.",
+   "x": 81,
+   "y": 83,
+   "bigicon": true,
+   "icon": {
+    "id": "GalacticraftMars:item.itemTier3Rocket",
+    "damage": 0
+   },
+   "prerequisites": [
+    "{Astro III: Marte}[Projetos de Marte]"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "GalacticraftMars:item.itemTier3Rocket",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "GalacticraftCore:item.fuelCanisterPartial",
+     "damage": 0,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "Roupa T\u00e9rmica",
+   "description": "Fora de Marte, frio e calor matam. Vista por baixo da armadura.",
+   "x": 81,
+   "y": 121,
+   "bigicon": false,
+   "icon": {
+    "id": "GalacticraftMars:item.thermalPadding",
+    "damage": 0
+   },
+   "prerequisites": [
+    "{Astro III: Marte}[Projetos de Marte]"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "GalacticraftMars:item.thermalPadding",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "GalacticraftMars:item.thermalPadding",
+        "damage": 1
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "GalacticraftMars:item.thermalPadding",
+        "damage": 2
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "GalacticraftMars:item.thermalPadding",
+        "damage": 3
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "GalacticraftMars:item.itemBasicAsteroids",
+     "damage": 7,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "O Cintur\u00e3o",
+   "description": "Pouse, segure firme e acenda luz. Muita luz.",
+   "x": 119,
+   "y": 107,
+   "bigicon": true,
+   "icon": {
+    "id": "GalacticraftMars:tile.asteroidsBlock",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Tier 3 Rocket",
+    "Roupa T\u00e9rmica"
+   ],
+   "tasks": [
+    {
+     "type": "LOCATION",
+     "description": "Viajar",
+     "longDescription": "Chegue at\u00e9 l\u00e1. Basta entrar no mundo indicado.",
+     "locations": [
+      {
+       "name": "Chegar aos Asteroides",
+       "x": 0,
+       "y": 64,
+       "z": 0,
+       "dim": -30,
+       "radius": -1,
+       "visible": "NONE",
+       "icon": {
+        "id": "GalacticraftMars:tile.asteroidsBlock",
+        "damage": 0
+       }
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "GalacticraftCore:tile.arclamp",
+     "damage": 0,
+     "amount": 2
+    },
+    {
+     "id": "GalacticraftCore:tile.glowstoneTorch",
+     "damage": 0,
+     "amount": 32
+    }
+   ]
+  },
+  {
+   "name": "Gancho",
+   "description": "[Opcional] Um passo em falso aqui dura para sempre.",
+   "x": 157,
+   "y": 83,
+   "bigicon": false,
+   "icon": {
+    "id": "GalacticraftMars:item.grapple",
+    "damage": 0
+   },
+   "prerequisites": [
+    "O Cintur\u00e3o"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "GalacticraftMars:item.grapple",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:string",
+     "damage": 0,
+     "amount": 32
+    }
+   ]
+  },
+  {
+   "name": "Tit\u00e2nio",
+   "description": "Ilmenite d\u00e1 fragmentos de tit\u00e2nio e de ferro.",
+   "x": 157,
+   "y": 121,
+   "bigicon": false,
+   "icon": {
+    "id": "GalacticraftMars:item.itemBasicAsteroids",
+    "damage": 4
+   },
+   "prerequisites": [
+    "O Cintur\u00e3o"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "GalacticraftMars:item.itemBasicAsteroids",
+        "damage": 4
+       },
+       "required": 4,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "GalacticraftMars:item.itemBasicAsteroids",
+        "damage": 5
+       },
+       "required": 4,
+       "precision": "ORE_DICTIONARY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "GalacticraftMars:item.itemBasicAsteroids",
+     "damage": 5,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Astro Miner",
+   "description": "Um drone que minera asteroides e volta sozinho para a base.",
+   "x": 195,
+   "y": 83,
+   "bigicon": true,
+   "icon": {
+    "id": "GalacticraftMars:item.itemAstroMiner",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Tit\u00e2nio"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "GalacticraftMars:item.itemAstroMiner",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "GalacticraftMars:tile.minerBase",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "GalacticraftMars:item.itemBasicAsteroids",
+     "damage": 6,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Telepad",
+   "description": "[Opcional] Curta dist\u00e2ncia, longa hist\u00f3ria.",
+   "x": 195,
+   "y": 121,
+   "bigicon": false,
+   "icon": {
+    "id": "GalacticraftMars:tile.telepadShort",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Tit\u00e2nio"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "GalacticraftMars:tile.telepadShort",
+        "damage": 0
+       },
+       "required": 2,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:ender_pearl",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Orion Drive",
+   "description": "[Opcional] \"A Aurora tinha um destes no conv\u00e9s. Z\u00eanite dizia que era o cora\u00e7\u00e3o dela.\"",
+   "x": 233,
+   "y": 102,
+   "bigicon": true,
+   "icon": {
+    "id": "GalacticraftMars:item.orionDrive",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Astro Miner"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "GalacticraftMars:item.orionDrive",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:nether_star",
+     "damage": 0,
+     "amount": 1
+    }
+   ]
+  }
+ ]
+}

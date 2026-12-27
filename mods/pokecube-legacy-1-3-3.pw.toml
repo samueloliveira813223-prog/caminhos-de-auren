@@ -1,0 +1,8 @@
+name = "Pokecube Legacy 1.3.3.jar"
+filename = "Pokecube Legacy 1.3.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1b783adaf8e4d28ce7e4ed1e29c97d2faf510d0b"
+url = "https://cdn.modrinth.com/data/nysaT3Jv/versions/vKkXOTHD/Pokecube%20Legacy%201.3.3.jar"

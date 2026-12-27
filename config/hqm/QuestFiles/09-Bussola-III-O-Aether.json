@@ -1,0 +1,566 @@
+{
+ "name": "B\u00fassola III: O Aether",
+ "description": "Ilhas no c\u00e9u, bois com asas e tr\u00eas masmorras. O oposto do Nether, e quase t\u00e3o perigoso.",
+ "quests": [
+  {
+   "name": "Moldura de Luz",
+   "description": "Monte uma moldura igual \u00e0 do Nether, mas de glowstone, e acenda com um balde de \u00e1gua.",
+   "x": 24,
+   "y": 50,
+   "bigicon": true,
+   "icon": {
+    "id": "minecraft:glowstone",
+    "damage": 0
+   },
+   "prerequisites": [
+    "{B\u00fassola I: Mapas e Ru\u00ednas}[A Porta Vermelha]"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:glowstone",
+        "damage": 0
+       },
+       "required": 10,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:water_bucket",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    },
+    {
+     "type": "LOCATION",
+     "description": "Viajar",
+     "longDescription": "Chegue at\u00e9 l\u00e1. Basta entrar no mundo indicado.",
+     "locations": [
+      {
+       "name": "Entrar no Aether",
+       "x": 0,
+       "y": 64,
+       "z": 0,
+       "dim": 4,
+       "radius": -1,
+       "visible": "NONE",
+       "icon": {
+        "id": "minecraft:glowstone",
+        "damage": 0
+       }
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:cooked_beef",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "Madeira do C\u00e9u",
+   "description": "Ferramentas comuns funcionam mal aqui. Comece com Skyroot e Holystone. Skyroot dobra o que os blocos soltam.",
+   "x": 62,
+   "y": 55,
+   "bigicon": false,
+   "icon": {
+    "id": "aether_legacy:skyroot_pickaxe",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Moldura de Luz"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "aether_legacy:skyroot_pickaxe",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "aether_legacy:holystone_pickaxe",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "aether_legacy:ambrosium_shard",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Ambrosium",
+   "description": "O carv\u00e3o do Aether: luz, cura e combust\u00edvel.",
+   "x": 100,
+   "y": 50,
+   "bigicon": false,
+   "icon": {
+    "id": "aether_legacy:ambrosium_shard",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Madeira do C\u00e9u"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "aether_legacy:ambrosium_shard",
+        "damage": 0
+       },
+       "required": 16,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "aether_legacy:ambrosium_torch",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "aether_legacy:ambrosium_torch",
+     "damage": 0,
+     "amount": 32
+    }
+   ]
+  },
+  {
+   "name": "Zanite",
+   "description": "Quanto mais gasta, mais r\u00e1pida a ferramenta de Zanite fica.",
+   "x": 138,
+   "y": 31,
+   "bigicon": false,
+   "icon": {
+    "id": "aether_legacy:zanite_gemstone",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Ambrosium"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "aether_legacy:zanite_gemstone",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "aether_legacy:zanite_pickaxe",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "aether_legacy:zanite_gemstone",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "O Altar",
+   "description": "Encanta e conserta usando Ambrosium.",
+   "x": 176,
+   "y": 50,
+   "bigicon": false,
+   "icon": {
+    "id": "aether_legacy:enchanter",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Zanite"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "aether_legacy:enchanter",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "aether_legacy:healing_stone",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "aether_legacy:ambrosium_shard",
+     "damage": 0,
+     "amount": 32
+    }
+   ]
+  },
+  {
+   "name": "Gravitite",
+   "description": "O min\u00e9rio cai para cima. Encante no Altar antes de forjar.",
+   "x": 214,
+   "y": 31,
+   "bigicon": false,
+   "icon": {
+    "id": "aether_legacy:enchanted_gravitite",
+    "damage": 0
+   },
+   "prerequisites": [
+    "O Altar"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "aether_legacy:enchanted_gravitite",
+        "damage": 0
+       },
+       "required": 4,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "aether_legacy:enchanted_gravitite",
+     "damage": 0,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "Um Moa Para Chamar de Seu",
+   "description": "[Opcional] Coloque um ovo de Moa na Incubator com Ambrosium e alimente o filhote com Aechor Petals at\u00e9 crescer. Ele salta v\u00e1rias vezes no ar.",
+   "x": 214,
+   "y": 69,
+   "bigicon": false,
+   "icon": {
+    "id": "aether_legacy:incubator",
+    "damage": 0
+   },
+   "prerequisites": [
+    "O Altar"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "aether_legacy:incubator",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "aether_legacy:aechor_petal",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:saddle",
+     "damage": 0,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "Paraquedas",
+   "description": "[Opcional] Quem cai do Aether cai do c\u00e9u do mundo normal. Pense nisso.",
+   "x": 138,
+   "y": 69,
+   "bigicon": false,
+   "icon": {
+    "id": "aether_legacy:cold_parachute",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Ambrosium"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "aether_legacy:cold_parachute",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "aether_legacy:golden_parachute",
+     "damage": 0,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "Masmorra de Bronze",
+   "description": "O Slider \u00e9 um cubo de pedra com muita pressa. S\u00f3 picaretas o machucam.",
+   "x": 252,
+   "y": 50,
+   "bigicon": true,
+   "icon": {
+    "id": "aether_legacy:dungeon_key",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Gravitite"
+   ],
+   "tasks": [
+    {
+     "type": "KILL",
+     "description": "Derrotar",
+     "longDescription": "Derrote estas criaturas.",
+     "mobs": [
+      {
+       "name": "Slider",
+       "mob": "aether_legacy.slider",
+       "kills": 1,
+       "exact": false,
+       "icon": {
+        "id": "aether_legacy:dungeon_key",
+        "damage": 0
+       }
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:diamond",
+     "damage": 0,
+     "amount": 3
+    },
+    {
+     "id": "aether_legacy:zanite_gemstone",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Masmorra de Prata",
+   "description": "Ven\u00e7a dez valqu\u00edrias em duelo e leve dez Victory Medals \u00e0 rainha. Ela s\u00f3 luta com quem prova o seu valor.",
+   "x": 290,
+   "y": 55,
+   "bigicon": true,
+   "icon": {
+    "id": "aether_legacy:victory_medal",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Masmorra de Bronze"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "aether_legacy:victory_medal",
+        "damage": 0
+       },
+       "required": 10,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    },
+    {
+     "type": "KILL",
+     "description": "Derrotar",
+     "longDescription": "Derrote estas criaturas.",
+     "mobs": [
+      {
+       "name": "Rainha das Valqu\u00edrias",
+       "mob": "aether_legacy.valkyrie_queen",
+       "kills": 1,
+       "exact": false,
+       "icon": {
+        "id": "aether_legacy:victory_medal",
+        "damage": 0
+       }
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:diamond",
+     "damage": 0,
+     "amount": 5
+    },
+    {
+     "id": "aether_legacy:golden_amber",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Masmorra de Ouro",
+   "description": "O Esp\u00edrito do Sol n\u00e3o sente espadas. Rebata as bolas de gelo contra ele.",
+   "x": 290,
+   "y": 153,
+   "bigicon": true,
+   "icon": {
+    "id": "aether_legacy:dungeon_key",
+    "damage": 2
+   },
+   "prerequisites": [
+    "Masmorra de Prata"
+   ],
+   "tasks": [
+    {
+     "type": "KILL",
+     "description": "Derrotar",
+     "longDescription": "Derrote estas criaturas.",
+     "mobs": [
+      {
+       "name": "Esp\u00edrito do Sol",
+       "mob": "aether_legacy.sun_spirit",
+       "kills": 1,
+       "exact": false,
+       "icon": {
+        "id": "aether_legacy:dungeon_key",
+        "damage": 2
+       }
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:nether_star",
+     "damage": 0,
+     "amount": 1
+    },
+    {
+     "id": "aether_legacy:life_shard",
+     "damage": 0,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "Mais Vida",
+   "description": "[Opcional] Um Life Shard aumenta os seus cora\u00e7\u00f5es para sempre. \"O Vento tinha vinte. N\u00e3o foi o bastante. Ele nunca falou de qu\u00ea fugia.\"",
+   "x": 252,
+   "y": 158,
+   "bigicon": false,
+   "icon": {
+    "id": "aether_legacy:life_shard",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Masmorra de Ouro"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "aether_legacy:life_shard",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:golden_apple",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  }
+ ]
+}

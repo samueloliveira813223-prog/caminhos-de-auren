@@ -1,0 +1,13 @@
+name = "millenaire-6.0.2.jar"
+filename = "millenaire-6.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "bfc67d96fdd1e7f2cada258e1d92935199476449"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2583202
+project-id = 270871

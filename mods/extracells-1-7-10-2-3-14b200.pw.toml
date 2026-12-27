@@ -1,0 +1,13 @@
+name = "ExtraCells-1.7.10-2.3.14b200.jar"
+filename = "ExtraCells-1.7.10-2.3.14b200.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "618e59eff75f983d000406df4b34df1807c346ab"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2497337
+project-id = 229218

@@ -1,0 +1,929 @@
+{
+ "name": "Forja II: Alta Tens\u00e3o",
+ "description": "M\u00e9dia e alta tens\u00e3o, ligas avan\u00e7adas, armaduras el\u00e9tricas e mat\u00e9ria criada do nada.",
+ "quests": [
+  {
+   "name": "Metal Former",
+   "description": "Lamina, corta e extruda metal sem gastar martelos. Troque o modo no bot\u00e3o da m\u00e1quina.",
+   "x": 24,
+   "y": 50,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:blockMachine2",
+    "damage": 4
+   },
+   "prerequisites": [
+    "{Forja I: A Centelha}[Reserva da Oficina]"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:blockMachine2",
+        "damage": 4
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:itemPlates",
+     "damage": 4,
+     "amount": 8
+    },
+    {
+     "id": "IC2:itemPlates",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Cuidado, Alta Tens\u00e3o",
+   "description": "M\u00e1quina comum s\u00f3 aguenta 32 EU por vez. Ligar energia demais causa explos\u00e3o. Transformadores existem por um motivo.",
+   "x": 62,
+   "y": 31,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:blockElectric",
+    "damage": 3
+   },
+   "prerequisites": [
+    "Metal Former"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:blockElectric",
+        "damage": 3
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "IC2:blockElectric",
+        "damage": 4
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:itemRubber",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "CESU",
+   "description": "Mais energia, 128 EU por pacote. O primeiro passo para a m\u00e9dia tens\u00e3o.",
+   "x": 100,
+   "y": 31,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:blockElectric",
+    "damage": 7
+   },
+   "prerequisites": [
+    "Cuidado, Alta Tens\u00e3o"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:blockElectric",
+        "damage": 7
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:itemPlates",
+     "damage": 2,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Triplicar Min\u00e9rios I",
+   "description": "Min\u00e9rio mo\u00eddo, lavado e centrifugado rende bem mais. A Ore Washing Plant precisa de \u00e1gua.",
+   "x": 62,
+   "y": 69,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:blockMachine2",
+    "damage": 5
+   },
+   "prerequisites": [
+    "Metal Former"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:blockMachine2",
+        "damage": 5
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:itemCrushedOre",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Triplicar Min\u00e9rios II",
+   "description": "A Thermal Centrifuge precisa esquentar. Um sinal de redstone mant\u00e9m o calor ligado.",
+   "x": 100,
+   "y": 69,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:blockMachine2",
+    "damage": 3
+   },
+   "prerequisites": [
+    "Triplicar Min\u00e9rios I"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:blockMachine2",
+        "damage": 3
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:itemPurifiedCrushedOre",
+     "damage": 2,
+     "amount": 8
+    },
+    {
+     "id": "IC2:itemPurifiedCrushedOre",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Circuito Avan\u00e7ado",
+   "description": "Glowstone, l\u00e1pis e redstone em volta de um circuito comum.",
+   "x": 138,
+   "y": 16,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:itemPartCircuitAdv",
+    "damage": 0
+   },
+   "prerequisites": [
+    "CESU"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:itemPartCircuitAdv",
+        "damage": 0
+       },
+       "required": 2,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:glowstone_dust",
+     "damage": 0,
+     "amount": 8
+    },
+    {
+     "id": "minecraft:dye",
+     "damage": 4,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Liga Avan\u00e7ada",
+   "description": "Junte ferro refinado, bronze e estanho num Mixed Metal Ingot e passe no Compressor.",
+   "x": 138,
+   "y": 50,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:itemIngot",
+    "damage": 4
+   },
+   "prerequisites": [
+    "CESU"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:itemIngot",
+        "damage": 4
+       },
+       "required": 2,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "IC2:itemPartAlloy",
+        "damage": 0
+       },
+       "required": 4,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:itemPartAlloy",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Placa de Carbono",
+   "description": "P\u00f3 de carv\u00e3o vira fibra, malha e, no Compressor, uma placa leve e dura.",
+   "x": 138,
+   "y": 84,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:itemPartCarbonPlate",
+    "damage": 0
+   },
+   "prerequisites": [
+    "CESU"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:itemPartCarbonPlate",
+        "damage": 0
+       },
+       "required": 4,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:itemDust",
+     "damage": 2,
+     "amount": 32
+    }
+   ]
+  },
+  {
+   "name": "Carca\u00e7a Avan\u00e7ada",
+   "description": "A base das m\u00e1quinas grandes. \"A partir daqui, a Ferrugem trabalhava de porta trancada.\"",
+   "x": 176,
+   "y": 69,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:blockMachine",
+    "damage": 12
+   },
+   "prerequisites": [
+    "Circuito Avan\u00e7ado",
+    "Liga Avan\u00e7ada",
+    "Placa de Carbono"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:blockMachine",
+        "damage": 12
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:itemIngot",
+     "damage": 3,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Energy Crystal",
+   "description": "Energium Dust no Compressor. Guarda muito mais que uma bateria.",
+   "x": 176,
+   "y": 31,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:itemDust2",
+    "damage": 2
+   },
+   "prerequisites": [
+    "Circuito Avan\u00e7ado"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:itemDust2",
+        "damage": 2
+       },
+       "required": 9,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "IC2:itemBatCrystal",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:redstone",
+     "damage": 0,
+     "amount": 16
+    },
+    {
+     "id": "minecraft:diamond",
+     "damage": 0,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "MFE",
+   "description": "4 milh\u00f5es de EU numa caixa. Agora sim a oficina tem f\u00f4lego.",
+   "x": 214,
+   "y": 50,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:blockElectric",
+    "damage": 1
+   },
+   "prerequisites": [
+    "Energy Crystal",
+    "Carca\u00e7a Avan\u00e7ada"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:blockElectric",
+        "damage": 1
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:itemCable",
+     "damage": 3,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Diamond Drill",
+   "description": "Minera obsidiana sem reclamar.",
+   "x": 214,
+   "y": 84,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:itemToolDDrill",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Carca\u00e7a Avan\u00e7ada"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:itemToolDDrill",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:diamond",
+     "damage": 0,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "Os P\u00e9s Fora do Ch\u00e3o",
+   "description": "Um Electric Jetpack: segure espa\u00e7o para subir. Guarde energia para a descida.",
+   "x": 214,
+   "y": 16,
+   "bigicon": true,
+   "icon": {
+    "id": "IC2:itemArmorJetpackElectric",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Energy Crystal"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:itemArmorJetpackElectric",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:itemArmorRubBoots",
+     "damage": 0,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "Armadura Nano",
+   "description": "Absorve dano gastando energia. Vai mudar a forma como voc\u00ea encara as cavernas.",
+   "x": 252,
+   "y": 69,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:itemArmorNanoHelmet",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Placa de Carbono",
+    "Energy Crystal"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:itemArmorNanoHelmet",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "IC2:itemArmorNanoChestplate",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "IC2:itemArmorNanoLegs",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "IC2:itemArmorNanoBoots",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:itemNightvisionGoggles",
+     "damage": 0,
+     "amount": 1
+    },
+    {
+     "id": "IC2:itemBatCrystal",
+     "damage": 0,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "Nano Saber",
+   "description": "[Opcional] Clique com o direito para ligar. Funciona melhor do que qualquer discurso.",
+   "x": 290,
+   "y": 69,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:itemNanoSaber",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Armadura Nano"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:itemNanoSaber",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:itemPartCarbonPlate",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Cristal Lapotron",
+   "description": "O \u00faltimo degrau das baterias port\u00e1teis.",
+   "x": 252,
+   "y": 31,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:itemBatLamaCrystal",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Energy Crystal"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:itemBatLamaCrystal",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:dye",
+     "damage": 4,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "MFSU",
+   "description": "40 milh\u00f5es de EU. A Forja inteira cabia numa destas.",
+   "x": 290,
+   "y": 31,
+   "bigicon": true,
+   "icon": {
+    "id": "IC2:blockElectric",
+    "damage": 2
+   },
+   "prerequisites": [
+    "Cristal Lapotron",
+    "MFE"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:blockElectric",
+        "damage": 2
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:itemCable",
+     "damage": 9,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Ir\u00eddio",
+   "description": "Raro em ba\u00fas de masmorras, ou fabricado com UU-Matter. \u00c9 o osso do Eixo.",
+   "x": 290,
+   "y": 134,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:itemOreIridium",
+    "damage": 0
+   },
+   "prerequisites": [
+    "MFSU"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:itemOreIridium",
+        "damage": 0
+       },
+       "required": 4,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:itemOreIridium",
+     "damage": 0,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "Mat\u00e9ria do Nada",
+   "description": "O Mass Fabricator transforma energia pura em UU-Matter. Coloque Scrap para acelerar. \"Se d\u00e1 para criar mat\u00e9ria, d\u00e1 para refazer um mundo.\"",
+   "x": 290,
+   "y": 172,
+   "bigicon": true,
+   "icon": {
+    "id": "IC2:blockMachine",
+    "damage": 14
+   },
+   "prerequisites": [
+    "MFSU"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:blockMachine",
+        "damage": 14
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:itemScrapbox",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "Replicar",
+   "description": "[Opcional] O Scanner l\u00ea um item, o Pattern Storage guarda o padr\u00e3o e o Replicator cria c\u00f3pias gastando UU-Matter.",
+   "x": 252,
+   "y": 172,
+   "bigicon": false,
+   "icon": {
+    "id": "IC2:blockMachine2",
+    "damage": 7
+   },
+   "prerequisites": [
+    "Mat\u00e9ria do Nada"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:blockMachine2",
+        "damage": 7
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "IC2:blockMachine2",
+        "damage": 6
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "IC2:blockMachine2",
+        "damage": 8
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:itemOreIridium",
+     "damage": 0,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "Armadura Qu\u00e2ntica",
+   "description": "Capacete que respira por voc\u00ea, pernas que correm, botas que saltam. O traje de gala da Mestra Ferrugem.",
+   "x": 252,
+   "y": 134,
+   "bigicon": true,
+   "icon": {
+    "id": "IC2:itemArmorQuantumHelmet",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Ir\u00eddio",
+    "Cristal Lapotron",
+    "Armadura Nano"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "IC2:itemArmorQuantumHelmet",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "IC2:itemArmorQuantumChestplate",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "IC2:itemArmorQuantumLegs",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "IC2:itemArmorQuantumBoots",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:nether_star",
+     "damage": 0,
+     "amount": 1
+    },
+    {
+     "id": "minecraft:experience_bottle",
+     "damage": 0,
+     "amount": 32
+    }
+   ]
+  }
+ ]
+}

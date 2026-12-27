@@ -1,0 +1,456 @@
+{
+ "name": "V\u00e9u I: O Jardim",
+ "description": "Botania: magia feita com flores, mana e paci\u00eancia. Um bom come\u00e7o para quem nunca mexeu com magia.",
+ "quests": [
+  {
+   "name": "Flores M\u00edsticas",
+   "description": "\"A Tecel\u00e3 come\u00e7ou assim, com terra debaixo das unhas.\" Colha flores coloridas e separe as p\u00e9talas. O Lexica Botania explica cada passo.",
+   "x": 24,
+   "y": 50,
+   "bigicon": false,
+   "icon": {
+    "id": "Botania:lexicon",
+    "damage": 0
+   },
+   "prerequisites": [
+    "{O Despertar}[O Quinto S\u00edmbolo]"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Botania:petal",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "ORE_DICTIONARY"
+      },
+      {
+       "item": {
+        "id": "Botania:lexicon",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "Botania:fertilizer",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Botic\u00e1rio de P\u00e9talas",
+   "description": "Encha com \u00e1gua, jogue as p\u00e9talas e, por \u00faltimo, uma semente.",
+   "x": 62,
+   "y": 55,
+   "bigicon": false,
+   "icon": {
+    "id": "Botania:altar",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Flores M\u00edsticas"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Botania:altar",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:wheat_seeds",
+     "damage": 0,
+     "amount": 16
+    },
+    {
+     "id": "minecraft:water_bucket",
+     "damage": 0,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "Pedra e Madeira Vivas",
+   "description": "A Pure Daisy transforma pedra e troncos que estiverem em volta dela. Leva cerca de um minuto.",
+   "x": 100,
+   "y": 50,
+   "bigicon": true,
+   "icon": {
+    "id": "Botania:livingrock",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Botic\u00e1rio de P\u00e9talas"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Botania:livingrock",
+        "damage": 0
+       },
+       "required": 16,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "Botania:livingwood",
+        "damage": 0
+       },
+       "required": 16,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "Botania:livingrock",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Fonte de Mana",
+   "description": "Uma flor geradora, um Mana Spreader e uma Mana Pool. Aponte o Spreader com a Wand of the Forest.",
+   "x": 138,
+   "y": 55,
+   "bigicon": false,
+   "icon": {
+    "id": "Botania:twigWand",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Pedra e Madeira Vivas"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Botania:twigWand",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "Botania:spreader",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "Botania:pool",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:coal",
+     "damage": 0,
+     "amount": 32
+    }
+   ]
+  },
+  {
+   "name": "A\u00e7o de Mana",
+   "description": "Jogue ferro, diamante e p\u00e9rola na piscina.",
+   "x": 176,
+   "y": 50,
+   "bigicon": false,
+   "icon": {
+    "id": "Botania:manaResource",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Fonte de Mana"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Botania:manaResource",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "Botania:manaResource",
+        "damage": 2
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "Botania:manaResource",
+        "damage": 1
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "Botania:manaResource",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Altar R\u00fanico",
+   "description": "\u00c1gua, Fogo, Terra e Ar.",
+   "x": 214,
+   "y": 55,
+   "bigicon": true,
+   "icon": {
+    "id": "Botania:runeAltar",
+    "damage": 0
+   },
+   "prerequisites": [
+    "A\u00e7o de Mana"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Botania:runeAltar",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "Botania:rune",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "Botania:rune",
+        "damage": 1
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "Botania:rune",
+        "damage": 2
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "Botania:rune",
+        "damage": 3
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "Botania:livingrock",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "Terrasteel",
+   "description": "Precisa de meia piscina de mana de uma vez s\u00f3.",
+   "x": 252,
+   "y": 50,
+   "bigicon": true,
+   "icon": {
+    "id": "Botania:terraPlate",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Altar R\u00fanico"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Botania:terraPlate",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "Botania:manaResource",
+        "damage": 4
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "Botania:manaResource",
+     "damage": 2,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "Portal de Alfheim",
+   "description": "Os elfos trocam materiais, mas n\u00e3o deixam ningu\u00e9m passar. \"Eles sabem o que aconteceu com a Tecel\u00e3. Fecharam a porta mesmo assim.\"",
+   "x": 290,
+   "y": 55,
+   "bigicon": true,
+   "icon": {
+    "id": "Botania:alfheimPortal",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Terrasteel"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Botania:alfheimPortal",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "Botania:manaResource",
+        "damage": 7
+       },
+       "required": 4,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "Botania:manaResource",
+     "damage": 7,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "A Guardi\u00e3 de Gaia",
+   "description": "Um beacon, quatro pilares de Gaia e um lingote de Terrasteel. Lute em campo aberto.",
+   "x": 290,
+   "y": 153,
+   "bigicon": true,
+   "icon": {
+    "id": "Botania:manaResource",
+    "damage": 5
+   },
+   "prerequisites": [
+    "Portal de Alfheim"
+   ],
+   "tasks": [
+    {
+     "type": "KILL",
+     "description": "Derrotar",
+     "longDescription": "Derrote estas criaturas.",
+     "mobs": [
+      {
+       "name": "Guardi\u00e3 de Gaia",
+       "mob": "Botania.botania:doppleganger",
+       "kills": 1,
+       "exact": false,
+       "icon": {
+        "id": "Botania:manaResource",
+        "damage": 5
+       }
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:nether_star",
+     "damage": 0,
+     "amount": 1
+    },
+    {
+     "id": "minecraft:diamond",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  }
+ ]
+}

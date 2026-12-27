@@ -1,0 +1,8 @@
+name = "PlayerAPI-1.7.10-1.4.1-maka.jar"
+filename = "PlayerAPI-1.7.10-1.4.1-maka.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3c2cb1af414d776e45c46fc49a1bae4b31296a85"
+url = "https://github.com/makamys/PlayerAPI/releases/download/1.4.1-maka/PlayerAPI-1.7.10-1.4.1-maka.jar"

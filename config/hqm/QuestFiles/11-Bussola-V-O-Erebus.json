@@ -1,0 +1,443 @@
+{
+ "name": "B\u00fassola V: O Erebus",
+ "description": "O mundo dos insetos. Se voc\u00ea tem medo de aranha, este cap\u00edtulo \u00e9 opcional. Mas \u00e9 t\u00e3o bonito.",
+ "quests": [
+  {
+   "name": "A Pedra de Gaea",
+   "description": "Fa\u00e7a a Gaean Keystone e o Staff of Gaea.",
+   "x": 62,
+   "y": 102,
+   "bigicon": false,
+   "icon": {
+    "id": "erebus:gaeanKeystone",
+    "damage": 0
+   },
+   "prerequisites": [
+    "{B\u00fassola I: Mapas e Ru\u00ednas}[Descer Sem Medo]"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "erebus:gaeanKeystone",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "erebus:portalActivator",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:leaves",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "A Porta de Folhas",
+   "description": "Monte uma moldura vertical de pedra com 3x3 de folhas dentro. Coloque a Keystone colada na moldura e use o cajado nela: as folhas viram portal.",
+   "x": 100,
+   "y": 107,
+   "bigicon": true,
+   "icon": {
+    "id": "erebus:gaeanKeystone",
+    "damage": 0
+   },
+   "prerequisites": [
+    "A Pedra de Gaea"
+   ],
+   "tasks": [
+    {
+     "type": "LOCATION",
+     "description": "Viajar",
+     "longDescription": "Chegue at\u00e9 l\u00e1. Basta entrar no mundo indicado.",
+     "locations": [
+      {
+       "name": "Entrar no Erebus",
+       "x": 0,
+       "y": 64,
+       "z": 0,
+       "dim": 66,
+       "radius": -1,
+       "visible": "NONE",
+       "icon": {
+        "id": "erebus:gaeanKeystone",
+        "damage": 0
+       }
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:torch",
+     "damage": 0,
+     "amount": 32
+    },
+    {
+     "id": "minecraft:golden_apple",
+     "damage": 0,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "Repelente",
+   "description": "[Opcional] Um spray cria uma \u00e1rea onde insetos n\u00e3o entram.",
+   "x": 138,
+   "y": 64,
+   "bigicon": false,
+   "icon": {
+    "id": "erebus:sprayCan",
+    "damage": 0
+   },
+   "prerequisites": [
+    "A Porta de Folhas"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "erebus:sprayCan",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "erebus:sprayCan",
+     "damage": 0,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "Exoesqueleto",
+   "description": "Placas de besouros viram armadura.",
+   "x": 138,
+   "y": 102,
+   "bigicon": false,
+   "icon": {
+    "id": "erebus:materials",
+    "damage": 0
+   },
+   "prerequisites": [
+    "A Porta de Folhas"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "erebus:materials",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "erebus:chestplateExo",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "erebus:materials",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Jade",
+   "description": "Mais dura que o diamante, mais rara que a paz neste lugar.",
+   "x": 138,
+   "y": 140,
+   "bigicon": false,
+   "icon": {
+    "id": "erebus:materials",
+    "damage": 1
+   },
+   "prerequisites": [
+    "A Porta de Folhas"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "erebus:materials",
+        "damage": 1
+       },
+       "required": 6,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "erebus:pickaxeJade",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "erebus:materials",
+     "damage": 1,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Olhos Compostos",
+   "description": "Veja o Erebus como quem mora nele.",
+   "x": 176,
+   "y": 64,
+   "bigicon": false,
+   "icon": {
+    "id": "erebus:compoundGoggles",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Exoesqueleto"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "erebus:compoundGoggles",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "erebus:materials",
+     "damage": 13,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Planador",
+   "description": "Asas de lib\u00e9lula na armadura. Pule de um lugar alto e segure a tecla de planar.",
+   "x": 176,
+   "y": 102,
+   "bigicon": false,
+   "icon": {
+    "id": "erebus:armorGlider",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Exoesqueleto"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "erebus:armorGlider",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "erebus:materials",
+     "damage": 25,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Os Altares",
+   "description": "Quatro altares: cura, conserto, raio e experi\u00eancia.",
+   "x": 176,
+   "y": 140,
+   "bigicon": false,
+   "icon": {
+    "id": "erebus:materials",
+    "damage": 15
+   },
+   "prerequisites": [
+    "Jade"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "erebus:materials",
+        "damage": 15
+       },
+       "required": 8,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "erebus:altarBase",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "erebus:materials",
+     "damage": 15,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "A Ninhada",
+   "description": "Num covil de teia, uma tar\u00e2ntula maior que uma casa.",
+   "x": 214,
+   "y": 102,
+   "bigicon": true,
+   "icon": {
+    "id": "erebus:food",
+    "damage": 4
+   },
+   "prerequisites": [
+    "Olhos Compostos",
+    "Jade"
+   ],
+   "tasks": [
+    {
+     "type": "KILL",
+     "description": "Derrotar",
+     "longDescription": "Derrote estas criaturas.",
+     "mobs": [
+      {
+       "name": "Tar\u00e2ntula",
+       "mob": "erebus.tarantulaminiboss",
+       "kills": 1,
+       "exact": false,
+       "icon": {
+        "id": "erebus:food",
+        "damage": 4
+       }
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:diamond",
+     "damage": 0,
+     "amount": 6
+    },
+    {
+     "id": "erebus:materials",
+     "damage": 14,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "O Rei da Areia",
+   "description": "Embaixo da pir\u00e2mide do deserto, o Antlion Overlord protege a Soul Crystal.",
+   "x": 252,
+   "y": 107,
+   "bigicon": true,
+   "icon": {
+    "id": "erebus:materials",
+    "damage": 65
+   },
+   "prerequisites": [
+    "A Ninhada"
+   ],
+   "tasks": [
+    {
+     "type": "KILL",
+     "description": "Derrotar",
+     "longDescription": "Derrote estas criaturas.",
+     "mobs": [
+      {
+       "name": "Antlion Overlord",
+       "mob": "erebus.antlionBoss",
+       "kills": 1,
+       "exact": false,
+       "icon": {
+        "id": "erebus:materials",
+        "damage": 65
+       }
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:nether_star",
+     "damage": 0,
+     "amount": 1
+    },
+    {
+     "id": "minecraft:diamond",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  }
+ ]
+}

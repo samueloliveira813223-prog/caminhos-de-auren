@@ -1,0 +1,8 @@
+name = "CodeChickenLib-1.7.10-1.1.3.138-universal.jar"
+filename = "CodeChickenLib-1.7.10-1.1.3.138-universal.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e7375c9cd5c39dae10cda636e2fd39bab797d017"
+url = "https://maven.covers1624.net/codechicken/CodeChickenLib/1.7.10-1.1.3.138/CodeChickenLib-1.7.10-1.1.3.138-universal.jar"

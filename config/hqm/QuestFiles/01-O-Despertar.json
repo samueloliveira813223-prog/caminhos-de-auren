@@ -1,0 +1,816 @@
+{
+ "name": "O Despertar",
+ "description": "Todos os caminhos come\u00e7am aqui. Aprenda a sobreviver em Auren e escolha a Ordem que vai seguir.",
+ "quests": [
+  {
+   "name": "Acordar",
+   "description": "\"Se voc\u00ea est\u00e1 lendo isto, funcionou. Meu nome \u00e9 \u00cdris. Respire fundo, olhe em volta e pegue madeira. O resto do mundo pode esperar cinco minutos.\"",
+   "x": 62,
+   "y": 102,
+   "bigicon": false,
+   "icon": {
+    "id": "minecraft:log",
+    "damage": 0
+   },
+   "prerequisites": [],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:log",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "ORE_DICTIONARY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:apple",
+     "damage": 0,
+     "amount": 6
+    },
+    {
+     "id": "minecraft:torch",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "M\u00e3os \u00e0 Obra",
+   "description": "Bancada, picareta e machado. Nos primeiros 5 dias os monstros causam menos dano: aproveite para montar uma base sem pressa. Aperte R sobre um item no invent\u00e1rio para ver a receita dele.",
+   "x": 100,
+   "y": 107,
+   "bigicon": false,
+   "icon": {
+    "id": "minecraft:crafting_table",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Acordar"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:crafting_table",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:stone_pickaxe",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:stone_axe",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:bread",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Fogo e Abrigo",
+   "description": "\"A primeira noite em Auren \u00e9 longa. Tenha paredes, uma fornalha e uma cama.\" Dormir tamb\u00e9m marca o seu ponto de retorno.",
+   "x": 138,
+   "y": 102,
+   "bigicon": false,
+   "icon": {
+    "id": "minecraft:furnace",
+    "damage": 0
+   },
+   "prerequisites": [
+    "M\u00e3os \u00e0 Obra"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:furnace",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:bed",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:torch",
+        "damage": 0
+       },
+       "required": 16,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:cooked_beef",
+     "damage": 0,
+     "amount": 8
+    },
+    {
+     "id": "minecraft:wool",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Ferro",
+   "description": "O ferro \u00e9 a l\u00edngua comum das quatro Ordens. Des\u00e7a at\u00e9 uma caverna e traga o suficiente para um balde e uma picareta.",
+   "x": 176,
+   "y": 83,
+   "bigicon": false,
+   "icon": {
+    "id": "minecraft:iron_ingot",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Fogo e Abrigo"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:iron_ingot",
+        "damage": 0
+       },
+       "required": 12,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:bucket",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:iron_ingot",
+     "damage": 0,
+     "amount": 6
+    },
+    {
+     "id": "minecraft:coal",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "A Mochila do Viajante",
+   "description": "[Opcional] \"Encontrei a minha num acampamento abandonado.\" A Adventure Backpack guarda itens, l\u00edquidos e at\u00e9 um saco de dormir. Equipe-a com a tecla B.",
+   "x": 214,
+   "y": 26,
+   "bigicon": false,
+   "icon": {
+    "id": "adventurebackpack:adventureBackpack",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Ferro"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "adventurebackpack:adventureBackpack",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "adventurebackpack:backpackComponent",
+     "damage": 1,
+     "amount": 1
+    },
+    {
+     "id": "minecraft:leather",
+     "damage": 0,
+     "amount": 6
+    }
+   ]
+  },
+  {
+   "name": "A Bancada do Artes\u00e3o",
+   "description": "As ferramentas do Tinkers' Construct podem ser consertadas para sempre e melhoradas. Comece pela Stencil Table, o Part Builder e a Tool Station. O livro Materials and You explica tudo.",
+   "x": 214,
+   "y": 64,
+   "bigicon": false,
+   "icon": {
+    "id": "TConstruct:ToolStationBlock",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Ferro"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "TConstruct:ToolStationBlock",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "TConstruct:ToolStationBlock",
+        "damage": 1
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "TConstruct:ToolStationBlock",
+        "damage": 10
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "TConstruct:blankPattern",
+     "damage": 0,
+     "amount": 12
+    },
+    {
+     "id": "TConstruct:manualBook",
+     "damage": 0,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "A Fundi\u00e7\u00e3o",
+   "description": "Misture areia, cascalho e argila para fazer Grout, asse e construa a sua Smeltery. Ela dobra os min\u00e9rios e permite fazer ferramentas de metal.",
+   "x": 252,
+   "y": 16,
+   "bigicon": false,
+   "icon": {
+    "id": "TConstruct:CraftedSoil",
+    "damage": 1
+   },
+   "prerequisites": [
+    "A Bancada do Artes\u00e3o"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "TConstruct:CraftedSoil",
+        "damage": 1
+       },
+       "required": 16,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "TConstruct:Smeltery",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "TConstruct:Smeltery",
+     "damage": 2,
+     "amount": 12
+    },
+    {
+     "id": "minecraft:lava_bucket",
+     "damage": 0,
+     "amount": 1
+    },
+    {
+     "id": "TConstruct:manualBook",
+     "damage": 2,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "Barriga Cheia",
+   "description": "[Opcional] Plante algo perto da base. Um viajante com fome n\u00e3o vai longe em nenhuma Ordem.",
+   "x": 176,
+   "y": 121,
+   "bigicon": false,
+   "icon": {
+    "id": "minecraft:wheat",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Fogo e Abrigo"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:wheat",
+        "damage": 0
+       },
+       "required": 16,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:bread",
+        "damage": 0
+       },
+       "required": 4,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:dye",
+     "damage": 15,
+     "amount": 16
+    },
+    {
+     "id": "minecraft:carrot",
+     "damage": 0,
+     "amount": 4
+    },
+    {
+     "id": "minecraft:potato",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Pedra de Retorno",
+   "description": "[Opcional] As Waystones s\u00e3o rel\u00edquias da B\u00fassola. Coloque uma na sua base e outra onde quiser voltar. Com a Warp Stone, voc\u00ea viaja entre elas de qualquer lugar.",
+   "x": 214,
+   "y": 102,
+   "bigicon": false,
+   "icon": {
+    "id": "waystones:waystone",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Ferro"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "waystones:waystone",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "waystones:warpScroll",
+     "damage": 0,
+     "amount": 3
+    },
+    {
+     "id": "minecraft:ender_pearl",
+     "damage": 0,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "Brilho nas Profundezas",
+   "description": "[Opcional] \"Fundo na pedra, abaixo da camada 16, h\u00e1 algo que todas as Ordens cobi\u00e7am.\"",
+   "x": 214,
+   "y": 140,
+   "bigicon": false,
+   "icon": {
+    "id": "minecraft:diamond",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Ferro"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:diamond",
+        "damage": 0
+       },
+       "required": 3,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:redstone",
+        "damage": 0
+       },
+       "required": 16,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:gold_ingot",
+     "damage": 0,
+     "amount": 4
+    },
+    {
+     "id": "minecraft:experience_bottle",
+     "damage": 0,
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "name": "As Quatro Portas",
+   "description": "\"Chegou a hora. Leia os quatro juramentos \u00e0 frente. Cada um abre a primeira p\u00e1gina de uma Ordem. Siga o que faz o seu cora\u00e7\u00e3o bater mais forte; voc\u00ea pode voltar e abrir as outras portas quando quiser.\"",
+   "x": 214,
+   "y": 178,
+   "bigicon": true,
+   "icon": {
+    "id": "minecraft:book",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Ferro"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:book",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:experience_bottle",
+     "damage": 0,
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "name": "Juramento da Forja",
+   "description": "\"O que foi quebrado, eu reconstruo.\" A Ordem das m\u00e1quinas: IC2, redes ME do Applied Energistics, reatores e automa\u00e7\u00e3o. Continue no cap\u00edtulo Forja I.",
+   "x": 252,
+   "y": 50,
+   "bigicon": true,
+   "icon": {
+    "id": "IC2:blockMachine",
+    "damage": 3
+   },
+   "prerequisites": [
+    "As Quatro Portas"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:redstone",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:iron_ingot",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "IC2:itemTreetap",
+     "damage": 0,
+     "amount": 1
+    },
+    {
+     "id": "IC2:itemRubber",
+     "damage": 0,
+     "amount": 8
+    },
+    {
+     "id": "minecraft:iron_ingot",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Juramento da B\u00fassola",
+   "description": "\"Onde o mapa acaba, eu come\u00e7o.\" A Ordem dos exploradores: ru\u00ednas, masmorras, Twilight Forest, Aether, Atum e Erebus. Continue no cap\u00edtulo B\u00fassola I.",
+   "x": 252,
+   "y": 84,
+   "bigicon": true,
+   "icon": {
+    "id": "minecraft:compass",
+    "damage": 0
+   },
+   "prerequisites": [
+    "As Quatro Portas"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:compass",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:iron_sword",
+     "damage": 0,
+     "amount": 1
+    },
+    {
+     "id": "minecraft:cooked_beef",
+     "damage": 0,
+     "amount": 16
+    },
+    {
+     "id": "minecraft:map",
+     "damage": 0,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "Juramento da Matilha",
+   "description": "\"Nenhuma fera anda s\u00f3.\" A Ordem dos criadores: animais do Mo' Creatures, fazendas, c\u00e3es, abelhas, cavalos lend\u00e1rios e wyverns. Continue no cap\u00edtulo Matilha I.",
+   "x": 252,
+   "y": 119,
+   "bigicon": true,
+   "icon": {
+    "id": "MoCreatures:medallion",
+    "damage": 0
+   },
+   "prerequisites": [
+    "As Quatro Portas"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:lead",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:lead",
+     "damage": 0,
+     "amount": 2
+    },
+    {
+     "id": "MoCreatures:medallion",
+     "damage": 0,
+     "amount": 2
+    },
+    {
+     "id": "minecraft:sugar",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "Juramento do Astro",
+   "description": "\"O c\u00e9u n\u00e3o \u00e9 o limite, \u00e9 a estrada.\" A Ordem dos navegadores: foguetes, esta\u00e7\u00f5es espaciais, Lua, Marte e estrelas distantes. Continue no cap\u00edtulo Astro I.",
+   "x": 252,
+   "y": 153,
+   "bigicon": true,
+   "icon": {
+    "id": "GalacticraftCore:item.spaceship",
+    "damage": 0
+   },
+   "prerequisites": [
+    "As Quatro Portas"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:glass",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:iron_ingot",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "GalacticraftCore:item.basicItem",
+     "damage": 5,
+     "amount": 8
+    },
+    {
+     "id": "GalacticraftCore:item.basicItem",
+     "damage": 4,
+     "amount": 8
+    },
+    {
+     "id": "GalacticraftCore:item.basicItem",
+     "damage": 3,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "O Quinto S\u00edmbolo",
+   "description": "Na \u00faltima p\u00e1gina h\u00e1 um s\u00edmbolo riscado. \"As Ordens eram cinco. O V\u00e9u, dos magos, foi apagado da hist\u00f3ria. N\u00e3o me pergunte por qu\u00ea. Ainda n\u00e3o.\" Caminho extra: Botania, Thaumcraft e Blood Magic.",
+   "x": 252,
+   "y": 187,
+   "bigicon": false,
+   "icon": {
+    "id": "Botania:lexicon",
+    "damage": 0
+   },
+   "prerequisites": [
+    "As Quatro Portas"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:red_flower",
+        "damage": 0
+       },
+       "required": 4,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:yellow_flower",
+        "damage": 0
+       },
+       "required": 4,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "Botania:lexicon",
+     "damage": 0,
+     "amount": 1
+    },
+    {
+     "id": "minecraft:glowstone_dust",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  }
+ ]
+}

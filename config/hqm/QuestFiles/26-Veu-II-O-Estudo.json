@@ -1,0 +1,422 @@
+{
+ "name": "V\u00e9u II: O Estudo",
+ "description": "Thaumcraft: observe tudo, anote tudo e n\u00e3o olhe por tempo demais para o que olha de volta.",
+ "quests": [
+  {
+   "name": "A Primeira Varinha",
+   "description": "Duas pepitas de ferro e um graveto.",
+   "x": 24,
+   "y": 102,
+   "bigicon": false,
+   "icon": {
+    "id": "Thaumcraft:WandCasting",
+    "damage": 0
+   },
+   "prerequisites": [
+    "{O Despertar}[O Quinto S\u00edmbolo]"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Thaumcraft:WandCasting",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:bookshelf",
+     "damage": 0,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "Thaumonomicon",
+   "description": "Use a varinha numa estante de livros. O livro aparece no ar.",
+   "x": 62,
+   "y": 107,
+   "bigicon": true,
+   "icon": {
+    "id": "Thaumcraft:ItemThaumonomicon",
+    "damage": 0
+   },
+   "prerequisites": [
+    "A Primeira Varinha"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Thaumcraft:ItemThaumonomicon",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:paper",
+     "damage": 0,
+     "amount": 16
+    },
+    {
+     "id": "minecraft:feather",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Thaumometer",
+   "description": "Escaneie blocos, itens e bichos para descobrir aspectos. Escaneie TUDO.",
+   "x": 100,
+   "y": 102,
+   "bigicon": false,
+   "icon": {
+    "id": "Thaumcraft:ItemThaumometer",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Thaumonomicon"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Thaumcraft:ItemThaumometer",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "Thaumcraft:ItemShard",
+        "damage": 0
+       },
+       "required": 4,
+       "precision": "ORE_DICTIONARY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "Thaumcraft:ItemShard",
+     "damage": 1,
+     "amount": 4
+    },
+    {
+     "id": "Thaumcraft:ItemShard",
+     "damage": 2,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Mesa de Pesquisa",
+   "description": "Duas mesas lado a lado e um Scribing Tools. As pesquisas s\u00e3o um quebra-cabe\u00e7a de aspectos ligados.",
+   "x": 138,
+   "y": 107,
+   "bigicon": false,
+   "icon": {
+    "id": "Thaumcraft:ItemInkwell",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Thaumometer"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Thaumcraft:ItemInkwell",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:paper",
+        "damage": 0
+       },
+       "required": 16,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:paper",
+     "damage": 0,
+     "amount": 32
+    },
+    {
+     "id": "minecraft:dye",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Crucible",
+   "description": "\u00c1gua, fogo embaixo e ingredientes. Cuidado com o que transborda.",
+   "x": 176,
+   "y": 102,
+   "bigicon": true,
+   "icon": {
+    "id": "Thaumcraft:ItemResource",
+    "damage": 1
+   },
+   "prerequisites": [
+    "Mesa de Pesquisa"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Thaumcraft:ItemResource",
+        "damage": 1
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "Thaumcraft:ItemResource",
+        "damage": 0
+       },
+       "required": 2,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "Thaumcraft:ItemResource",
+        "damage": 2
+       },
+       "required": 4,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "Thaumcraft:ItemResource",
+     "damage": 2,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Essentia em Jarros",
+   "description": "Destile aspectos e guarde em Warded Jars.",
+   "x": 214,
+   "y": 83,
+   "bigicon": false,
+   "icon": {
+    "id": "Thaumcraft:blockMetalDevice",
+    "damage": 1
+   },
+   "prerequisites": [
+    "Crucible"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Thaumcraft:blockMetalDevice",
+        "damage": 1
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "Thaumcraft:blockJar",
+        "damage": 0
+       },
+       "required": 4,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "Thaumcraft:blockJar",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Goggles of Revealing",
+   "description": "Para ver o que sempre esteve ali.",
+   "x": 214,
+   "y": 121,
+   "bigicon": false,
+   "icon": {
+    "id": "Thaumcraft:ItemGoggles",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Crucible"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Thaumcraft:ItemGoggles",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:gold_ingot",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Altar de Infus\u00e3o",
+   "description": "Matriz, pedestais e simetria. Falta de simetria \u00e9 falta de ju\u00edzo.",
+   "x": 252,
+   "y": 102,
+   "bigicon": true,
+   "icon": {
+    "id": "Thaumcraft:blockStoneDevice",
+    "damage": 2
+   },
+   "prerequisites": [
+    "Essentia em Jarros",
+    "Goggles of Revealing"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Thaumcraft:blockStoneDevice",
+        "damage": 2
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "Thaumcraft:blockStoneDevice",
+        "damage": 1
+       },
+       "required": 5,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "Thaumcraft:ItemResource",
+     "damage": 14,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Terras Exteriores",
+   "description": "[Opcional] O Olho certo, no lugar certo, abre um labirinto onde o Sil\u00eancio aprendeu a andar.",
+   "x": 290,
+   "y": 107,
+   "bigicon": true,
+   "icon": {
+    "id": "minecraft:ender_eye",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Altar de Infus\u00e3o"
+   ],
+   "tasks": [
+    {
+     "type": "LOCATION",
+     "description": "Viajar",
+     "longDescription": "Chegue at\u00e9 l\u00e1. Basta entrar no mundo indicado.",
+     "locations": [
+      {
+       "name": "Entrar nas Outer Lands",
+       "x": 0,
+       "y": 64,
+       "z": 0,
+       "dim": -42,
+       "radius": -1,
+       "visible": "NONE",
+       "icon": {
+        "id": "minecraft:ender_eye",
+        "damage": 0
+       }
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:nether_star",
+     "damage": 0,
+     "amount": 1
+    },
+    {
+     "id": "minecraft:golden_apple",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  }
+ ]
+}

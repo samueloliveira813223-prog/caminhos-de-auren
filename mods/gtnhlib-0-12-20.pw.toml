@@ -1,0 +1,13 @@
+name = "gtnhlib-0.12.20.jar"
+filename = "gtnhlib-0.12.20.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5d999d1baea68f00079d57d976aa3cc64d2c6454"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10392064
+project-id = 688894

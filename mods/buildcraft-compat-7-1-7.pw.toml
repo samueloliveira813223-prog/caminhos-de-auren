@@ -1,0 +1,13 @@
+name = "buildcraft-compat-7.1.7.jar"
+filename = "buildcraft-compat-7.1.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7d39af0ae4659d90e490ffe166117be72c364246"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2503632
+project-id = 233140

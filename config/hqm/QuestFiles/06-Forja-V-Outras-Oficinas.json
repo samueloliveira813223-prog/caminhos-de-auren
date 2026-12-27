@@ -1,0 +1,724 @@
+{
+ "name": "Forja V: Outras Oficinas",
+ "description": "Quatro escolas que nasceram da Forja: Mekanism, Thermal Expansion, Immersive Engineering e Ender IO. Fa\u00e7a as que quiser, em qualquer ordem.",
+ "quests": [
+  {
+   "name": "Escola do \u00d3smio",
+   "description": "Mekanism. O Metallurgic Infuser cria as ligas de todas as outras m\u00e1quinas. Usa RF e aceita EU pelos adaptadores dela.",
+   "x": 100,
+   "y": 45,
+   "bigicon": false,
+   "icon": {
+    "id": "Mekanism:Ingot",
+    "damage": 1
+   },
+   "prerequisites": [
+    "{O Despertar}[Juramento da Forja]"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Mekanism:Ingot",
+        "damage": 1
+       },
+       "required": 8,
+       "precision": "ORE_DICTIONARY"
+      },
+      {
+       "item": {
+        "id": "Mekanism:MachineBlock",
+        "damage": 8
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "Mekanism:EnrichedAlloy",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Enrichment Chamber",
+   "description": "Dobra os min\u00e9rios.",
+   "x": 138,
+   "y": 16,
+   "bigicon": false,
+   "icon": {
+    "id": "Mekanism:MachineBlock",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Escola do \u00d3smio"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Mekanism:MachineBlock",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "Mekanism:Ingot",
+     "damage": 1,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Vento e Calor",
+   "description": "O Wind Generator rende mais quanto mais alto for colocado.",
+   "x": 138,
+   "y": 50,
+   "bigicon": false,
+   "icon": {
+    "id": "MekanismGenerators:Generator",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Escola do \u00d3smio"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MekanismGenerators:Generator",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "MekanismGenerators:Generator",
+        "damage": 6
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "Mekanism:EnergyCube",
+     "damage": 0,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "Triplicar",
+   "description": "A Purification Chamber usa oxig\u00eanio, ou flint, para triplicar min\u00e9rios.",
+   "x": 176,
+   "y": 45,
+   "bigicon": false,
+   "icon": {
+    "id": "Mekanism:MachineBlock",
+    "damage": 9
+   },
+   "prerequisites": [
+    "Enrichment Chamber"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Mekanism:MachineBlock",
+        "damage": 9
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "Mekanism:MachineBlock",
+        "damage": 3
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "Mekanism:MachineBlock",
+        "damage": 10
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "Mekanism:Dust",
+     "damage": 2,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Digital Miner",
+   "description": "Escolha o min\u00e9rio e ele busca sem sujar o mundo.",
+   "x": 214,
+   "y": 64,
+   "bigicon": true,
+   "icon": {
+    "id": "Mekanism:MachineBlock",
+    "damage": 4
+   },
+   "prerequisites": [
+    "Triplicar"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Mekanism:MachineBlock",
+        "damage": 4
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "Mekanism:EnergyUpgrade",
+     "damage": 0,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "Atomic Disassembler",
+   "description": "[Opcional] A ferramenta que faz tudo.",
+   "x": 214,
+   "y": 102,
+   "bigicon": false,
+   "icon": {
+    "id": "Mekanism:AtomicDisassembler",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Triplicar"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Mekanism:AtomicDisassembler",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "Mekanism:AtomicAlloy",
+     "damage": 0,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "Escola do Fluxo",
+   "description": "Thermal Expansion. O Steam Dynamo queima carv\u00e3o e \u00e1gua e gera RF.",
+   "x": 100,
+   "y": 83,
+   "bigicon": false,
+   "icon": {
+    "id": "ThermalExpansion:Frame",
+    "damage": 0
+   },
+   "prerequisites": [
+    "{O Despertar}[Juramento da Forja]"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "ThermalExpansion:Frame",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "ThermalExpansion:Dynamo",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:redstone",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "Pulverizer",
+   "description": "M\u00f3i min\u00e9rios e ainda pode dar um segundo produto.",
+   "x": 138,
+   "y": 84,
+   "bigicon": false,
+   "icon": {
+    "id": "ThermalExpansion:Machine",
+    "damage": 1
+   },
+   "prerequisites": [
+    "Escola do Fluxo"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "ThermalExpansion:Machine",
+        "damage": 1
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "ThermalExpansion:Machine",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:iron_ingot",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Induction Smelter",
+   "description": "Funde ligas e, com areia, dobra min\u00e9rios.",
+   "x": 176,
+   "y": 83,
+   "bigicon": false,
+   "icon": {
+    "id": "ThermalExpansion:Machine",
+    "damage": 3
+   },
+   "prerequisites": [
+    "Pulverizer"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "ThermalExpansion:Machine",
+        "damage": 3
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:sand",
+     "damage": 0,
+     "amount": 32
+    }
+   ]
+  },
+  {
+   "name": "Tesseract",
+   "description": "[Opcional] Itens, l\u00edquidos e energia atravessando qualquer dist\u00e2ncia.",
+   "x": 214,
+   "y": 140,
+   "bigicon": false,
+   "icon": {
+    "id": "ThermalExpansion:Frame",
+    "damage": 11
+   },
+   "prerequisites": [
+    "Induction Smelter"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "ThermalExpansion:Frame",
+        "damage": 11
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:ender_pearl",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Escola dos Engenheiros",
+   "description": "Immersive Engineering: m\u00e1quinas grandes, montadas bloco a bloco e ativadas com o Engineer Hammer. O manual mostra cada estrutura.",
+   "x": 100,
+   "y": 121,
+   "bigicon": false,
+   "icon": {
+    "id": "ImmersiveEngineering:tool",
+    "damage": 0
+   },
+   "prerequisites": [
+    "{O Despertar}[Juramento da Forja]"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "ImmersiveEngineering:tool",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "ImmersiveEngineering:tool",
+        "damage": 3
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "ImmersiveEngineering:treatedWood",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "Coke Oven",
+   "description": "Cubo de 3x3x3 de Coke Brick. Clique no centro de um lado com o martelo. D\u00e1 coque e creosoto.",
+   "x": 138,
+   "y": 119,
+   "bigicon": false,
+   "icon": {
+    "id": "ImmersiveEngineering:material",
+    "damage": 6
+   },
+   "prerequisites": [
+    "Escola dos Engenheiros"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "ImmersiveEngineering:material",
+        "damage": 6
+       },
+       "required": 8,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "ImmersiveEngineering:fluidContainers",
+     "damage": 1,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "Roda d'\u00c1gua",
+   "description": "Duas ou tr\u00eas rodas em linha, uma queda de \u00e1gua, e luz para a casa toda.",
+   "x": 138,
+   "y": 153,
+   "bigicon": false,
+   "icon": {
+    "id": "ImmersiveEngineering:material",
+    "damage": 1
+   },
+   "prerequisites": [
+    "Escola dos Engenheiros"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "ImmersiveEngineering:material",
+        "damage": 1
+       },
+       "required": 8,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "ImmersiveEngineering:coil",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "A\u00e7o de Verdade",
+   "description": "O Crude Blast Furnace usa coque para fazer a\u00e7o.",
+   "x": 176,
+   "y": 121,
+   "bigicon": true,
+   "icon": {
+    "id": "ImmersiveEngineering:metal",
+    "damage": 7
+   },
+   "prerequisites": [
+    "Coke Oven"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "ImmersiveEngineering:metal",
+        "damage": 7
+       },
+       "required": 8,
+       "precision": "ORE_DICTIONARY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "ImmersiveEngineering:metal",
+     "damage": 7,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Escola do Ender",
+   "description": "Ender IO. M\u00e1quinas compactas e condu\u00edtes que dividem o mesmo bloco.",
+   "x": 100,
+   "y": 159,
+   "bigicon": false,
+   "icon": {
+    "id": "EnderIO:itemBasicCapacitor",
+    "damage": 0
+   },
+   "prerequisites": [
+    "{O Despertar}[Juramento da Forja]"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "EnderIO:itemBasicCapacitor",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "EnderIO:blockStirlingGenerator",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "EnderIO:itemAlloy",
+     "damage": 4,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Alloy Smelter",
+   "description": "Faz as ligas dos condu\u00edtes e capacitores.",
+   "x": 138,
+   "y": 187,
+   "bigicon": false,
+   "icon": {
+    "id": "EnderIO:blockAlloySmelter",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Escola do Ender"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "EnderIO:blockAlloySmelter",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "EnderIO:blockSagMill",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "EnderIO:itemAlloy",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Farming Station",
+   "description": "[Opcional] Planta, colhe e replanta sozinha. Os amigos da Matilha v\u00e3o querer uma.",
+   "x": 176,
+   "y": 159,
+   "bigicon": false,
+   "icon": {
+    "id": "EnderIO:blockFarmStation",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Alloy Smelter"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "EnderIO:blockFarmStation",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:dye",
+     "damage": 15,
+     "amount": 32
+    }
+   ]
+  }
+ ]
+}

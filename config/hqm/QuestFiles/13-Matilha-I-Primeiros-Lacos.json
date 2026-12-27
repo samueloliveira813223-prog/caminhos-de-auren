@@ -1,0 +1,641 @@
+{
+ "name": "Matilha I: Primeiros La\u00e7os",
+ "description": "Os animais do Mo' Creatures. Alimente, d\u00ea um nome com o Medallion e nunca mais viaje sozinho.",
+ "quests": [
+  {
+   "name": "O Medalh\u00e3o",
+   "description": "\"Dona Raiz dizia que nome \u00e9 promessa.\" Couro e ouro fazem um Medallion. Use-o num animal manso para dar nome a ele.",
+   "x": 100,
+   "y": 102,
+   "bigicon": false,
+   "icon": {
+    "id": "MoCreatures:medallion",
+    "damage": 0
+   },
+   "prerequisites": [
+    "{O Despertar}[Juramento da Matilha]"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MoCreatures:medallion",
+        "damage": 0
+       },
+       "required": 2,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:leather",
+     "damage": 0,
+     "amount": 6
+    },
+    {
+     "id": "minecraft:gold_ingot",
+     "damage": 0,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "Bolsos Cheios",
+   "description": "Cada bicho tem o seu petisco. Sugar Lump para elefantes, Pet Food para gatos e guaxinins, melancia para tartarugas.",
+   "x": 138,
+   "y": 45,
+   "bigicon": false,
+   "icon": {
+    "id": "MoCreatures:sugarlump",
+    "damage": 0
+   },
+   "prerequisites": [
+    "O Medalh\u00e3o"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MoCreatures:sugarlump",
+        "damage": 0
+       },
+       "required": 4,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "MoCreatures:petfood",
+        "damage": 0
+       },
+       "required": 4,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:sugar",
+     "damage": 0,
+     "amount": 32
+    },
+    {
+     "id": "minecraft:fish",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Na Cabe\u00e7a!",
+   "description": "[Opcional] Clique com o direito num coelho para carreg\u00e1-lo. Ele vai na cabe\u00e7a, e reduz a queda. Mostre \u00e0 \u00cdris uma cenoura que prove a amizade.",
+   "x": 138,
+   "y": 83,
+   "bigicon": false,
+   "icon": {
+    "id": "minecraft:carrot",
+    "damage": 0
+   },
+   "prerequisites": [
+    "O Medalh\u00e3o"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:carrot",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:carrot",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "Dono da Casa",
+   "description": "D\u00ea peixe cozido a um Kitty e depois o Medallion. Ele vai querer cama, caixa de areia e um novelo.",
+   "x": 176,
+   "y": 16,
+   "bigicon": false,
+   "icon": {
+    "id": "MoCreatures:kittylitter",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Bolsos Cheios"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MoCreatures:kittylitter",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "MoCreatures:kittybed",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "MoCreatures:woolball",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:cooked_fished",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "Mestre Casco",
+   "description": "[Opcional] Tartarugas gostam de melancia e cana. Experimente dar o nome Donatello a uma delas.",
+   "x": 176,
+   "y": 50,
+   "bigicon": false,
+   "icon": {
+    "id": "MoCreatures:turtlesoup",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Bolsos Cheios"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:melon",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:reeds",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:melon",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "Barriga de Urso",
+   "description": "[Opcional] Pandas s\u00e3o ursos que aceitam cana-de-a\u00e7\u00facar. Os outros ursos, n\u00e3o. Olhe a cor antes de estender a m\u00e3o.",
+   "x": 176,
+   "y": 84,
+   "bigicon": false,
+   "icon": {
+    "id": "MoCreatures:hide",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Bolsos Cheios"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:reeds",
+        "damage": 0
+       },
+       "required": 16,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:reeds",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "Leite Teimoso",
+   "description": "Cabras seguem quem tem comida, e d\u00e3o leite.",
+   "x": 138,
+   "y": 121,
+   "bigicon": false,
+   "icon": {
+    "id": "minecraft:milk_bucket",
+    "damage": 0
+   },
+   "prerequisites": [
+    "O Medalh\u00e3o"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:milk_bucket",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:wheat",
+     "damage": 0,
+     "amount": 32
+    }
+   ]
+  },
+  {
+   "name": "A Sela",
+   "description": "Couro e ferro. Serve em cavalos, elefantes, avestruzes e em quase tudo o que corre.",
+   "x": 138,
+   "y": 159,
+   "bigicon": false,
+   "icon": {
+    "id": "MoCreatures:horsesaddle",
+    "damage": 0
+   },
+   "prerequisites": [
+    "O Medalh\u00e3o"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MoCreatures:horsesaddle",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:apple",
+     "damage": 0,
+     "amount": 8
+    },
+    {
+     "id": "minecraft:lead",
+     "damage": 0,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "Corrida no Deserto",
+   "description": "Avestruzes nascem em desertos, mesas e savanas. Roube um ovo, se tiver pernas para isso. Chocado por voc\u00ea, o filhote j\u00e1 nasce manso.",
+   "x": 176,
+   "y": 187,
+   "bigicon": true,
+   "icon": {
+    "id": "MoCreatures:mocegg",
+    "damage": 30
+   },
+   "prerequisites": [
+    "A Sela"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MoCreatures:mocegg",
+        "damage": 30
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:saddle",
+     "damage": 0,
+     "amount": 1
+    },
+    {
+     "id": "minecraft:wheat_seeds",
+     "damage": 0,
+     "amount": 32
+    }
+   ]
+  },
+  {
+   "name": "Como Chocar",
+   "description": "Jogue o ovo no ch\u00e3o perto de uma tocha e fique por perto. Vale para avestruz, cobra, escorpi\u00e3o, komodo e wyvern.",
+   "x": 214,
+   "y": 140,
+   "bigicon": false,
+   "icon": {
+    "id": "minecraft:torch",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Corrida no Deserto"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:torch",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:wool",
+        "damage": 0
+       },
+       "required": 4,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "MoCreatures:petfood",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Montanha que Anda",
+   "description": "Um filhote de elefante aceita Sugar Lumps ou bolo. Adulto, ele carrega ba\u00fas, uma plataforma e at\u00e9 uma tenda.",
+   "x": 176,
+   "y": 153,
+   "bigicon": true,
+   "icon": {
+    "id": "MoCreatures:sugarlump",
+    "damage": 0
+   },
+   "prerequisites": [
+    "A Sela",
+    "Bolsos Cheios"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MoCreatures:sugarlump",
+        "damage": 0
+       },
+       "required": 10,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "MoCreatures:elephantharness",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "MoCreatures:hide",
+     "damage": 0,
+     "amount": 6
+    },
+    {
+     "id": "minecraft:cake",
+     "damage": 0,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "Caravana",
+   "description": "Vista o seu elefante para a viagem.",
+   "x": 214,
+   "y": 64,
+   "bigicon": false,
+   "icon": {
+    "id": "MoCreatures:elephantchest",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Montanha que Anda"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MoCreatures:elephantchest",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "MoCreatures:elephantgarment",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "MoCreatures:elephanthowdah",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "MoCreatures:haystack",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Aqu\u00e1rio",
+   "description": "[Opcional] Uma rede e um aqu\u00e1rio. Peixes pequenos tamb\u00e9m s\u00e3o companhia.",
+   "x": 176,
+   "y": 119,
+   "bigicon": false,
+   "icon": {
+    "id": "MoCreatures:bowlempty",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Bolsos Cheios"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MoCreatures:bowlempty",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "MoCreatures:fishnet",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:fishing_rod",
+     "damage": 0,
+     "amount": 1
+    },
+    {
+     "id": "MoCreatures:mocegg",
+     "damage": 84,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "Companheiro de Bolso",
+   "description": "O Pet Amulet guarda um animal manso para voc\u00ea levar a outros mundos.",
+   "x": 214,
+   "y": 102,
+   "bigicon": true,
+   "icon": {
+    "id": "MoCreatures:petamulet",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Montanha que Anda"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MoCreatures:petamulet",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:diamond",
+     "damage": 0,
+     "amount": 2
+    }
+   ]
+  }
+ ]
+}

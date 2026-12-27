@@ -1,0 +1,8 @@
+name = "commons-compress-1.8.1.jar"
+filename = "commons-compress-1.8.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a698750c16740fd5b3871425f4cb3bbaa87f529d"
+url = "https://repo1.maven.org/maven2/org/apache/commons/commons-compress/1.8.1/commons-compress-1.8.1.jar"

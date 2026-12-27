@@ -1,0 +1,13 @@
+name = "buildcraft-7.1.23.jar"
+filename = "buildcraft-7.1.23.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a7b0d9768a679f6098c002dfb212abe7450609f5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2502739
+project-id = 61811

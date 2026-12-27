@@ -1,0 +1,13 @@
+name = "MekanismTools-1.7.10-9.1.1.1031.jar"
+filename = "MekanismTools-1.7.10-9.1.1.1031.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "538da99c27e0dffdd8f079022cbc13b12c0b21e0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2475793
+project-id = 268567

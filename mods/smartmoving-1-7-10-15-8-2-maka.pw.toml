@@ -1,0 +1,8 @@
+name = "SmartMoving-1.7.10-15.8.2-maka.jar"
+filename = "SmartMoving-1.7.10-15.8.2-maka.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4a7d222eebe792a0f41d704c697d0b9bdd76205c"
+url = "https://github.com/makamys/SmartMoving/releases/download/15.8.2-maka/SmartMoving-1.7.10-15.8.2-maka.jar"

@@ -1,0 +1,8 @@
+name = "RenderPlayerAPI-1.7.10-1.4.jar"
+filename = "RenderPlayerAPI-1.7.10-1.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ff2f8741d32e6f9f9e668529620fa31813ea7d30"
+url = "https://github.com/makamys/RenderPlayerAPI/releases/download/v1.4/RenderPlayerAPI-1.7.10-1.4.jar"

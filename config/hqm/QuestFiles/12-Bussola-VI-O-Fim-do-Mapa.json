@@ -1,0 +1,308 @@
+{
+ "name": "B\u00fassola VI: O Fim do Mapa",
+ "description": "Tudo o que Capit\u00e3o Vento deixou para tr\u00e1s aponta para o mesmo lugar.",
+ "quests": [
+  {
+   "name": "Olhos do Fim",
+   "description": "P\u00e9rolas e p\u00f3 de blaze. Jogue um para o alto e siga.",
+   "x": 100,
+   "y": 83,
+   "bigicon": false,
+   "icon": {
+    "id": "minecraft:ender_eye",
+    "damage": 0
+   },
+   "prerequisites": [
+    "{B\u00fassola I: Mapas e Ru\u00ednas}[A Fortaleza]"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:ender_eye",
+        "damage": 0
+       },
+       "required": 12,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:ender_pearl",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "A \u00daltima Porta",
+   "description": "\"Se o mapa acaba aqui, por que h\u00e1 pegadas do outro lado?\"",
+   "x": 138,
+   "y": 107,
+   "bigicon": true,
+   "icon": {
+    "id": "minecraft:end_stone",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Olhos do Fim"
+   ],
+   "tasks": [
+    {
+     "type": "LOCATION",
+     "description": "Viajar",
+     "longDescription": "Chegue at\u00e9 l\u00e1. Basta entrar no mundo indicado.",
+     "locations": [
+      {
+       "name": "Entrar no Fim",
+       "x": 0,
+       "y": 64,
+       "z": 0,
+       "dim": 1,
+       "radius": -1,
+       "visible": "NONE",
+       "icon": {
+        "id": "minecraft:end_stone",
+        "damage": 0
+       }
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:golden_apple",
+     "damage": 0,
+     "amount": 4
+    },
+    {
+     "id": "minecraft:arrow",
+     "damage": 0,
+     "amount": 64
+    }
+   ]
+  },
+  {
+   "name": "A Guardi\u00e3 do Vazio",
+   "description": "Destrua os cristais nas torres primeiro. O drag\u00e3o deste mundo \u00e9 mais forte que o que voc\u00ea conhece: leve boa armadura.",
+   "x": 176,
+   "y": 102,
+   "bigicon": true,
+   "icon": {
+    "id": "minecraft:dragon_egg",
+    "damage": 0
+   },
+   "prerequisites": [
+    "A \u00daltima Porta"
+   ],
+   "tasks": [
+    {
+     "type": "KILL",
+     "description": "Derrotar",
+     "longDescription": "Derrote estas criaturas.",
+     "mobs": [
+      {
+       "name": "Ender Dragon",
+       "mob": "EnderDragon",
+       "kills": 1,
+       "exact": false,
+       "icon": {
+        "id": "minecraft:dragon_egg",
+        "damage": 0
+       }
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:diamond",
+     "damage": 0,
+     "amount": 12
+    },
+    {
+     "id": "minecraft:experience_bottle",
+     "damage": 0,
+     "amount": 32
+    }
+   ]
+  },
+  {
+   "name": "Draconium",
+   "description": "O min\u00e9rio do Fim guarda poeira de drag\u00e3o.",
+   "x": 214,
+   "y": 64,
+   "bigicon": false,
+   "icon": {
+    "id": "DraconicEvolution:draconiumIngot",
+    "damage": 0
+   },
+   "prerequisites": [
+    "A Guardi\u00e3 do Vazio"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "DraconicEvolution:draconiumIngot",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "DraconicEvolution:draconiumDust",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "A Fome",
+   "description": "Tr\u00eas cr\u00e2nios, quatro areias da alma. Lute no subsolo.",
+   "x": 214,
+   "y": 102,
+   "bigicon": true,
+   "icon": {
+    "id": "minecraft:nether_star",
+    "damage": 0
+   },
+   "prerequisites": [
+    "A Guardi\u00e3 do Vazio"
+   ],
+   "tasks": [
+    {
+     "type": "KILL",
+     "description": "Derrotar",
+     "longDescription": "Derrote estas criaturas.",
+     "mobs": [
+      {
+       "name": "Wither",
+       "mob": "WitherBoss",
+       "kills": 1,
+       "exact": false,
+       "icon": {
+        "id": "minecraft:nether_star",
+        "damage": 0
+       }
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:diamond",
+     "damage": 0,
+     "amount": 8
+    },
+    {
+     "id": "minecraft:golden_apple",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Livros que s\u00e3o Mundos",
+   "description": "[Opcional] Mystcraft: escreva mundos inteiros. Comece pela mesa de escrita e n\u00e3o brinque com p\u00e1ginas inst\u00e1veis.",
+   "x": 100,
+   "y": 121,
+   "bigicon": false,
+   "icon": {
+    "id": "Mystcraft:writingdesk",
+    "damage": 0
+   },
+   "prerequisites": [
+    "{B\u00fassola I: Mapas e Ru\u00ednas}[A Fortaleza]"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Mystcraft:writingdesk",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:paper",
+     "damage": 0,
+     "amount": 32
+    },
+    {
+     "id": "minecraft:dye",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "Fragmento da B\u00fassola",
+   "description": "No ninho do drag\u00e3o, um caderno com a letra do Capit\u00e3o Vento: \"Ela puxou a alavanca para nos salvar. O Sil\u00eancio j\u00e1 vinha. O Eixo era o farol que o guiava.\" O Fragmento da B\u00fassola \u00e9 seu.",
+   "x": 214,
+   "y": 140,
+   "bigicon": true,
+   "icon": {
+    "id": "minecraft:compass",
+    "damage": 0
+   },
+   "prerequisites": [
+    "A Guardi\u00e3 do Vazio",
+    "{B\u00fassola III: O Aether}[Masmorra de Ouro]",
+    "{B\u00fassola II: Twilight Forest}[A Hidra]"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:dragon_egg",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:nether_star",
+     "damage": 0,
+     "amount": 1
+    },
+    {
+     "id": "minecraft:diamond",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  }
+ ]
+}

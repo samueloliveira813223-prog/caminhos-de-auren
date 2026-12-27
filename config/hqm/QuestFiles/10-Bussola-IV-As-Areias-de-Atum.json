@@ -1,0 +1,395 @@
+{
+ "name": "B\u00fassola IV: As Areias de Atum",
+ "description": "Um mundo de deserto sem fim, com pir\u00e2mides, bandidos e fara\u00f3s que n\u00e3o aceitam visitas.",
+ "quests": [
+  {
+   "name": "O Escaravelho",
+   "description": "Ouro em volta de um diamante.",
+   "x": 62,
+   "y": 102,
+   "bigicon": false,
+   "icon": {
+    "id": "atum:item.scarab",
+    "damage": 0
+   },
+   "prerequisites": [
+    "{B\u00fassola I: Mapas e Ru\u00ednas}[Descer Sem Medo]"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "atum:item.scarab",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:sandstone",
+     "damage": 0,
+     "amount": 32
+    }
+   ]
+  },
+  {
+   "name": "A Passagem de Areia",
+   "description": "Fa\u00e7a um piso de 5x5 de arenito. Em cima, uma borda de um bloco em volta, deixando 3x3 vazios. Em cada canto, mais dois blocos de altura. Use o escaravelho no centro.",
+   "x": 100,
+   "y": 107,
+   "bigicon": true,
+   "icon": {
+    "id": "atum:item.scarab",
+    "damage": 0
+   },
+   "prerequisites": [
+    "O Escaravelho"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:sandstone",
+        "damage": 0
+       },
+       "required": 48,
+       "precision": "FUZZY"
+      }
+     ]
+    },
+    {
+     "type": "LOCATION",
+     "description": "Viajar",
+     "longDescription": "Chegue at\u00e9 l\u00e1. Basta entrar no mundo indicado.",
+     "locations": [
+      {
+       "name": "Entrar em Atum",
+       "x": 0,
+       "y": 64,
+       "z": 0,
+       "dim": 17,
+       "radius": -1,
+       "visible": "NONE",
+       "icon": {
+        "id": "atum:item.scarab",
+        "damage": 0
+       }
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:water_bucket",
+     "damage": 0,
+     "amount": 1
+    },
+    {
+     "id": "minecraft:bread",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "O\u00e1sis",
+   "description": "Sombra, \u00e1gua e t\u00e2maras. Colha linho e fa\u00e7a tecido.",
+   "x": 138,
+   "y": 83,
+   "bigicon": false,
+   "icon": {
+    "id": "atum:item.date",
+    "damage": 0
+   },
+   "prerequisites": [
+    "A Passagem de Areia"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "atum:item.date",
+        "damage": 0
+       },
+       "required": 4,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "atum:item.flax",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "atum:item.linen",
+        "damage": 0
+       },
+       "required": 4,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "atum:item.date",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "Bandidos do Deserto",
+   "description": "Eles andam em bando e t\u00eam um l\u00edder.",
+   "x": 138,
+   "y": 121,
+   "bigicon": false,
+   "icon": {
+    "id": "atum:item.scimitar",
+    "damage": 0
+   },
+   "prerequisites": [
+    "A Passagem de Areia"
+   ],
+   "tasks": [
+    {
+     "type": "KILL",
+     "description": "Derrotar",
+     "longDescription": "Derrote estas criaturas.",
+     "mobs": [
+      {
+       "name": "Guerreiros",
+       "mob": "atum.banditWarrior",
+       "kills": 5,
+       "exact": false,
+       "icon": {
+        "id": "atum:item.scimitar",
+        "damage": 0
+       }
+      },
+      {
+       "name": "Arqueiros",
+       "mob": "atum.banditArcher",
+       "kills": 3,
+       "exact": false,
+       "icon": {
+        "id": "atum:item.scimitar",
+        "damage": 0
+       }
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:gold_ingot",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Carne Seca",
+   "description": "M\u00famias queimam muito bem.",
+   "x": 176,
+   "y": 107,
+   "bigicon": false,
+   "icon": {
+    "id": "atum:item.clothScrap",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Bandidos do Deserto"
+   ],
+   "tasks": [
+    {
+     "type": "KILL",
+     "description": "Derrotar",
+     "longDescription": "Derrote estas criaturas.",
+     "mobs": [
+      {
+       "name": "M\u00famias",
+       "mob": "atum.mummy",
+       "kills": 8,
+       "exact": false,
+       "icon": {
+        "id": "atum:item.clothScrap",
+        "damage": 0
+       }
+      }
+     ]
+    },
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "atum:item.clothScrap",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:golden_apple",
+     "damage": 0,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "Arqueologia",
+   "description": "[Opcional] Rel\u00edquias sujas podem ser limpas na bancada. Uma pe\u00e7a j\u00e1 basta para o museu da \u00cdris.",
+   "x": 214,
+   "y": 83,
+   "bigicon": false,
+   "icon": {
+    "id": "atum:item.loot",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Carne Seca"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "atum:item.loot",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:emerald",
+     "damage": 0,
+     "amount": 6
+    }
+   ]
+  },
+  {
+   "name": "O Fara\u00f3",
+   "description": "No fundo da pir\u00e2mide h\u00e1 um ba\u00fa selado. Abri-lo acorda o dono.",
+   "x": 214,
+   "y": 121,
+   "bigicon": true,
+   "icon": {
+    "id": "atum:tile.pharaohChest",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Carne Seca"
+   ],
+   "tasks": [
+    {
+     "type": "KILL",
+     "description": "Derrotar",
+     "longDescription": "Derrote estas criaturas.",
+     "mobs": [
+      {
+       "name": "Fara\u00f3",
+       "mob": "atum.pharaoh",
+       "kills": 1,
+       "exact": false,
+       "icon": {
+        "id": "atum:tile.pharaohChest",
+        "damage": 0
+       }
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:diamond",
+     "damage": 0,
+     "amount": 8
+    },
+    {
+     "id": "minecraft:golden_apple",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "O que o Fara\u00f3 Sabia",
+   "description": "Nas paredes da tumba: cinco figuras em volta de um eixo. A quinta est\u00e1 com a m\u00e3o numa alavanca. \"Cinco. Eu disse que eram cinco.\"",
+   "x": 252,
+   "y": 107,
+   "bigicon": false,
+   "icon": {
+    "id": "atum:item.scroll",
+    "damage": 0
+   },
+   "prerequisites": [
+    "O Fara\u00f3"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:book",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:feather",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:experience_bottle",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  }
+ ]
+}

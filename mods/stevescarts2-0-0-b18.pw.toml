@@ -1,0 +1,13 @@
+name = "StevesCarts2.0.0.b18.jar"
+filename = "StevesCarts2.0.0.b18.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8cef6d96120bbb8f90e7e111207b74b38df79af9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2230425
+project-id = 228625

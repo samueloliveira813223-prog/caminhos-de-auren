@@ -1,0 +1,13 @@
+name = "IC2NuclearControl-2.4.3a.jar"
+filename = "IC2NuclearControl-2.4.3a.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4d915560d2ed2115bb6162200d3a1726c9c6d003"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2464673
+project-id = 236813

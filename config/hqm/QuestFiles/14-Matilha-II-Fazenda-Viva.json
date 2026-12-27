@@ -1,0 +1,626 @@
+{
+ "name": "Matilha II: Fazenda Viva",
+ "description": "Terra boa, bicho feliz, mesa cheia. Agricultura, cozinha e automa\u00e7\u00e3o do campo.",
+ "quests": [
+  {
+   "name": "A Primeira Horta",
+   "description": "Os jardins selvagens do Pam escondem dezenas de sementes. Quebre-os quando encontrar.",
+   "x": 81,
+   "y": 102,
+   "bigicon": false,
+   "icon": {
+    "id": "minecraft:wheat",
+    "damage": 0
+   },
+   "prerequisites": [
+    "{O Despertar}[Juramento da Matilha]"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:wheat",
+        "damage": 0
+       },
+       "required": 32,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:carrot",
+        "damage": 0
+       },
+       "required": 16,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:potato",
+        "damage": 0
+       },
+       "required": 16,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:dye",
+     "damage": 15,
+     "amount": 32
+    },
+    {
+     "id": "minecraft:melon_seeds",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Regador",
+   "description": "O Watering Can do Extra Utilities acelera tudo o que \u00e9 verde.",
+   "x": 119,
+   "y": 64,
+   "bigicon": false,
+   "icon": {
+    "id": "ExtraUtilities:watering_can",
+    "damage": 0
+   },
+   "prerequisites": [
+    "A Primeira Horta"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "ExtraUtilities:watering_can",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:dye",
+     "damage": 15,
+     "amount": 32
+    }
+   ]
+  },
+  {
+   "name": "O Curral",
+   "description": "Quatro esp\u00e9cies, cercas e port\u00f5es. Mantenha os casais juntos.",
+   "x": 119,
+   "y": 102,
+   "bigicon": false,
+   "icon": {
+    "id": "minecraft:fence",
+    "damage": 0
+   },
+   "prerequisites": [
+    "A Primeira Horta"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:fence",
+        "damage": 0
+       },
+       "required": 32,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:fence_gate",
+        "damage": 0
+       },
+       "required": 4,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:egg",
+        "damage": 0
+       },
+       "required": 16,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:wool",
+        "damage": 0
+       },
+       "required": 16,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:leather",
+        "damage": 0
+       },
+       "required": 16,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:wheat",
+     "damage": 0,
+     "amount": 64
+    },
+    {
+     "id": "minecraft:wheat_seeds",
+     "damage": 0,
+     "amount": 32
+    }
+   ]
+  },
+  {
+   "name": "A Cozinha",
+   "description": "Panela, frigideira, t\u00e1bua e tigela. Nenhuma delas gasta.",
+   "x": 119,
+   "y": 140,
+   "bigicon": false,
+   "icon": {
+    "id": "harvestcraft:potItem",
+    "damage": 0
+   },
+   "prerequisites": [
+    "A Primeira Horta"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "harvestcraft:potItem",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "harvestcraft:skilletItem",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "harvestcraft:cuttingboardItem",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "harvestcraft:mixingbowlItem",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:sugar",
+     "damage": 0,
+     "amount": 16
+    },
+    {
+     "id": "minecraft:egg",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Prato Feito",
+   "description": "Comida de verdade cura por muito mais tempo.",
+   "x": 157,
+   "y": 159,
+   "bigicon": false,
+   "icon": {
+    "id": "harvestcraft:hamburgerItem",
+    "damage": 0
+   },
+   "prerequisites": [
+    "A Cozinha"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "harvestcraft:hamburgerItem",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "harvestcraft:applepieItem",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "harvestcraft:pizzaItem",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Banquete da Matilha",
+   "description": "\"Toda reuni\u00e3o da Matilha come\u00e7ava com a mesa posta. At\u00e9 a \u00faltima.\"",
+   "x": 195,
+   "y": 140,
+   "bigicon": true,
+   "icon": {
+    "id": "harvestcraft:beefwellingtonItem",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Prato Feito"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "harvestcraft:beefwellingtonItem",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "harvestcraft:supremepizzaItem",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "harvestcraft:fruitsaladItem",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:golden_apple",
+     "damage": 0,
+     "amount": 4
+    },
+    {
+     "id": "minecraft:cake",
+     "damage": 0,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "Celeiro Organizado",
+   "description": "Storage Drawers: um tipo de item por gaveta, com a imagem na frente.",
+   "x": 157,
+   "y": 83,
+   "bigicon": false,
+   "icon": {
+    "id": "StorageDrawers:fullDrawers1",
+    "damage": 0
+   },
+   "prerequisites": [
+    "O Curral"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "StorageDrawers:fullDrawers1",
+        "damage": 0
+       },
+       "required": 4,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "StorageDrawers:controller",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "StorageDrawers:fullDrawers1",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Campo Autom\u00e1tico",
+   "description": "MineFactory Reloaded faz a parte repetitiva. O Planter planta, o Harvester colhe.",
+   "x": 157,
+   "y": 121,
+   "bigicon": false,
+   "icon": {
+    "id": "MineFactoryReloaded:machineblock",
+    "damage": 0
+   },
+   "prerequisites": [
+    "O Curral"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MineFactoryReloaded:machineblock",
+        "damage": 0
+       },
+       "required": 2,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "MineFactoryReloaded:machine.0",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "MineFactoryReloaded:machine.0",
+        "damage": 2
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "MineFactoryReloaded:machine.0",
+     "damage": 4,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "Rancho",
+   "description": "Rancher tosquia e ordenha. Breeder alimenta os casais. Chronotyper separa adultos de filhotes.",
+   "x": 195,
+   "y": 64,
+   "bigicon": false,
+   "icon": {
+    "id": "MineFactoryReloaded:machine.0",
+    "damage": 3
+   },
+   "prerequisites": [
+    "Campo Autom\u00e1tico"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MineFactoryReloaded:machine.0",
+        "damage": 3
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "MineFactoryReloaded:machine.0",
+        "damage": 12
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "MineFactoryReloaded:machine.0",
+        "damage": 15
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:wheat",
+     "damage": 0,
+     "amount": 64
+    }
+   ]
+  },
+  {
+   "name": "Rede de Saf\u00e1ri",
+   "description": "Capture qualquer animal, e muitos monstros, e solte onde quiser.",
+   "x": 233,
+   "y": 102,
+   "bigicon": true,
+   "icon": {
+    "id": "MineFactoryReloaded:safarinet.reusable",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Rancho"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MineFactoryReloaded:safarinet.reusable",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "MineFactoryReloaded:safarinet.singleuse",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Cruzamento de Plantas",
+   "description": "AgriCraft: plante em Crop Sticks e deixe uma cruz vazia no meio. As plantas vizinhas geram filhas melhores.",
+   "x": 157,
+   "y": 45,
+   "bigicon": false,
+   "icon": {
+    "id": "AgriCraft:cropsItem",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Regador"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "AgriCraft:cropsItem",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "AgriCraft:cropsItem",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "A Grande Fazenda",
+   "description": "[Opcional] A fazenda multibloco da Forestry cuida de campos inteiros.",
+   "x": 195,
+   "y": 102,
+   "bigicon": false,
+   "icon": {
+    "id": "Forestry:ffarm",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Campo Autom\u00e1tico"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Forestry:ffarm",
+        "damage": 0
+       },
+       "required": 24,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "Forestry:ffarm",
+        "damage": 2
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "Forestry:fertilizerCompound",
+     "damage": 0,
+     "amount": 32
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,602 @@
+{
+ "name": "Matilha III: Cavalos Lend\u00e1rios",
+ "description": "Das primeiras r\u00e9deas at\u00e9 o voo do P\u00e9gaso. O caminho mais bonito da Matilha.",
+ "quests": [
+  {
+   "name": "O Primeiro Cavalo",
+   "description": "Cavalos selvagens andam em campos e florestas. D\u00ea ma\u00e7\u00e3 ou Sugar Lump at\u00e9 ele aceitar voc\u00ea, e ent\u00e3o a sela.",
+   "x": 43,
+   "y": 102,
+   "bigicon": false,
+   "icon": {
+    "id": "MoCreatures:horsesaddle",
+    "damage": 0
+   },
+   "prerequisites": [
+    "{Matilha I: Primeiros La\u00e7os}[A Sela]"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MoCreatures:horsesaddle",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:apple",
+        "damage": 0
+       },
+       "required": 4,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "MoCreatures:sugarlump",
+        "damage": 0
+       },
+       "required": 4,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "MoCreatures:haystack",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Linhagens",
+   "description": "Dois cavalos mansos, cercados e longe de outros bichos, comem uma ma\u00e7\u00e3 dourada, um bolo ou uma ab\u00f3bora e t\u00eam filhotes. Cruze cores para subir de ra\u00e7a.",
+   "x": 81,
+   "y": 83,
+   "bigicon": false,
+   "icon": {
+    "id": "minecraft:golden_apple",
+    "damage": 0
+   },
+   "prerequisites": [
+    "O Primeiro Cavalo"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:golden_apple",
+        "damage": 0
+       },
+       "required": 2,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:cake",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:golden_apple",
+     "damage": 0,
+     "amount": 2
+    },
+    {
+     "id": "MoCreatures:haystack",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Listras",
+   "description": "Zebras fogem de quase todos. S\u00f3 aceitam quem chega montado num cavalo de ra\u00e7a alta.",
+   "x": 119,
+   "y": 83,
+   "bigicon": false,
+   "icon": {
+    "id": "minecraft:wool",
+    "damage": 15
+   },
+   "prerequisites": [
+    "Linhagens"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:carrot",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:apple",
+        "damage": 0
+       },
+       "required": 16,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:golden_apple",
+     "damage": 0,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "Zorse",
+   "description": "Zebra com cavalo de ra\u00e7a d\u00e1 um Zorse. Ele n\u00e3o tem filhos, mas \u00e9 a chave das transforma\u00e7\u00f5es.",
+   "x": 157,
+   "y": 83,
+   "bigicon": false,
+   "icon": {
+    "id": "MoCreatures:horsesaddle",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Listras"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:golden_apple",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "minecraft:cake",
+        "damage": 0
+       },
+       "required": 2,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "MoCreatures:medallion",
+     "damage": 0,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "Tr\u00eas Cora\u00e7\u00f5es",
+   "description": "Cavalos amaldi\u00e7oados surgem \u00e0 noite e no Nether, e podem deixar cora\u00e7\u00f5es: mortos-vivos, trevas e fogo.",
+   "x": 81,
+   "y": 121,
+   "bigicon": true,
+   "icon": {
+    "id": "MoCreatures:heartundead",
+    "damage": 0
+   },
+   "prerequisites": [
+    "O Primeiro Cavalo"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MoCreatures:heartundead",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "MoCreatures:heartdarkness",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "MoCreatures:heartfire",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:glass_bottle",
+     "damage": 0,
+     "amount": 8
+    },
+    {
+     "id": "minecraft:golden_apple",
+     "damage": 0,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "Tr\u00eas Ess\u00eancias",
+   "description": "Um cora\u00e7\u00e3o, uma garrafa e um ingrediente. Olhe as receitas no NEI.",
+   "x": 119,
+   "y": 121,
+   "bigicon": false,
+   "icon": {
+    "id": "MoCreatures:essenceundead",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Tr\u00eas Cora\u00e7\u00f5es"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MoCreatures:essenceundead",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "MoCreatures:essencedarkness",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "MoCreatures:essencefire",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:blaze_powder",
+     "damage": 0,
+     "amount": 4
+    },
+    {
+     "id": "minecraft:ender_pearl",
+     "damage": 0,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "Pesadelo",
+   "description": "D\u00ea a Essence of Fire ao Zorse. Ele deixa um rastro de chamas por onde passa. N\u00e3o o leve \u00e0 biblioteca.",
+   "x": 195,
+   "y": 83,
+   "bigicon": false,
+   "icon": {
+    "id": "minecraft:fire_charge",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Zorse",
+    "Tr\u00eas Ess\u00eancias"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MoCreatures:essencefire",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:blaze_rod",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Asas de Couro",
+   "description": "Essence of Darkness num Zorse: um cavalo com asas de morcego.",
+   "x": 195,
+   "y": 121,
+   "bigicon": false,
+   "icon": {
+    "id": "minecraft:ender_pearl",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Zorse",
+    "Tr\u00eas Ess\u00eancias"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MoCreatures:essencedarkness",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:ender_pearl",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Ess\u00eancia de Luz",
+   "description": "As tr\u00eas ess\u00eancias, juntas, viram o contr\u00e1rio delas.",
+   "x": 157,
+   "y": 121,
+   "bigicon": true,
+   "icon": {
+    "id": "MoCreatures:essencelight",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Tr\u00eas Ess\u00eancias"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MoCreatures:essencelight",
+        "damage": 0
+       },
+       "required": 2,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:glowstone_dust",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "Unic\u00f3rnio",
+   "description": "D\u00ea a Essence of Light ao Pesadelo. \"O fogo n\u00e3o some. Ele aprende.\"",
+   "x": 233,
+   "y": 83,
+   "bigicon": true,
+   "icon": {
+    "id": "MoCreatures:unicornhorn",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Pesadelo",
+    "Ess\u00eancia de Luz"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MoCreatures:essencelight",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:golden_apple",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "P\u00e9gaso",
+   "description": "Suba com o cavalo-morcego acima das nuvens e, s\u00f3 l\u00e1 em cima, d\u00ea a Essence of Light.",
+   "x": 233,
+   "y": 121,
+   "bigicon": true,
+   "icon": {
+    "id": "MoCreatures:amuletpegasus",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Asas de Couro",
+    "Ess\u00eancia de Luz"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MoCreatures:essencelight",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:feather",
+     "damage": 0,
+     "amount": 32
+    },
+    {
+     "id": "minecraft:golden_apple",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Cavalo-Fada",
+   "description": "Do Unic\u00f3rnio e do P\u00e9gaso nasce o cavalo-fada. Os dois somem para que ele exista. Dona Raiz s\u00f3 viu um na vida.",
+   "x": 271,
+   "y": 121,
+   "bigicon": true,
+   "icon": {
+    "id": "MoCreatures:amuletfairy",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Unic\u00f3rnio",
+    "P\u00e9gaso"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MoCreatures:amuletfairy",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:nether_star",
+     "damage": 0,
+     "amount": 1
+    },
+    {
+     "id": "minecraft:diamond",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Armadura de Cristal",
+   "description": "[Opcional] Prote\u00e7\u00e3o digna de uma lenda.",
+   "x": 271,
+   "y": 83,
+   "bigicon": false,
+   "icon": {
+    "id": "MoCreatures:horsearmorcrystal",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Unic\u00f3rnio"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "MoCreatures:horsearmorcrystal",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:diamond",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  }
+ ]
+}

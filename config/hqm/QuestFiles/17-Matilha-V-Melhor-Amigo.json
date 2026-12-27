@@ -1,0 +1,385 @@
+{
+ "name": "Matilha V: Melhor Amigo",
+ "description": "Doggy Talents: um c\u00e3o que aprende, evolui e ajuda em tudo.",
+ "quests": [
+  {
+   "name": "Olhos no Escuro",
+   "description": "Domestique um lobo com ossos.",
+   "x": 62,
+   "y": 102,
+   "bigicon": false,
+   "icon": {
+    "id": "minecraft:bone",
+    "damage": 0
+   },
+   "prerequisites": [
+    "{O Despertar}[Juramento da Matilha]"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "minecraft:bone",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:bone",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "Primeiro Treino",
+   "description": "D\u00ea um Training Treat ao lobo manso: ele vira um c\u00e3o trein\u00e1vel. Clique com um graveto para abrir os talentos.",
+   "x": 100,
+   "y": 107,
+   "bigicon": true,
+   "icon": {
+    "id": "doggytalents:training_treat",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Olhos no Escuro"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "doggytalents:training_treat",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "doggytalents:training_treat",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Cama e Tigela",
+   "description": "O c\u00e3o volta sozinho para a cama e come sozinho da tigela.",
+   "x": 138,
+   "y": 64,
+   "bigicon": false,
+   "icon": {
+    "id": "doggytalents:dog_bed",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Primeiro Treino"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "doggytalents:dog_bed",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "doggytalents:food_bowl",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:cooked_beef",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "Coleira e Banho",
+   "description": "[Opcional] Todo c\u00e3o da Matilha tinha uma coleira. Algumas ainda est\u00e3o nas ru\u00ednas.",
+   "x": 138,
+   "y": 102,
+   "bigicon": false,
+   "icon": {
+    "id": "doggytalents:wool_collar",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Primeiro Treino"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "doggytalents:wool_collar",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "doggytalents:dog_bath",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "doggytalents:sunglasses",
+     "damage": 0,
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "name": "Vai Buscar!",
+   "description": "Apite, jogue o osso, repita.",
+   "x": 138,
+   "y": 140,
+   "bigicon": false,
+   "icon": {
+    "id": "doggytalents:whistle",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Primeiro Treino"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "doggytalents:whistle",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "doggytalents:throw_bone",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "doggytalents:chew_stick",
+     "damage": 0,
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Super Treat",
+   "description": "Do n\u00edvel 20 ao 40.",
+   "x": 176,
+   "y": 83,
+   "bigicon": false,
+   "icon": {
+    "id": "doggytalents:super_treat",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Cama e Tigela"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "doggytalents:super_treat",
+        "damage": 0
+       },
+       "required": 5,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "doggytalents:super_treat",
+     "damage": 0,
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "name": "Master Treat",
+   "description": "Do n\u00edvel 40 ao 60.",
+   "x": 214,
+   "y": 102,
+   "bigicon": true,
+   "icon": {
+    "id": "doggytalents:master_treat",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Super Treat"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "doggytalents:master_treat",
+        "damage": 0
+       },
+       "required": 5,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "doggytalents:master_treat",
+     "damage": 0,
+     "amount": 3
+    }
+   ]
+  },
+  {
+   "name": "C\u00e3o Lend\u00e1rio",
+   "description": "No n\u00edvel 60, o Dire Treat desperta o sangue antigo.",
+   "x": 252,
+   "y": 107,
+   "bigicon": true,
+   "icon": {
+    "id": "doggytalents:dire_treat",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Master Treat"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "doggytalents:dire_treat",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:diamond",
+     "damage": 0,
+     "amount": 8
+    },
+    {
+     "id": "doggytalents:big_bone",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "C\u00e3o Radar",
+   "description": "[Opcional] Radio Collar e Radar: nunca mais perca o seu amigo.",
+   "x": 176,
+   "y": 121,
+   "bigicon": false,
+   "icon": {
+    "id": "doggytalents:radio_collar",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Vai Buscar!"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "doggytalents:radio_collar",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "doggytalents:radar",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:cooked_beef",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  }
+ ]
+}

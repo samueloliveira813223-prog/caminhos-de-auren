@@ -1,0 +1,10 @@
+//Put in this file any configuration from config.txt you want to change
+//That way they will not get overwritten when you update
+//For example, to play in French, put "language=fr" on a seperate line (without the quotes)
+
+// Caminhos de Auren: textos em portugues
+language=pt
+
+// Teclas do mapa unico: V ficou para a camera e G para o Thaumcraft
+village_list_key=N
+escort_key=K

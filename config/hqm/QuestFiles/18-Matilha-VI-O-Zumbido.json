@@ -1,0 +1,379 @@
+{
+ "name": "Matilha VI: O Zumbido",
+ "description": "Abelhas da Forestry. Um hobby que come\u00e7a com uma caixa e termina com um imp\u00e9rio.",
+ "quests": [
+  {
+   "name": "A Colher",
+   "description": "S\u00f3 o Scoop recolhe uma colmeia sem destruir as abelhas.",
+   "x": 43,
+   "y": 102,
+   "bigicon": false,
+   "icon": {
+    "id": "Forestry:scoop",
+    "damage": 0
+   },
+   "prerequisites": [
+    "{O Despertar}[Juramento da Matilha]"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Forestry:scoop",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:wool",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "Princesa e Zang\u00e3o",
+   "description": "Colmeias ficam em florestas, campos, desertos e selvas. Pegue uma princesa e zang\u00f5es.",
+   "x": 81,
+   "y": 107,
+   "bigicon": false,
+   "icon": {
+    "id": "Forestry:beePrincessGE",
+    "damage": 0
+   },
+   "prerequisites": [
+    "A Colher"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Forestry:beePrincessGE",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "Forestry:beeDroneGE",
+        "damage": 0
+       },
+       "required": 2,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "minecraft:sugar",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "Casa das Abelhas",
+   "description": "Junte princesa e zang\u00e3o numa Bee House, com flores por perto.",
+   "x": 119,
+   "y": 102,
+   "bigicon": true,
+   "icon": {
+    "id": "Forestry:apiculture",
+    "damage": 2
+   },
+   "prerequisites": [
+    "Princesa e Zang\u00e3o"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Forestry:apiculture",
+        "damage": 2
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "Forestry:beeCombs",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "ORE_DICTIONARY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "Forestry:frameUntreated",
+     "damage": 0,
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "name": "Mel",
+   "description": "A Centrifuge separa os favos. Precisa de RF.",
+   "x": 157,
+   "y": 83,
+   "bigicon": false,
+   "icon": {
+    "id": "Forestry:factory",
+    "damage": 2
+   },
+   "prerequisites": [
+    "Casa das Abelhas"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Forestry:factory",
+        "damage": 2
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "Forestry:honeyDrop",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "Forestry:beeswax",
+        "damage": 0
+       },
+       "required": 8,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "Forestry:honeyDrop",
+     "damage": 0,
+     "amount": 16
+    }
+   ]
+  },
+  {
+   "name": "Api\u00e1rio",
+   "description": "Aceita quadros que aumentam a produ\u00e7\u00e3o. A caixa precisa do Carpenter.",
+   "x": 195,
+   "y": 102,
+   "bigicon": false,
+   "icon": {
+    "id": "Forestry:factory",
+    "damage": 1
+   },
+   "prerequisites": [
+    "Mel"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Forestry:factory",
+        "damage": 1
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      },
+      {
+       "item": {
+        "id": "Forestry:apiculture",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "Forestry:frameImpregnated",
+     "damage": 0,
+     "amount": 3
+    }
+   ]
+  },
+  {
+   "name": "Traje de Apicultor",
+   "description": "[Opcional] Abelhas raras mordem de volta.",
+   "x": 157,
+   "y": 121,
+   "bigicon": false,
+   "icon": {
+    "id": "Forestry:apiaristHelmet",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Casa das Abelhas"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Forestry:apiaristHelmet",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "Forestry:apiaristChest",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "Forestry:apiaristLegs",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      },
+      {
+       "item": {
+        "id": "Forestry:apiaristBoots",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "Forestry:craftingMaterial",
+     "damage": 3,
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "name": "O Que H\u00e1 Dentro",
+   "description": "O Beealyzer l\u00ea os genes. Cruze esp\u00e9cies diferentes para criar novas.",
+   "x": 233,
+   "y": 107,
+   "bigicon": false,
+   "icon": {
+    "id": "Forestry:beealyzer",
+    "damage": 0
+   },
+   "prerequisites": [
+    "Api\u00e1rio"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Forestry:beealyzer",
+        "damage": 0
+       },
+       "required": 1,
+       "precision": "FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "Forestry:honeyDrop",
+     "damage": 0,
+     "amount": 32
+    }
+   ]
+  },
+  {
+   "name": "Alve\u00e1rio",
+   "description": "Uma catedral de 3x3x3 para as suas rainhas.",
+   "x": 271,
+   "y": 102,
+   "bigicon": true,
+   "icon": {
+    "id": "Forestry:alveary",
+    "damage": 0
+   },
+   "prerequisites": [
+    "O Que H\u00e1 Dentro"
+   ],
+   "tasks": [
+    {
+     "type": "DETECT",
+     "description": "Reunir",
+     "longDescription": "Tenha estes itens no invent\u00e1rio e abra o livro. Eles continuam seus.",
+     "items": [
+      {
+       "item": {
+        "id": "Forestry:alveary",
+        "damage": 0
+       },
+       "required": 27,
+       "precision": "NBT_FUZZY"
+      }
+     ]
+    }
+   ],
+   "reward": [
+    {
+     "id": "Forestry:royalJelly",
+     "damage": 0,
+     "amount": 16
+    },
+    {
+     "id": "minecraft:diamond",
+     "damage": 0,
+     "amount": 4
+    }
+   ]
+  }
+ ]
+}

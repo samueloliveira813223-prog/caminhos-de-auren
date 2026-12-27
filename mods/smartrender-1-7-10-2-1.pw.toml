@@ -1,0 +1,8 @@
+name = "SmartRender-1.7.10-2.1.jar"
+filename = "SmartRender-1.7.10-2.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "aed41e70320c2625ed400182024717560d593ba9"
+url = "https://github.com/makamys/SmartRender/releases/download/2.1/SmartRender-1.7.10-2.1.jar"
