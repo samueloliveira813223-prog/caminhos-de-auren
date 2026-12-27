@@ -5,6 +5,10 @@ file = "GUIA.md"
 hash = "7ea39387dafb190b98d01c50c3f32e854b0a678019acacd067aad30688db5eaf"
 
 [[files]]
+file = "auren-extras.txt"
+hash = "23e78a3862ddf1daf4b5fcd101ae826335ece60512d4a76fe93c7a71e620dc32"
+
+[[files]]
 file = "config/AM2/AM2.cfg"
 hash = "6c56d4ffbb723bc2f0f4da21eaed529e1cd3b85c3c12d54003cdb1726865c319"
 
@@ -3161,6 +3165,11 @@ hash = "624c2f4e1a12f222da26973edfde43bbd951d0328304b12ce6f319758a61480c"
 metafile = true
 
 [[files]]
+file = "mods/decocraft-2-4-2-1-7-10.pw.toml"
+hash = "d7c5c870890c773b2e754bed99f709a57adf144c0e0a8ea78a763b6a0e54c546"
+metafile = true
+
+[[files]]
 file = "mods/denseores-1-6-2.pw.toml"
 hash = "185843c18d5e5972835b617a661d5afb8ec599a276d0c0840dfe71342f448951"
 metafile = true
@@ -3334,6 +3343,10 @@ metafile = true
 file = "mods/journeymap-1-7-10-5-1-4p2-unlimited.pw.toml"
 hash = "acf3cacac1b2eb11df74c3f08423c183049250d34552361092135169ca8acf68"
 metafile = true
+
+[[files]]
+file = "mods/logisticspipes-0.9.3.132.jar"
+hash = "fe0750fbc59cba524437133013727bb58edba88cc6154fe9b97dfe1a5d8916f7"
 
 [[files]]
 file = "mods/magicbees-1-7-10-2-4-4.pw.toml"
