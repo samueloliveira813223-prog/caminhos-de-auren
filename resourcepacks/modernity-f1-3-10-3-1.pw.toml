@@ -1,0 +1,8 @@
+name = "Modernity-f1-3.10.3.1.zip"
+filename = "Modernity-f1-3.10.3.1.zip"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "d3d5e2ca8de846c6719ae1c2766190b6f2fe133d"
+url = "https://cdn.modrinth.com/data/rx58ZUPu/versions/zb57cHJj/Modernity-f1-3.10.3.1.zip"

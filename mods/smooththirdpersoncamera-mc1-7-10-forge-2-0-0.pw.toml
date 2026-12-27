@@ -1,0 +1,8 @@
+name = "smooththirdpersoncamera-mc1.7.10-forge-2.0.0.jar"
+filename = "smooththirdpersoncamera-mc1.7.10-forge-2.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c6ee4944dfedfe78f720ebbb903cd556dd86d9d8"
+url = "https://cdn.modrinth.com/data/3iFwlaWN/versions/OU0CI9rt/smooththirdpersoncamera-mc1.7.10-forge-2.0.0.jar"

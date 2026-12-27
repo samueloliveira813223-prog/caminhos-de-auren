@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "GUIA.md"
-hash = "7ea39387dafb190b98d01c50c3f32e854b0a678019acacd067aad30688db5eaf"
+hash = "8a489e94f790c02b01354a93cb8bd9df22729236df1c63d3ed0b5ef0d918870f"
 
 [[files]]
 file = "auren-extras.txt"
@@ -910,7 +910,7 @@ hash = "8b0812f8a01a12b6d9b76744f6536bf46c891885f7c9ede1985f73eda9876bc4"
 
 [[files]]
 file = "config/OpenBlocks.cfg"
-hash = "4bdc5a46366c7c35e0cceff18180f6d20b095d4afa1f01f0e98879c0260ce568"
+hash = "4686d5fd343c8a2665db90f6a1bd66bab7d636eb4b4cc70a922ba9a84ce67ae0"
 
 [[files]]
 file = "config/OpenComputers.cfg"
@@ -1039,6 +1039,10 @@ hash = "e8518a3d67043e7f6074e707f7a75fbd0d1a1b68238890c8379fc511a94a3292"
 [[files]]
 file = "config/TravellersGear_inv.cfg"
 hash = "d4556abb51467e569681b4cccb3059caf6043378c921afffa0d8ea31d2bd82d1"
+
+[[files]]
+file = "config/Treecapitator.cfg"
+hash = "3b2d27e28d5844af9d94f5c7a882ac4ea7f2aeb199dbd98b081ab2eeb0b6c608"
 
 [[files]]
 file = "config/TwilightForest.cfg"
@@ -1281,6 +1285,10 @@ file = "config/bq_standard.cfg"
 hash = "da56d6833f1cc4b7c02dc6ce9a82494c3568164392f98976c2269b0db5686879"
 
 [[files]]
+file = "config/bspkrsCore.cfg"
+hash = "acccf0dc37d743b43018f5728279e8708680275d8dd10b9f0fe5c49492751fce"
+
+[[files]]
 file = "config/buildcraft/compat.cfg"
 hash = "bb9372889dcb13985b199048edb797fbe7fed3314c304ace7089a203a497d8d4"
 
@@ -1383,6 +1391,10 @@ hash = "4c989de1bca4de99a6f20b1310e63211343fb70916bf1d67ec302fc0d235fbe9"
 [[files]]
 file = "config/doggytalents.cfg"
 hash = "151ed9470aceb13e2dc35a540f304807ad318863b31d506449c0fa77cc033af2"
+
+[[files]]
+file = "config/dsurround/dsurround.cfg"
+hash = "cdf582767de5c1449e12f87b67b36a5ccc81a797f7694a5e4ea73e5e28fd1dda"
 
 [[files]]
 file = "config/endercore/cropConfig.json"
@@ -2221,6 +2233,10 @@ file = "config/simplyjetpacks.cfg"
 hash = "158dc69d061eb51814ea0750e6dbedeb9319ac018a86f61c1c4334d7540201cc"
 
 [[files]]
+file = "config/smooththirdpersoncamera.json"
+hash = "faa36309ee68d988c5d42f3a28288ff7fdd0eea6da7fa1b27e864f96049c5782"
+
+[[files]]
 file = "config/splash.properties"
 hash = "dcc73a250dc69e950892e78e95a60b9f462b16256ce351778d5f3d00fcc9f5c1"
 
@@ -2941,6 +2957,16 @@ file = "modpack/statistics_config.json"
 hash = "1d252a3a4628143b673facbf7255475c75ab204865b5efee2c4e8960c188461d"
 
 [[files]]
+file = "mods/1-7-10-treecapitator-universal-2-0-4.pw.toml"
+hash = "a7161d81e87cccd4e86eed08248f6faeb2dc83cdc89d0fbab97abc879f8d1637"
+metafile = true
+
+[[files]]
+file = "mods/1.7.10/1-7-10-bspkrscore-universal-6-16.pw.toml"
+hash = "3bf03f0559b96121c6fb7f189a9d3a42ceab1b411b01236bed9cbeab61659672"
+metafile = true
+
+[[files]]
 file = "mods/1.7.10/baubles-1-7-10-1-0-1-10.pw.toml"
 hash = "2829f782fb2c5292a40e1ab09de0384f3c11d1b89f1feb62439c1c52e30adba8"
 metafile = true
@@ -3117,7 +3143,7 @@ metafile = true
 
 [[files]]
 file = "mods/caminhos-de-auren-4.0.jar"
-hash = "163a7057a4dd5f0e01a6ab009dd313df0aa0d6aa9b992ab3e949343b0ea9d0fe"
+hash = "5391274be098218503991222bb389e882776526b2477374fdd234441ee899a29"
 
 [[files]]
 file = "mods/carpenter-s-blocks-v3-3-8-1-mc-1-7-10.pw.toml"
@@ -3187,6 +3213,11 @@ metafile = true
 [[files]]
 file = "mods/drzharks-mocreatures-mod-v6-3-1.pw.toml"
 hash = "a51329fb97da0ed3ed09d13caae7b4a733e9c51f1eecec6234b1a8d70fb4ca00"
+metafile = true
+
+[[files]]
+file = "mods/dynamicsurroundings-1-7-10-1-0-10-0.pw.toml"
+hash = "3592dad29a4a5d7ae13ae99ab382b99b6ecfdc758b0d0dda53cf1bd2f9d5e6dd"
 metafile = true
 
 [[files]]
@@ -3568,6 +3599,11 @@ hash = "23b2ae6e2ccf1d7e71189571c19552d5c39ab41382cf7cf3fb451da3786d3da7"
 metafile = true
 
 [[files]]
+file = "mods/smooththirdpersoncamera-mc1-7-10-forge-2-0-0.pw.toml"
+hash = "97dfc0007ce5e5b2f5c5188d9ac6883a37cd32ec9e9e97e013db745e365bd6a3"
+metafile = true
+
+[[files]]
 file = "mods/solarexpansion-basic-1-6a.pw.toml"
 hash = "ca226596409f3eafdc685d2e928bd93477eef7128b85c7148445a5d609fab9ef"
 metafile = true
@@ -3730,4 +3766,24 @@ metafile = true
 [[files]]
 file = "mods/wr-cbe-1-7-10-1-4-1-9-universal.pw.toml"
 hash = "2927589c8e7139cfc53a0a60296a6ffbe4ab0bb02893d34ea973a5875116b785"
+metafile = true
+
+[[files]]
+file = "resourcepacks/lively-by-alexio.pw.toml"
+hash = "1a40f36d2c82eb3e0159ec9bf58bb1fae516c68bf5c391aed0eaec351c4b05c5"
+metafile = true
+
+[[files]]
+file = "resourcepacks/modernity-f1-3-10-3-1.pw.toml"
+hash = "a34de881cb0d1d6034cab7d43c081a21e1454d38a2cabcd868896c1a23158b53"
+metafile = true
+
+[[files]]
+file = "resourcepacks/modernityadjunct-f1-1-7-1.pw.toml"
+hash = "054a86ed0b45fd3fd95643a1d793eb8384bb319a57482408965e03f1430e70a2"
+metafile = true
+
+[[files]]
+file = "resourcepacks/smooth-entity-shadows.pw.toml"
+hash = "da0d9804b71fcfbb64499686fa558f7ca881769c41ed59122e56b8d45bdec9cf"
 metafile = true

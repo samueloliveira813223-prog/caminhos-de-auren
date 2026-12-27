@@ -1,6 +1,24 @@
 # Caminhos de Auren 4: O Outro Lado do Arco
 
-Minecraft 1.7.10 · história em 5 atos · 8 personagens · 347 missões · 27 contratos · 3 finais · 16 cutscenes
+Minecraft 1.7.10 · história em 5 atos · 8 personagens · 347 missões · 27 contratos · 3 finais · 18 cutscenes
+
+## Novidades da versão 4.2
+- **A Andorinha**, um navio voador onde a aventura começa. Lugar seguro para aprender os controles, ajustar as teclas e escolher seu caminho, sozinho ou com os amigos.
+- **Mira refeita:** clique com a **rodinha do mouse** para travar no inimigo e clique de novo para soltar. A câmera acompanha com suavidade.
+- **Movimento refeito:** o pulo sempre pula, e o personagem só escala quando você quer. Nadar ficou mais rápido e tem animação.
+- **Árvores caem inteiras** ao cortar o primeiro tronco. Agache para cortar só um bloco.
+- **Texturas e sons novos**, e câmera de fora mais suave.
+- **Aurélia sem fome e sem fôlego**, e sem monstros comuns.
+- **Alcançar o grupo:** quem começa depois pode ir direto ao ato dos amigos.
+
+## A Andorinha
+Todo mundo começa no convés. Fale com o **Capitão Vento** (botão direito) e siga o quadro da esquerda: teclas, rolar, escalar, mergulhar, mirar, diário, caminho e grupo. Nada machuca, e quem cai volta ao convés.
+
+- **Juntos:** quando todos disserem ao Capitão que estão prontos, o grupo desce junto.
+- **Sozinho:** escolha descer sem esperar.
+- **Com pressa:** escreva `/navio pular` no chat.
+- **Chegou depois:** faça o mesmo passeio. No Refúgio, abra o diário (**L**), aba **Grupo**, e clique em *Alcançar o grupo* para ir ao ato em que os amigos estão.
+- `/navio` visita o convés depois, e volta ao lugar de onde você saiu.
 
 ## Novidades da versão 4
 - **Aurélia**, o mundo Pokémon, do outro lado de um arco branco no Refúgio.
@@ -48,7 +66,7 @@ Continuam de cada um: pesquisas do Thaumcraft, esquemas de foguete, talentos, Ma
 5. Com as oito insígnias, desafie a **Campeã Aurora** na praça da Vila Brisa.
 6. Nas **arenas de raide**, clique no altar para chamar o lendário do dia. Quem ajudar a vencer ganha a sua própria chance de captura.
 
-O quadro na esquerda mostra o próximo passo e a direção. As estradas ligam todas as cidades, e nelas há treinadores prontos para batalhar.
+Em Aurélia não há fome, cansaço nem monstros comuns. O quadro na esquerda mostra o próximo passo e a direção. As estradas ligam todas as cidades, e nelas há treinadores prontos para batalhar.
 
 | Tecla | Em Aurélia |
 |---|---|
@@ -64,7 +82,7 @@ O quadro na esquerda mostra o próximo passo e a direção. As estradas ligam to
 - **Aparar:** bloqueie com a espada no instante do golpe. Você não sofre dano e o inimigo perde o equilíbrio.
 - **Sequência:** o terceiro golpe seguido é mais forte e acerta quem está em volta.
 - **Atordoar:** a barra laranja embaixo da vida do inimigo enche com seus golpes. Cheia, ele para e sofre mais dano.
-- **Tab** trava a mira no inimigo à sua frente. Aperte de novo para soltar.
+- **Rodinha do mouse (clique)** trava a mira no inimigo à sua frente. Clique de novo para soltar. Um puxão rápido do mouse troca de alvo. Quando ele cai, a mira passa para o próximo.
 - **Elites** têm nome colorido, um poder próprio e deixam itens melhores. Aparecem a partir do dia 4.
 - Os inimigos ficam mais fortes com os dias e com a distância do início.
 - **Raridade:** armas e armaduras podem ter bônus, do Incomum ao Lendário. Uma **Runa de Auren** junto do item, na bancada, sorteia bônus novos. Runas aparecem nos baús de masmorras, minas e templos.
@@ -82,10 +100,10 @@ O personagem agora se mexe de verdade, com animação (veja em terceira pessoa, 
 | **Correr mais rápido** | segure **Ctrl** andando. Gasta energia, mostrada nos raios amarelos |
 | **Deslizar** | correndo com **Ctrl**, segure **Shift** |
 | **Rastejar** | parado ou andando, segure **Ctrl + Shift**. Passa por túneis de 1 bloco |
-| **Escalar** | pule de frente para uma parede de até 3 blocos segurando **Ctrl + W** |
+| **Escalar** | de frente para uma parede com apoios, segure **Ctrl + W** e mantenha **Espaço** apertado |
 | **Salto na parede** | no ar, encostado na parede, aperte **Pulo** de novo |
 | **Pulo carregado** | parado, segure **Shift**, segure **Pulo** e solte |
-| **Nadar e mergulhar** | normal, com animação nova. **Shift** desce |
+| **Nadar e mergulhar** | normal, com animação. **Shift** desce, **Espaço** sobe, **Ctrl** nada mais rápido |
 
 ## Teclas e comandos (M)
 Também no menu de pausa, botão *Teclas*.
@@ -108,7 +126,7 @@ No inventário, clique na camiseta pequena perto do personagem. As quatro casas 
 | **C** | Zoom |
 | **B** | Mochila |
 | **J** | Mapa |
-| **Tab** | Trava a mira |
+| **Rodinha do mouse (clique)** | Trava e solta a mira |
 | **'** (apóstrofo) ou aba no inventário | Missões dos mods |
 | **N** | Vilas do Millénaire por perto |
 | **Alt Gr** | Missões e ajuda do Millénaire |
@@ -116,7 +134,7 @@ No inventário, clique na camiseta pequena perto do personagem. As quatro casas 
 A esquiva e as técnicas gastam **fôlego**, a barra azul ao lado dos itens. As teclas mudam em Opções > Controles.
 
 ## Por onde começar
-- **Mundo novo:** a abertura toca, você escolhe um caminho e o Refúgio aparece perto do início. Siga a seta do objetivo até Íris.
+- **Mundo novo:** a abertura toca e você acorda na Andorinha. Ao descer, siga a seta do objetivo até Íris, no Refúgio.
 - **Mundo que já existia:** aperte **L**, abra a aba **Refúgio** e clique em *Erguer o Refúgio aqui perto*. Ele escolhe um campo vazio e não toca em nenhuma construção.
 
 ## O Refúgio
@@ -136,7 +154,7 @@ A esquiva e as técnicas gastam **fôlego**, a barra azul ao lado dos itens. As 
 Cada estilo tem 5 níveis e evolui com o uso da técnica.
 
 ## Cutscenes
-São 16. Cada ato termina numa conversa importante, e a conversa vira uma cena. **Espaço** ou clique avança; **Esc** pula tudo. Elas têm narrador, trilha própria e efeitos. **N** liga ou desliga o narrador durante a cena.
+São 18. Cada ato termina numa conversa importante, e a conversa vira uma cena. **Espaço** ou clique avança; **Esc** pula tudo. Elas têm narrador, trilha própria e efeitos. **N** liga ou desliga o narrador durante a cena.
 
 ## Os caminhos se cruzam
 Forja, Bússola, Matilha, Espaço e Véu têm cada um a sua pessoa, o seu segredo e o seu Fragmento. **Um só caminho já leva ao fim.** Seguir dois ou mais abre cenas extras e o final *Libertar*.
@@ -147,3 +165,9 @@ O desempenho e o OptiFine estão no DESEMPENHO.md.
 - As vilas nascem em regiões do mapa que você ainda não visitou. Em mundos já começados, é preciso andar até terreno novo.
 - Tecla N: lista das vilas próximas. Alt Gr: missões dos moradores.
 - Os nomes e falas aparecem no idioma da vila até você conviver com ela; os textos do mod estão em português.
+
+## Servidor: liberar um amigo novo
+Quem administra escreve `/liberar <nome>`. `/liberar tira <nome>` remove e `/liberar lista` mostra quem pode entrar. Quem é liberado não vira administrador.
+
+## Texturas
+Modernity, Modernity Adjunct, Lively e Smooth Entity Shadows já vêm ligadas. Para mudar: Opções > Pacotes de recursos. O jogo respeita a sua escolha.

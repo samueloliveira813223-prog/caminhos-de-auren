@@ -1,0 +1,8 @@
+name = "DynamicSurroundings-1.7.10-1.0.10.0.jar"
+filename = "DynamicSurroundings-1.7.10-1.0.10.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d09a57655417ac49847b458c24c24e1fcbfb3d3a"
+url = "https://cdn.modrinth.com/data/FrB7qBrb/versions/qVKWS2TV/DynamicSurroundings-1.7.10-1.0.10.0.jar"

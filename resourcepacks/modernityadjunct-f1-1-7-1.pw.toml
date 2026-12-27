@@ -1,0 +1,8 @@
+name = "ModernityAdjunct-f1-1.7.1.zip"
+filename = "ModernityAdjunct-f1-1.7.1.zip"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "e31296c8346f558ef2a0b858bd97ae9ab46501f6"
+url = "https://cdn.modrinth.com/data/pS9o7zup/versions/a4L41PU7/ModernityAdjunct-f1-1.7.1.zip"

@@ -1,0 +1,8 @@
+name = "Smooth Entity Shadows.zip"
+filename = "Smooth Entity Shadows.zip"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "46112d155818b1dc0402f01844dfbc977d76f24a"
+url = "https://cdn.modrinth.com/data/oM326NvH/versions/xsmqdvYY/Smooth%20Entity%20Shadows.zip"
