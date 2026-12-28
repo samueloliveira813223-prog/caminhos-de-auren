@@ -1,11 +1,11 @@
 name = "Caminhos de Auren 4"
-version = "4.3.1"
+version = "4.4.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "d1957134b0d8d131df66dc5f373c2ba97ed6a913eea13298f3e9d466fda705a8"
+hash = "b2cd8e8c51961e646b665181504bb337ed2945fd44bea24582e2c3f40030aad2"
 
 [versions]
 forge = "10.13.4.1614"

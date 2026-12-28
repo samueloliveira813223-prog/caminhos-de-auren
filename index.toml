@@ -1242,7 +1242,7 @@ hash = "2a3ea5c5f39ae7fa873b2cbf10b71dd59d90b579fd84aca006b852b0fcbb0581"
 
 [[files]]
 file = "config/betterquesting/DefaultQuests.json"
-hash = "dc8ce4ce9b24063db1fee74db1bdb940d101266f7367edd2ed1ed08edcca6901"
+hash = "b3bdca887d2ed99f1a93124b3ce55e40c16e1b17234f8537955f2fea728ea523"
 
 [[files]]
 file = "config/betterquesting/questbook.cfg"
@@ -3143,7 +3143,7 @@ metafile = true
 
 [[files]]
 file = "mods/caminhos-de-auren-4.0.jar"
-hash = "cda35cd7e1d4adb01d16795a4a9ab0ade18ffae0ba10499562995ec43c7666ed"
+hash = "db7fd92b09dfb84671fa299939b94fbe270bddfe21fe85346ed166ffcf99c5a6"
 
 [[files]]
 file = "mods/carpenter-s-blocks-v3-3-8-1-mc-1-7-10.pw.toml"
