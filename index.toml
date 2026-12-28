@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "GUIA.md"
-hash = "8a489e94f790c02b01354a93cb8bd9df22729236df1c63d3ed0b5ef0d918870f"
+hash = "1ba848af4959f7a42a2d7236cce3500b567f8b89b2d5e6312a2430d1063ed465"
 
 [[files]]
 file = "auren-extras.txt"
@@ -3143,7 +3143,7 @@ metafile = true
 
 [[files]]
 file = "mods/caminhos-de-auren-4.0.jar"
-hash = "02ac71b61a8908d08bdcd99c89fd52c9acc6d90c7b379f9ed794b44b7c9f778d"
+hash = "11c0a4a56c81f8b335d08b9b520d1742c70344fbdbf36b412842eb6643294aa1"
 
 [[files]]
 file = "mods/carpenter-s-blocks-v3-3-8-1-mc-1-7-10.pw.toml"

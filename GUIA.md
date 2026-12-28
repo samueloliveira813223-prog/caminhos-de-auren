@@ -2,6 +2,14 @@
 
 Minecraft 1.7.10 · história em 5 atos · 8 personagens · 347 missões · 27 contratos · 3 finais · 18 cutscenes
 
+## Novidades da versão 4.3
+- **Tudo em português do Brasil**, inclusive os itens, as descrições e os livros dos mods.
+- **Andorinha nova:** um navio maior, com balão, velas, asas, castelo de popa e hélices.
+- **Navio protegido:** nada a bordo pode ser quebrado, em nenhum modo de jogo.
+- **O tempo espera por você:** os dias só correm depois que alguém termina o passeio e sai do navio.
+- **Ninguém troca de modo de jogo**, nem pelo NEI.
+- **Consertos:** a cabeça não se solta mais do corpo ao nadar, e as flechas ficam cravadas em quem as levou.
+
 ## Novidades da versão 4.2
 - **A Andorinha**, um navio voador onde a aventura começa. Lugar seguro para aprender os controles, ajustar as teclas e escolher seu caminho, sozinho ou com os amigos.
 - **Mira refeita:** clique com a **rodinha do mouse** para travar no inimigo e clique de novo para soltar. A câmera acompanha com suavidade.
@@ -12,7 +20,7 @@ Minecraft 1.7.10 · história em 5 atos · 8 personagens · 347 missões · 27 c
 - **Alcançar o grupo:** quem começa depois pode ir direto ao ato dos amigos.
 
 ## A Andorinha
-Todo mundo começa no convés. Fale com o **Capitão Vento** (botão direito) e siga o quadro da esquerda: teclas, rolar, escalar, mergulhar, mirar, diário, caminho e grupo. Nada machuca, e quem cai volta ao convés.
+Todo mundo começa no convés. Fale com o **Capitão** (botão direito) e siga o quadro da esquerda: teclas, rolar, escalar, mergulhar, mirar, diário, caminho e grupo. Nada machuca, e quem cai volta ao convés.
 
 - **Juntos:** quando todos disserem ao Capitão que estão prontos, o grupo desce junto.
 - **Sozinho:** escolha descer sem esperar.
@@ -168,6 +176,12 @@ O desempenho e o OptiFine estão no DESEMPENHO.md.
 
 ## Servidor: liberar um amigo novo
 Quem administra escreve `/liberar <nome>`. `/liberar tira <nome>` remove e `/liberar lista` mostra quem pode entrar. Quem é liberado não vira administrador.
+
+## Modo de jogo
+Ninguém troca para o criativo nem pega itens pelo NEI, nem quem administra. Só pelo console do servidor.
+
+## Idioma
+O jogo e os mods vêm em português do Brasil. Para mudar: Opções > Idioma.
 
 ## Texturas
 Modernity, Modernity Adjunct, Lively e Smooth Entity Shadows já vêm ligadas. Para mudar: Opções > Pacotes de recursos. O jogo respeita a sua escolha.
