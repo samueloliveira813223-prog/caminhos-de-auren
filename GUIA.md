@@ -27,6 +27,7 @@ Todo mundo começa no convés. Fale com o **Capitão** (botão direito) e siga o
 - **Com pressa:** escreva `/navio pular` no chat.
 - **Chegou depois:** faça o mesmo passeio. No Refúgio, abra o diário (**L**), aba **Grupo**, e clique em *Alcançar o grupo* para ir ao ato em que os amigos estão.
 - `/navio` visita o convés depois, e volta ao lugar de onde você saiu.
+- **Refazer o passeio:** quem administra o servidor escreve `/navio recomecar nome`. A pessoa volta ao começo no navio, sem perder itens nem história.
 
 ## Novidades da versão 4
 - **Aurélia**, o mundo Pokémon, do outro lado de um arco branco no Refúgio.
